@@ -2,7 +2,7 @@
   "packages": [
     {
       "package": "OoklaSpeedtest",
-      "version": "1.1.39",
+      "version": "1.1.40",
       "dname": "Ookla Speedtest",
       "desc": "Ookla Speedtest GUI to test Internet speed",
       "maintainer": "007revad",
@@ -11,7 +11,7 @@
       "distributor_url": "https://github.com/007revad/Synology_Ookla_Speedtest",
       "support_url": "https://github.com/007revad/Synology_Ookla_Speedtest/issues",
       "report_url": "https://github.com/007revad/Synology_Ookla_Speedtest/issues",
-      "link": "https://github.com/007revad/Synology_Ookla_Speedtest/releases/download/v1.1.39/OoklaSpeedtest-noarch-v1.1.39-DSM-6.x.spk",
+      "link": "https://github.com/007revad/Synology_Ookla_Speedtest/releases/download/v1.1.40/OoklaSpeedtest-noarch-v1.1.40-DSM-6.x.spk",
       "arch": "noarch",
       "exclude_arch": null,
       "exclude_model": null,
@@ -29,13 +29,13 @@
       ],
       "beta": false,
       "size": 3758080,
-      "download_count": 5344,
-      "recent_download_count": 5344,
-      "changelog": "1. Changed so if another window is on top clicking anywhere in the visible part of Ookla Speedtest's window brings it to the front.<br/> 2. Previously you had to click the Ookla Speedtest window's title bar."
+      "download_count": 6049,
+      "recent_download_count": 6049,
+      "changelog": "1. Set minimum window width and height."
     },
     {
       "package": "OoklaSpeedtest",
-      "version": "1.1.39",
+      "version": "1.1.40",
       "dname": "Ookla Speedtest",
       "desc": "Ookla Speedtest GUI to test Internet speed",
       "maintainer": "007revad",
@@ -44,7 +44,7 @@
       "distributor_url": "https://github.com/007revad/Synology_Ookla_Speedtest",
       "support_url": "https://github.com/007revad/Synology_Ookla_Speedtest/issues",
       "report_url": "https://github.com/007revad/Synology_Ookla_Speedtest/issues",
-      "link": "https://github.com/007revad/Synology_Ookla_Speedtest/releases/download/v1.1.39/OoklaSpeedtest-noarch-v1.1.39-DSM-7.x.spk",
+      "link": "https://github.com/007revad/Synology_Ookla_Speedtest/releases/download/v1.1.40/OoklaSpeedtest-noarch-v1.1.40-DSM-7.x.spk",
       "arch": "noarch",
       "exclude_arch": null,
       "exclude_model": null,
@@ -62,9 +62,9 @@
       ],
       "beta": false,
       "size": 3768320,
-      "download_count": 5344,
-      "recent_download_count": 5344,
-      "changelog": "1. Changed so if another window is on top clicking anywhere in the visible part of Ookla Speedtest's window brings it to the front.<br/> 2. Previously you had to click the Ookla Speedtest window's title bar."
+      "download_count": 6049,
+      "recent_download_count": 6049,
+      "changelog": "1. Set minimum window width and height."
     },
     {
       "package": "OpenSpeedTest",
@@ -93,8 +93,8 @@
       ],
       "beta": false,
       "size": 604160,
-      "download_count": 5635,
-      "recent_download_count": 5635,
+      "download_count": 5822,
+      "recent_download_count": 5822,
       "changelog": "1. Changed icon to have rounded corners.<br/> 2. Bug fix for DSM 6 package upgrade not reloading nginx."
     },
     {
@@ -124,8 +124,8 @@
       ],
       "beta": false,
       "size": 604160,
-      "download_count": 5635,
-      "recent_download_count": 5635,
+      "download_count": 5822,
+      "recent_download_count": 5822,
       "changelog": "1. Changed icon to have rounded corners.<br/> 2. Bug fix for DSM 6 package upgrade not reloading nginx."
     },
     {
@@ -155,13 +155,13 @@
       ],
       "beta": false,
       "size": 604160,
-      "download_count": 5635,
-      "recent_download_count": 5635,
+      "download_count": 5822,
+      "recent_download_count": 5822,
       "changelog": "1. Changed icon to have rounded corners.<br/> 2. Bug fix for DSM 6 package upgrade not reloading nginx."
     },
     {
       "package": "LibreSpeedTest",
-      "version": "5.5.0-10",
+      "version": "5.5.0-11",
       "dname": "LibreSpeed Speedtest",
       "desc": "LibreSpeed Speedtest GUI to test LAN speed",
       "maintainer": "007revad",
@@ -170,7 +170,7 @@
       "distributor_url": "https://github.com/007revad/Synology_Libre_Speedtest",
       "support_url": "https://github.com/007revad/Synology_Libre_Speedtest/issues",
       "report_url": "https://github.com/007revad/Synology_Libre_Speedtest/issues",
-      "link": "https://github.com/007revad/Synology_Libre_Speedtest/releases/download/v5.5.0-10/LibreSpeedtest-noarch-v5.5.0-10-DSM-6.x.spk",
+      "link": "https://github.com/007revad/Synology_Libre_Speedtest/releases/download/v5.5.0-11/LibreSpeedtest-noarch-v5.5.0-11-DSM-6.x.spk",
       "arch": "noarch",
       "exclude_arch": null,
       "exclude_model": null,
@@ -185,13 +185,13 @@
       ],
       "beta": false,
       "size": 194560,
-      "download_count": 2914,
-      "recent_download_count": 2914,
-      "changelog": "1. Changed so if another window is on top clicking anywhere in the visible part of Libre Speedtest's window brings it to the front.<br/> 2. Previously you had to click the Libre Speedtest window's title bar."
+      "download_count": 3225,
+      "recent_download_count": 3225,
+      "changelog": "1. Set minimum window width and height."
     },
     {
       "package": "LibreSpeedTest",
-      "version": "5.5.0-10",
+      "version": "5.5.0-11",
       "dname": "LibreSpeed Speedtest",
       "desc": "LibreSpeed Speedtest GUI to test LAN speed",
       "maintainer": "007revad",
@@ -200,7 +200,7 @@
       "distributor_url": "https://github.com/007revad/Synology_Libre_Speedtest",
       "support_url": "https://github.com/007revad/Synology_Libre_Speedtest/issues",
       "report_url": "https://github.com/007revad/Synology_Libre_Speedtest/issues",
-      "link": "https://github.com/007revad/Synology_Libre_Speedtest/releases/download/v5.5.0-10/LibreSpeedtest-noarch-v5.5.0-10-DSM-7.0-7.1.spk",
+      "link": "https://github.com/007revad/Synology_Libre_Speedtest/releases/download/v5.5.0-11/LibreSpeedtest-noarch-v5.5.0-11-DSM-7.0-7.1.spk",
       "arch": "noarch",
       "exclude_arch": null,
       "exclude_model": null,
@@ -215,13 +215,13 @@
       ],
       "beta": false,
       "size": 204800,
-      "download_count": 2914,
-      "recent_download_count": 2914,
-      "changelog": "1. Changed so if another window is on top clicking anywhere in the visible part of Libre Speedtest's window brings it to the front.<br/> 2. Previously you had to click the Libre Speedtest window's title bar."
+      "download_count": 3225,
+      "recent_download_count": 3225,
+      "changelog": "1. Set minimum window width and height."
     },
     {
       "package": "LibreSpeedTest",
-      "version": "5.5.0-10",
+      "version": "5.5.0-11",
       "dname": "LibreSpeed Speedtest",
       "desc": "LibreSpeed Speedtest GUI to test LAN speed",
       "maintainer": "007revad",
@@ -230,7 +230,7 @@
       "distributor_url": "https://github.com/007revad/Synology_Libre_Speedtest",
       "support_url": "https://github.com/007revad/Synology_Libre_Speedtest/issues",
       "report_url": "https://github.com/007revad/Synology_Libre_Speedtest/issues",
-      "link": "https://github.com/007revad/Synology_Libre_Speedtest/releases/download/v5.5.0-10/LibreSpeedtest-noarch-v5.5.0-10-DSM-7.2.spk",
+      "link": "https://github.com/007revad/Synology_Libre_Speedtest/releases/download/v5.5.0-11/LibreSpeedtest-noarch-v5.5.0-11-DSM-7.2.spk",
       "arch": "noarch",
       "exclude_arch": null,
       "exclude_model": null,
@@ -245,13 +245,13 @@
       ],
       "beta": false,
       "size": 204800,
-      "download_count": 2914,
-      "recent_download_count": 2914,
-      "changelog": "1. Changed so if another window is on top clicking anywhere in the visible part of Libre Speedtest's window brings it to the front.<br/> 2. Previously you had to click the Libre Speedtest window's title bar."
+      "download_count": 3225,
+      "recent_download_count": 3225,
+      "changelog": "1. Set minimum window width and height."
     },
     {
       "package": "TranscodeDrivers",
-      "version": "4.2.23",
+      "version": "4.2.24",
       "dname": "Transcode Drivers for x25",
       "desc": "Drivers for Plex and Jellyfin hardware transcoding in DS425+ and DS225+",
       "maintainer": "007revad",
@@ -260,7 +260,7 @@
       "distributor_url": "https://github.com/007revad/Transcode_for_x25",
       "support_url": "https://github.com/007revad/Transcode_for_x25/issues",
       "report_url": "https://github.com/007revad/Transcode_for_x25/issues",
-      "link": "https://github.com/007revad/Transcode_for_x25/releases/download/v4.2.23/Transcode_v4.2.23-DSM-7.2-geminilakenk.spk",
+      "link": "https://github.com/007revad/Transcode_for_x25/releases/download/v4.2.24/Transcode_v4.2.24-DSM-7.2-geminilakenk.spk",
       "arch": "geminilakenk",
       "exclude_arch": null,
       "exclude_model": null,
@@ -275,14 +275,14 @@
         "https://007revad.github.io/spkrepo_test/screenshots/TranscodeDrivers_DSM7_2.png"
       ],
       "beta": false,
-      "size": 2652160,
-      "download_count": 3922,
-      "recent_download_count": 3922,
-      "changelog": "1. Bug fix for loading the default drivers instead of the package's drivers (introduced in v4.1.16).<br/> 2. Changed log message when DSM is running as a virtual machine under a hypervisor (Proxmox, ESXi).<br/> 3. Added Synology model and DSM version to log."
+      "size": 1822720,
+      "download_count": 4300,
+      "recent_download_count": 4300,
+      "changelog": "1. Set minimum window width and height."
     },
     {
       "package": "TranscodeDrivers",
-      "version": "4.2.23",
+      "version": "4.2.24",
       "dname": "Transcode Drivers for x25",
       "desc": "Drivers for Plex and Jellyfin hardware transcoding in DS425+ and DS225+",
       "maintainer": "007revad",
@@ -291,7 +291,7 @@
       "distributor_url": "https://github.com/007revad/Transcode_for_x25",
       "support_url": "https://github.com/007revad/Transcode_for_x25/issues",
       "report_url": "https://github.com/007revad/Transcode_for_x25/issues",
-      "link": "https://github.com/007revad/Transcode_for_x25/releases/download/v4.2.23/Transcode_v4.2.23-DSM-7.3-geminilakenk.spk",
+      "link": "https://github.com/007revad/Transcode_for_x25/releases/download/v4.2.24/Transcode_v4.2.24-DSM-7.3-geminilakenk.spk",
       "arch": "geminilakenk",
       "exclude_arch": null,
       "exclude_model": null,
@@ -306,14 +306,14 @@
         "https://007revad.github.io/spkrepo_test/screenshots/TranscodeDrivers_DSM7_2.png"
       ],
       "beta": false,
-      "size": 2652160,
-      "download_count": 3922,
-      "recent_download_count": 3922,
-      "changelog": "1. Bug fix for loading the default drivers instead of the package's drivers (introduced in v4.1.16).<br/> 2. Changed log message when DSM is running as a virtual machine under a hypervisor (Proxmox, ESXi).<br/> 3. Added Synology model and DSM version to log."
+      "size": 1822720,
+      "download_count": 4300,
+      "recent_download_count": 4300,
+      "changelog": "1. Set minimum window width and height."
     },
     {
       "package": "TranscodeDrivers",
-      "version": "4.2.23",
+      "version": "4.2.24",
       "dname": "Transcode Drivers for x25",
       "desc": "Drivers for Plex and Jellyfin hardware transcoding in DS425+ and DS225+",
       "maintainer": "007revad",
@@ -322,7 +322,7 @@
       "distributor_url": "https://github.com/007revad/Transcode_for_x25",
       "support_url": "https://github.com/007revad/Transcode_for_x25/issues",
       "report_url": "https://github.com/007revad/Transcode_for_x25/issues",
-      "link": "https://github.com/007revad/Transcode_for_x25/releases/download/v4.2.23/Transcode_v4.2.23-DSM-7.4-geminilakenk.spk",
+      "link": "https://github.com/007revad/Transcode_for_x25/releases/download/v4.2.24/Transcode_v4.2.24-DSM-7.4-geminilakenk.spk",
       "arch": "geminilakenk",
       "exclude_arch": null,
       "exclude_model": null,
@@ -337,10 +337,10 @@
         "https://007revad.github.io/spkrepo_test/screenshots/TranscodeDrivers_DSM7_2.png"
       ],
       "beta": false,
-      "size": 2662400,
-      "download_count": 3922,
-      "recent_download_count": 3922,
-      "changelog": "1. Bug fix for loading the default drivers instead of the package's drivers (introduced in v4.1.16).<br/> 2. Changed log message when DSM is running as a virtual machine under a hypervisor (Proxmox, ESXi).<br/> 3. Added Synology model and DSM version to log."
+      "size": 1822720,
+      "download_count": 4300,
+      "recent_download_count": 4300,
+      "changelog": "1. Set minimum window width and height."
     },
     {
       "package": "dsm_notify",
@@ -366,13 +366,13 @@
       "snapshot": [],
       "beta": false,
       "size": 184320,
-      "download_count": 1000,
-      "recent_download_count": 1000,
+      "download_count": 1074,
+      "recent_download_count": 1074,
       "changelog": "1. Changed icon so it's more visible on a dark background."
     },
     {
       "package": "drive_info",
-      "version": "2.5.73",
+      "version": "2.5.75",
       "dname": "Drive Info",
       "desc": "Show drive device id, DSM drive number, location, model, serial number, health and S.M.A.R.T. values for all drives in your Synology NAS",
       "maintainer": "007revad",
@@ -381,7 +381,7 @@
       "distributor_url": "https://github.com/007revad/Synology_drive_info",
       "support_url": "https://github.com/007revad/Synology_drive_info/issues",
       "report_url": "https://github.com/007revad/Synology_drive_info/issues",
-      "link": "https://github.com/007revad/Synology_drive_info/releases/download/v2.5.73/Drive_Info-noarch-v2.5.73-DSM-6.x.spk",
+      "link": "https://github.com/007revad/Synology_drive_info/releases/download/v2.5.75/Drive_Info-noarch-v2.5.75-DSM-6.x.spk",
       "arch": "noarch",
       "exclude_arch": null,
       "exclude_model": null,
@@ -396,13 +396,12 @@
         "https://007revad.github.io/spkrepo_test/screenshots/drive_info_2.png",
         "https://007revad.github.io/spkrepo_test/screenshots/drive_info_3.png",
         "https://007revad.github.io/spkrepo_test/screenshots/drive_info_4.png",
-        "https://007revad.github.io/spkrepo_test/screenshots/drive_info_5.png",
-        "https://007revad.github.io/spkrepo_test/screenshots/drive_info_6.png"
+        "https://007revad.github.io/spkrepo_test/screenshots/drive_info_5.png"
       ],
       "beta": false,
       "size": 1648640,
-      "download_count": 15503,
-      "recent_download_count": 15503,
+      "download_count": 17468,
+      "recent_download_count": 17468,
       "dname_chs": "Drive Info",
       "dname_cht": "Drive Info",
       "dname_csy": "Drive Info",
@@ -444,11 +443,11 @@
       "desc_sve": "Visar enhets-ID, DSM-disknummer, plats, modell, serienummer, hälsa och S.M.A.R.T.-värden för alla diskar i din Synology NAS.",
       "desc_tha": "แสดงรหัสอุปกรณ์, หมายเลขไดรฟ์ DSM, ตำแหน่ง, รุ่น, หมายเลขซีเรียล, สถานะความสมบูรณ์ และค่า S.M.A.R.T. สำหรับไดรฟ์ทั้งหมดใน Synology NAS ของคุณ",
       "desc_trk": "Synology NAS'ınızdaki tüm sürücüler için cihaz kimliğini, DSM sürücü numarasını, konumunu, modelini, seri numarasını, sağlık durumunu ve S.M.A.R.T. değerlerini gösterir.",
-      "changelog": "1. Now sorts drives by their \"Drive ID\" and \"Location\".<br/> 2. HDD/SSD with no location (internal drives, by drive id).<br/> 3. HDD/SSD with a location (expansion units, by unit number then drive id).<br/> 4. M.2 with no location.<br/> 5. M.2 with a location (M.2 in a PCIe card).<br/> 6. eSATA and USB.<br/> 7. Changed \"Volumen\" to \"Volume\" for Deutsch.<br/> 8. Bug fix for storage pool/volume created by a script showing the wrong storage pool number."
+      "changelog": "1. Now shows \"Erasing...N%\" instead of \"Healthy\" for drives that are being securely erased."
     },
     {
       "package": "drive_info",
-      "version": "2.5.73",
+      "version": "2.5.75",
       "dname": "Drive Info",
       "desc": "Show drive device id, DSM drive number, location, model, serial number, health and S.M.A.R.T. values for all drives in your Synology NAS",
       "maintainer": "007revad",
@@ -457,7 +456,7 @@
       "distributor_url": "https://github.com/007revad/Synology_drive_info",
       "support_url": "https://github.com/007revad/Synology_drive_info/issues",
       "report_url": "https://github.com/007revad/Synology_drive_info/issues",
-      "link": "https://github.com/007revad/Synology_drive_info/releases/download/v2.5.73/Drive_Info-noarch-v2.5.73-SRM-1.3.x.spk",
+      "link": "https://github.com/007revad/Synology_drive_info/releases/download/v2.5.75/Drive_Info-noarch-v2.5.75-SRM-1.3.x.spk",
       "arch": "noarch",
       "exclude_arch": null,
       "exclude_model": null,
@@ -472,13 +471,12 @@
         "https://007revad.github.io/spkrepo_test/screenshots/drive_info_SRM_2.png",
         "https://007revad.github.io/spkrepo_test/screenshots/drive_info_SRM_3.png",
         "https://007revad.github.io/spkrepo_test/screenshots/drive_info_SRM_4.png",
-        "https://007revad.github.io/spkrepo_test/screenshots/drive_info_SRM_5.png",
-        "https://007revad.github.io/spkrepo_test/screenshots/drive_info_SRM_6.png"
+        "https://007revad.github.io/spkrepo_test/screenshots/drive_info_SRM_5.png"
       ],
       "beta": false,
       "size": 2129920,
-      "download_count": 15503,
-      "recent_download_count": 15503,
+      "download_count": 17468,
+      "recent_download_count": 17468,
       "dname_chs": "Drive Info",
       "dname_cht": "Drive Info",
       "dname_csy": "Drive Info",
@@ -520,11 +518,11 @@
       "desc_sve": "Visar enhets-ID, DSM-disknummer, plats, modell, serienummer, hälsa och S.M.A.R.T.-värden för alla diskar i din Synology NAS.",
       "desc_tha": "แสดงรหัสอุปกรณ์, หมายเลขไดรฟ์ DSM, ตำแหน่ง, รุ่น, หมายเลขซีเรียล, สถานะความสมบูรณ์ และค่า S.M.A.R.T. สำหรับไดรฟ์ทั้งหมดใน Synology NAS ของคุณ",
       "desc_trk": "Synology NAS'ınızdaki tüm sürücüler için cihaz kimliğini, DSM sürücü numarasını, konumunu, modelini, seri numarasını, sağlık durumunu ve S.M.A.R.T. değerlerini gösterir.",
-      "changelog": "1. Now sorts drives by their \"Drive ID\" and \"Location\".<br/> 2. HDD/SSD with no location (internal drives, by drive id).<br/> 3. HDD/SSD with a location (expansion units, by unit number then drive id).<br/> 4. M.2 with no location.<br/> 5. M.2 with a location (M.2 in a PCIe card).<br/> 6. eSATA and USB.<br/> 7. Changed \"Volumen\" to \"Volume\" for Deutsch.<br/> 8. Bug fix for storage pool/volume created by a script showing the wrong storage pool number."
+      "changelog": "1. Now shows \"Erasing...N%\" instead of \"Healthy\" for drives that are being securely erased."
     },
     {
       "package": "drive_info",
-      "version": "2.5.73",
+      "version": "2.5.75",
       "dname": "Drive Info",
       "desc": "Show drive device id, DSM drive number, location, model, serial number, health and S.M.A.R.T. values for all drives in your Synology NAS",
       "maintainer": "007revad",
@@ -533,7 +531,7 @@
       "distributor_url": "https://github.com/007revad/Synology_drive_info",
       "support_url": "https://github.com/007revad/Synology_drive_info/issues",
       "report_url": "https://github.com/007revad/Synology_drive_info/issues",
-      "link": "https://github.com/007revad/Synology_drive_info/releases/download/v2.5.73/Drive_Info-armv7-v2.5.73-DSM-7.x.spk",
+      "link": "https://github.com/007revad/Synology_drive_info/releases/download/v2.5.75/Drive_Info-armv7-v2.5.75-DSM-7.x.spk",
       "arch": "alpine alpine4k armada370 armada375 armada38x armadaxp monaco comcerto2k",
       "exclude_arch": null,
       "exclude_model": null,
@@ -548,13 +546,12 @@
         "https://007revad.github.io/spkrepo_test/screenshots/drive_info_2.png",
         "https://007revad.github.io/spkrepo_test/screenshots/drive_info_3.png",
         "https://007revad.github.io/spkrepo_test/screenshots/drive_info_4.png",
-        "https://007revad.github.io/spkrepo_test/screenshots/drive_info_5.png",
-        "https://007revad.github.io/spkrepo_test/screenshots/drive_info_6.png"
+        "https://007revad.github.io/spkrepo_test/screenshots/drive_info_5.png"
       ],
       "beta": false,
-      "size": 747520,
-      "download_count": 15503,
-      "recent_download_count": 15503,
+      "size": 757760,
+      "download_count": 17468,
+      "recent_download_count": 17468,
       "dname_chs": "Drive Info",
       "dname_cht": "Drive Info",
       "dname_csy": "Drive Info",
@@ -596,11 +593,11 @@
       "desc_sve": "Visar enhets-ID, DSM-disknummer, plats, modell, serienummer, hälsa och S.M.A.R.T.-värden för alla diskar i din Synology NAS.",
       "desc_tha": "แสดงรหัสอุปกรณ์, หมายเลขไดรฟ์ DSM, ตำแหน่ง, รุ่น, หมายเลขซีเรียล, สถานะความสมบูรณ์ และค่า S.M.A.R.T. สำหรับไดรฟ์ทั้งหมดใน Synology NAS ของคุณ",
       "desc_trk": "Synology NAS'ınızdaki tüm sürücüler için cihaz kimliğini, DSM sürücü numarasını, konumunu, modelini, seri numarasını, sağlık durumunu ve S.M.A.R.T. değerlerini gösterir.",
-      "changelog": "1. Now sorts drives by their \"Drive ID\" and \"Location\".<br/> 2. HDD/SSD with no location (internal drives, by drive id).<br/> 3. HDD/SSD with a location (expansion units, by unit number then drive id).<br/> 4. M.2 with no location.<br/> 5. M.2 with a location (M.2 in a PCIe card).<br/> 6. eSATA and USB.<br/> 7. Changed \"Volumen\" to \"Volume\" for Deutsch.<br/> 8. Bug fix for storage pool/volume created by a script showing the wrong storage pool number."
+      "changelog": "1. Now shows \"Erasing...N%\" instead of \"Healthy\" for drives that are being securely erased."
     },
     {
       "package": "drive_info",
-      "version": "2.5.73",
+      "version": "2.5.75",
       "dname": "Drive Info",
       "desc": "Show drive device id, DSM drive number, location, model, serial number, health and S.M.A.R.T. values for all drives in your Synology NAS",
       "maintainer": "007revad",
@@ -609,7 +606,7 @@
       "distributor_url": "https://github.com/007revad/Synology_drive_info",
       "support_url": "https://github.com/007revad/Synology_drive_info/issues",
       "report_url": "https://github.com/007revad/Synology_drive_info/issues",
-      "link": "https://github.com/007revad/Synology_drive_info/releases/download/v2.5.73/Drive_Info-armv8-v2.5.73-DSM-7.x.spk",
+      "link": "https://github.com/007revad/Synology_drive_info/releases/download/v2.5.75/Drive_Info-armv8-v2.5.75-DSM-7.x.spk",
       "arch": "armv8",
       "exclude_arch": null,
       "exclude_model": null,
@@ -624,13 +621,12 @@
         "https://007revad.github.io/spkrepo_test/screenshots/drive_info_2.png",
         "https://007revad.github.io/spkrepo_test/screenshots/drive_info_3.png",
         "https://007revad.github.io/spkrepo_test/screenshots/drive_info_4.png",
-        "https://007revad.github.io/spkrepo_test/screenshots/drive_info_5.png",
-        "https://007revad.github.io/spkrepo_test/screenshots/drive_info_6.png"
+        "https://007revad.github.io/spkrepo_test/screenshots/drive_info_5.png"
       ],
       "beta": false,
       "size": 808960,
-      "download_count": 15503,
-      "recent_download_count": 15503,
+      "download_count": 17468,
+      "recent_download_count": 17468,
       "dname_chs": "Drive Info",
       "dname_cht": "Drive Info",
       "dname_csy": "Drive Info",
@@ -672,11 +668,11 @@
       "desc_sve": "Visar enhets-ID, DSM-disknummer, plats, modell, serienummer, hälsa och S.M.A.R.T.-värden för alla diskar i din Synology NAS.",
       "desc_tha": "แสดงรหัสอุปกรณ์, หมายเลขไดรฟ์ DSM, ตำแหน่ง, รุ่น, หมายเลขซีเรียล, สถานะความสมบูรณ์ และค่า S.M.A.R.T. สำหรับไดรฟ์ทั้งหมดใน Synology NAS ของคุณ",
       "desc_trk": "Synology NAS'ınızdaki tüm sürücüler için cihaz kimliğini, DSM sürücü numarasını, konumunu, modelini, seri numarasını, sağlık durumunu ve S.M.A.R.T. değerlerini gösterir.",
-      "changelog": "1. Now sorts drives by their \"Drive ID\" and \"Location\".<br/> 2. HDD/SSD with no location (internal drives, by drive id).<br/> 3. HDD/SSD with a location (expansion units, by unit number then drive id).<br/> 4. M.2 with no location.<br/> 5. M.2 with a location (M.2 in a PCIe card).<br/> 6. eSATA and USB.<br/> 7. Changed \"Volumen\" to \"Volume\" for Deutsch.<br/> 8. Bug fix for storage pool/volume created by a script showing the wrong storage pool number."
+      "changelog": "1. Now shows \"Erasing...N%\" instead of \"Healthy\" for drives that are being securely erased."
     },
     {
       "package": "drive_info",
-      "version": "2.5.73",
+      "version": "2.5.75",
       "dname": "Drive Info",
       "desc": "Show drive device id, DSM drive number, location, model, serial number, health and S.M.A.R.T. values for all drives in your Synology NAS",
       "maintainer": "007revad",
@@ -685,7 +681,7 @@
       "distributor_url": "https://github.com/007revad/Synology_drive_info",
       "support_url": "https://github.com/007revad/Synology_drive_info/issues",
       "report_url": "https://github.com/007revad/Synology_drive_info/issues",
-      "link": "https://github.com/007revad/Synology_drive_info/releases/download/v2.5.73/Drive_Info-i686-v2.5.73-DSM-7.x.spk",
+      "link": "https://github.com/007revad/Synology_drive_info/releases/download/v2.5.75/Drive_Info-i686-v2.5.75-DSM-7.x.spk",
       "arch": "evansport",
       "exclude_arch": null,
       "exclude_model": null,
@@ -700,13 +696,12 @@
         "https://007revad.github.io/spkrepo_test/screenshots/drive_info_2.png",
         "https://007revad.github.io/spkrepo_test/screenshots/drive_info_3.png",
         "https://007revad.github.io/spkrepo_test/screenshots/drive_info_4.png",
-        "https://007revad.github.io/spkrepo_test/screenshots/drive_info_5.png",
-        "https://007revad.github.io/spkrepo_test/screenshots/drive_info_6.png"
+        "https://007revad.github.io/spkrepo_test/screenshots/drive_info_5.png"
       ],
       "beta": false,
-      "size": 870400,
-      "download_count": 15503,
-      "recent_download_count": 15503,
+      "size": 880640,
+      "download_count": 17468,
+      "recent_download_count": 17468,
       "dname_chs": "Drive Info",
       "dname_cht": "Drive Info",
       "dname_csy": "Drive Info",
@@ -748,11 +743,11 @@
       "desc_sve": "Visar enhets-ID, DSM-disknummer, plats, modell, serienummer, hälsa och S.M.A.R.T.-värden för alla diskar i din Synology NAS.",
       "desc_tha": "แสดงรหัสอุปกรณ์, หมายเลขไดรฟ์ DSM, ตำแหน่ง, รุ่น, หมายเลขซีเรียล, สถานะความสมบูรณ์ และค่า S.M.A.R.T. สำหรับไดรฟ์ทั้งหมดใน Synology NAS ของคุณ",
       "desc_trk": "Synology NAS'ınızdaki tüm sürücüler için cihaz kimliğini, DSM sürücü numarasını, konumunu, modelini, seri numarasını, sağlık durumunu ve S.M.A.R.T. değerlerini gösterir.",
-      "changelog": "1. Now sorts drives by their \"Drive ID\" and \"Location\".<br/> 2. HDD/SSD with no location (internal drives, by drive id).<br/> 3. HDD/SSD with a location (expansion units, by unit number then drive id).<br/> 4. M.2 with no location.<br/> 5. M.2 with a location (M.2 in a PCIe card).<br/> 6. eSATA and USB.<br/> 7. Changed \"Volumen\" to \"Volume\" for Deutsch.<br/> 8. Bug fix for storage pool/volume created by a script showing the wrong storage pool number."
+      "changelog": "1. Now shows \"Erasing...N%\" instead of \"Healthy\" for drives that are being securely erased."
     },
     {
       "package": "drive_info",
-      "version": "2.5.73",
+      "version": "2.5.75",
       "dname": "Drive Info",
       "desc": "Show drive device id, DSM drive number, location, model, serial number, health and S.M.A.R.T. values for all drives in your Synology NAS",
       "maintainer": "007revad",
@@ -761,7 +756,7 @@
       "distributor_url": "https://github.com/007revad/Synology_drive_info",
       "support_url": "https://github.com/007revad/Synology_drive_info/issues",
       "report_url": "https://github.com/007revad/Synology_drive_info/issues",
-      "link": "https://github.com/007revad/Synology_drive_info/releases/download/v2.5.73/Drive_Info-x86_64-v2.5.73-DSM-7.x.spk",
+      "link": "https://github.com/007revad/Synology_drive_info/releases/download/v2.5.75/Drive_Info-x86_64-v2.5.75-DSM-7.x.spk",
       "arch": "x86_64",
       "exclude_arch": null,
       "exclude_model": null,
@@ -776,13 +771,12 @@
         "https://007revad.github.io/spkrepo_test/screenshots/drive_info_2.png",
         "https://007revad.github.io/spkrepo_test/screenshots/drive_info_3.png",
         "https://007revad.github.io/spkrepo_test/screenshots/drive_info_4.png",
-        "https://007revad.github.io/spkrepo_test/screenshots/drive_info_5.png",
-        "https://007revad.github.io/spkrepo_test/screenshots/drive_info_6.png"
+        "https://007revad.github.io/spkrepo_test/screenshots/drive_info_5.png"
       ],
       "beta": false,
       "size": 880640,
-      "download_count": 15503,
-      "recent_download_count": 15503,
+      "download_count": 17468,
+      "recent_download_count": 17468,
       "dname_chs": "Drive Info",
       "dname_cht": "Drive Info",
       "dname_csy": "Drive Info",
@@ -824,11 +818,11 @@
       "desc_sve": "Visar enhets-ID, DSM-disknummer, plats, modell, serienummer, hälsa och S.M.A.R.T.-värden för alla diskar i din Synology NAS.",
       "desc_tha": "แสดงรหัสอุปกรณ์, หมายเลขไดรฟ์ DSM, ตำแหน่ง, รุ่น, หมายเลขซีเรียล, สถานะความสมบูรณ์ และค่า S.M.A.R.T. สำหรับไดรฟ์ทั้งหมดใน Synology NAS ของคุณ",
       "desc_trk": "Synology NAS'ınızdaki tüm sürücüler için cihaz kimliğini, DSM sürücü numarasını, konumunu, modelini, seri numarasını, sağlık durumunu ve S.M.A.R.T. değerlerini gösterir.",
-      "changelog": "1. Now sorts drives by their \"Drive ID\" and \"Location\".<br/> 2. HDD/SSD with no location (internal drives, by drive id).<br/> 3. HDD/SSD with a location (expansion units, by unit number then drive id).<br/> 4. M.2 with no location.<br/> 5. M.2 with a location (M.2 in a PCIe card).<br/> 6. eSATA and USB.<br/> 7. Changed \"Volumen\" to \"Volume\" for Deutsch.<br/> 8. Bug fix for storage pool/volume created by a script showing the wrong storage pool number."
+      "changelog": "1. Now shows \"Erasing...N%\" instead of \"Healthy\" for drives that are being securely erased."
     },
     {
       "package": "AQC_Unlock",
-      "version": "1.1.11",
+      "version": "1.1.12",
       "dname": "AQC Unlock",
       "desc": "DSM 7 package that allows you to use non-Synology 10GbE, 5GbE and 2.5GbE PCIe network cards that have a Marvell (Aquantia) AQC100, AQC107, AQC108, AQC111, AQC112, AQC113/AQC113C/AQC113CS and AQC115 chip, and set your preferred LAN port order for DSM to connect to other devices.",
       "maintainer": "007revad",
@@ -837,7 +831,7 @@
       "distributor_url": "https://github.com/007revad/Synology_AQC_Unlock",
       "support_url": "https://github.com/007revad/Synology_AQC_Unlock/issues",
       "report_url": "https://github.com/007revad/Synology_AQC_Unlock/issues",
-      "link": "https://github.com/007revad/Synology_AQC_Unlock/releases/download/v1.1.11/AQC_Unlock-x86_64-v1.1.11-DSM-7.x.spk",
+      "link": "https://github.com/007revad/Synology_AQC_Unlock/releases/download/v1.1.12/AQC_Unlock-x86_64-v1.1.12-DSM-7.x.spk",
       "arch": "avoton broadwell broadwellnk broadwellnkv2 broadwellntbap bromolow denverton epyc7002 epyc7003 grantley icelaked purley r1000 r1000nk v1000 v1000nk",
       "exclude_arch": null,
       "exclude_model": "synology_v1000nk_ds925+",
@@ -851,10 +845,10 @@
         "https://007revad.github.io/spkrepo_test/screenshots/AQC_Unlock_1.png"
       ],
       "beta": false,
-      "size": 1249280,
-      "download_count": 863,
-      "recent_download_count": 863,
-      "changelog": "1. Changed to no longer need the user to set sudoers permissions."
+      "size": 440320,
+      "download_count": 970,
+      "recent_download_count": 970,
+      "changelog": "1. Added support for generic AQC107/AQC107S (1D6A:87B1) cards. Thanks @collins"
     },
     {
       "package": "SourceManager",
@@ -877,11 +871,15 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/SourceManager_DSM6_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/SourceManager_DSM6_256.png"
       ],
-      "snapshot": [],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/SourceManager_DSM6_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/SourceManager_DSM6_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/SourceManager_DSM6_3.png"
+      ],
       "beta": false,
       "size": 419840,
-      "download_count": 3275,
-      "recent_download_count": 3275,
+      "download_count": 3553,
+      "recent_download_count": 3553,
       "changelog": "1. Updated to be compatible with python 2.7 and python 3.<br/> 2. Changed so the spk files are 60% smaller.<br/> 3. Bug fix for \"No feeds found on this NAS\" error after first install.<br/> 4. Bug fix for package not being listed in 007revad community package source for:<br/> 5. armv7 platforms: alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k.<br/> 6. i686 platform: evansport."
     },
     {
@@ -905,11 +903,15 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/SourceManager_SRM_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/SourceManager_SRM_256.png"
       ],
-      "snapshot": [],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/SourceManager_SRM_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/SourceManager_SRM_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/SourceManager_SRM_3.png"
+      ],
       "beta": false,
       "size": 1177600,
-      "download_count": 3275,
-      "recent_download_count": 3275,
+      "download_count": 3553,
+      "recent_download_count": 3553,
       "changelog": "1. Updated to be compatible with python 2.7 and python 3.<br/> 2. Changed so the spk files are 60% smaller.<br/> 3. Bug fix for \"No feeds found on this NAS\" error after first install.<br/> 4. Bug fix for package not being listed in 007revad community package source for:<br/> 5. armv7 platforms: alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k.<br/> 6. i686 platform: evansport."
     },
     {
@@ -933,11 +935,15 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/SourceManager_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/SourceManager_256.png"
       ],
-      "snapshot": [],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/SourceManager_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/SourceManager_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/SourceManager_3.png"
+      ],
       "beta": false,
       "size": 348160,
-      "download_count": 3275,
-      "recent_download_count": 3275,
+      "download_count": 3553,
+      "recent_download_count": 3553,
       "changelog": "1. Updated to be compatible with python 2.7 and python 3.<br/> 2. Changed so the spk files are 60% smaller.<br/> 3. Bug fix for \"No feeds found on this NAS\" error after first install.<br/> 4. Bug fix for package not being listed in 007revad community package source for:<br/> 5. armv7 platforms: alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k.<br/> 6. i686 platform: evansport."
     },
     {
@@ -961,11 +967,15 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/SourceManager_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/SourceManager_256.png"
       ],
-      "snapshot": [],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/SourceManager_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/SourceManager_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/SourceManager_3.png"
+      ],
       "beta": false,
       "size": 378880,
-      "download_count": 3275,
-      "recent_download_count": 3275,
+      "download_count": 3553,
+      "recent_download_count": 3553,
       "changelog": "1. Updated to be compatible with python 2.7 and python 3.<br/> 2. Changed so the spk files are 60% smaller.<br/> 3. Bug fix for \"No feeds found on this NAS\" error after first install.<br/> 4. Bug fix for package not being listed in 007revad community package source for:<br/> 5. armv7 platforms: alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k.<br/> 6. i686 platform: evansport."
     },
     {
@@ -989,11 +999,15 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/SourceManager_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/SourceManager_256.png"
       ],
-      "snapshot": [],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/SourceManager_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/SourceManager_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/SourceManager_3.png"
+      ],
       "beta": false,
       "size": 419840,
-      "download_count": 3275,
-      "recent_download_count": 3275,
+      "download_count": 3553,
+      "recent_download_count": 3553,
       "changelog": "1. Updated to be compatible with python 2.7 and python 3.<br/> 2. Changed so the spk files are 60% smaller.<br/> 3. Bug fix for \"No feeds found on this NAS\" error after first install.<br/> 4. Bug fix for package not being listed in 007revad community package source for:<br/> 5. armv7 platforms: alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k.<br/> 6. i686 platform: evansport."
     },
     {
@@ -1017,11 +1031,15 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/SourceManager_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/SourceManager_256.png"
       ],
-      "snapshot": [],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/SourceManager_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/SourceManager_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/SourceManager_3.png"
+      ],
       "beta": false,
       "size": 419840,
-      "download_count": 3275,
-      "recent_download_count": 3275,
+      "download_count": 3553,
+      "recent_download_count": 3553,
       "changelog": "1. Updated to be compatible with python 2.7 and python 3.<br/> 2. Changed so the spk files are 60% smaller.<br/> 3. Bug fix for \"No feeds found on this NAS\" error after first install.<br/> 4. Bug fix for package not being listed in 007revad community package source for:<br/> 5. armv7 platforms: alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k.<br/> 6. i686 platform: evansport."
     },
     {
@@ -1051,8 +1069,8 @@
       ],
       "beta": false,
       "size": 1136640,
-      "download_count": 2284,
-      "recent_download_count": 2284,
+      "download_count": 2471,
+      "recent_download_count": 2471,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1082,8 +1100,8 @@
       ],
       "beta": false,
       "size": 1024000,
-      "download_count": 2284,
-      "recent_download_count": 2284,
+      "download_count": 2471,
+      "recent_download_count": 2471,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1113,8 +1131,8 @@
       ],
       "beta": false,
       "size": 1085440,
-      "download_count": 2284,
-      "recent_download_count": 2284,
+      "download_count": 2471,
+      "recent_download_count": 2471,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1144,8 +1162,8 @@
       ],
       "beta": false,
       "size": 1105920,
-      "download_count": 2284,
-      "recent_download_count": 2284,
+      "download_count": 2471,
+      "recent_download_count": 2471,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1175,8 +1193,8 @@
       ],
       "beta": false,
       "size": 1146880,
-      "download_count": 2284,
-      "recent_download_count": 2284,
+      "download_count": 2471,
+      "recent_download_count": 2471,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1207,8 +1225,8 @@
       ],
       "beta": false,
       "size": 4915200,
-      "download_count": 2086,
-      "recent_download_count": 2086,
+      "download_count": 2382,
+      "recent_download_count": 2382,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1239,8 +1257,8 @@
       ],
       "beta": false,
       "size": 4915200,
-      "download_count": 2086,
-      "recent_download_count": 2086,
+      "download_count": 2382,
+      "recent_download_count": 2382,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1271,8 +1289,8 @@
       ],
       "beta": false,
       "size": 5519360,
-      "download_count": 2086,
-      "recent_download_count": 2086,
+      "download_count": 2382,
+      "recent_download_count": 2382,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1303,8 +1321,8 @@
       ],
       "beta": false,
       "size": 5529600,
-      "download_count": 2086,
-      "recent_download_count": 2086,
+      "download_count": 2382,
+      "recent_download_count": 2382,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1335,8 +1353,8 @@
       ],
       "beta": false,
       "size": 4689920,
-      "download_count": 2086,
-      "recent_download_count": 2086,
+      "download_count": 2382,
+      "recent_download_count": 2382,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1367,8 +1385,8 @@
       ],
       "beta": false,
       "size": 4700160,
-      "download_count": 2086,
-      "recent_download_count": 2086,
+      "download_count": 2382,
+      "recent_download_count": 2382,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1399,8 +1417,8 @@
       ],
       "beta": false,
       "size": 5376000,
-      "download_count": 2086,
-      "recent_download_count": 2086,
+      "download_count": 2382,
+      "recent_download_count": 2382,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1431,13 +1449,13 @@
       ],
       "beta": false,
       "size": 5376000,
-      "download_count": 2086,
-      "recent_download_count": 2086,
+      "download_count": 2382,
+      "recent_download_count": 2382,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
       "package": "Syno_Toolbox",
-      "version": "1.0.36",
+      "version": "1.0.41",
       "dname": "Syno Toolbox",
       "desc": "Package containing many 007revad scripts that are too small to have their own package, as well as new ones that were never released as a script",
       "maintainer": "007revad",
@@ -1446,7 +1464,7 @@
       "distributor_url": "https://github.com/007revad/Syno_Toolbox",
       "support_url": "https://github.com/007revad/Syno_Toolbox/issues",
       "report_url": "https://github.com/007revad/Syno_Toolbox/issues",
-      "link": "https://github.com/007revad/Syno_Toolbox/releases/download/v1.0.36/SynoToolbox-armv7-v1.0.36-DSM-6.x.spk",
+      "link": "https://github.com/007revad/Syno_Toolbox/releases/download/v1.0.41/SynoToolbox-armv7-v1.0.41-DSM-6.x.spk",
       "arch": "alpine alpine4k armada370 armada375 armada38x armadaxp monaco comcerto2k",
       "exclude_arch": null,
       "exclude_model": null,
@@ -1456,44 +1474,24 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_DSM6_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_DSM6_256.png"
       ],
-      "snapshot": [],
-      "beta": false,
-      "size": 952320,
-      "download_count": 3613,
-      "recent_download_count": 3613,
-      "changelog": "1. Added Check Synology Security Advisory module to show when Synology publishes new, or updates existing, Security Advisories.<br/> 2. Includes clickable links to the new or updated security advisory pages.<br/> 3. Added QuickConnect module to show if QuickConnect is enabled and warn if DSM is access via QuickConnect is enabled.<br/> 4. Updated Packages tab's Packages at Risk table to show the type of exploit (PHP2Shell, Plex2Shell etc).<br/> 5. Check Access from Internet now also checks the https and http ports configured in DSM (443 and 80).<br/> 6. Made Check Access from Internet 50% faster.<br/> 7. Updated the Help and About tabs."
-    },
-    {
-      "package": "Syno_Toolbox",
-      "version": "1.0.36",
-      "dname": "Syno Toolbox",
-      "desc": "Package containing many 007revad scripts that are too small to have their own package, as well as new ones that were never released as a script",
-      "maintainer": "007revad",
-      "maintainer_url": "https://github.com/007revad",
-      "distributor": "007revad",
-      "distributor_url": "https://github.com/007revad/Syno_Toolbox",
-      "support_url": "https://github.com/007revad/Syno_Toolbox/issues",
-      "report_url": "https://github.com/007revad/Syno_Toolbox/issues",
-      "link": "https://github.com/007revad/Syno_Toolbox/releases/download/v1.0.36/SynoToolbox-armv7-v1.0.36-DSM-7.x.spk",
-      "arch": "alpine alpine4k armada370 armada375 armada38x armadaxp monaco comcerto2k",
-      "exclude_arch": null,
-      "exclude_model": null,
-      "firmware": "7.0-40337",
-      "os_max_ver": null,
-      "thumbnail": [
-        "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_72.png",
-        "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_256.png"
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_3.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_4.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_5.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_6.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_7.png"
       ],
-      "snapshot": [],
       "beta": false,
       "size": 962560,
-      "download_count": 3613,
-      "recent_download_count": 3613,
-      "changelog": "1. Added Check Synology Security Advisory module to show when Synology publishes new, or updates existing, Security Advisories.<br/> 2. Includes clickable links to the new or updated security advisory pages.<br/> 3. Added QuickConnect module to show if QuickConnect is enabled and warn if DSM is access via QuickConnect is enabled.<br/> 4. Updated Packages tab's Packages at Risk table to show the type of exploit (PHP2Shell, Plex2Shell etc).<br/> 5. Check Access from Internet now also checks the https and http ports configured in DSM (443 and 80).<br/> 6. Made Check Access from Internet 50% faster.<br/> 7. Updated the Help and About tabs."
+      "download_count": 5138,
+      "recent_download_count": 5138,
+      "changelog": "1. Changed so when the Syno Toolbox is partially hidden by another window clicking anywhere in any Syno Toolbox tab will bring it to the front.<br/> 2. Previously only worked for the Info and Tools tabs.<br/> 3. Updated the Failed Logins module so when DSM resets it's connection database recent failed logins aren't lost.<br/> 4. Updated the Packages tab to now show an error message if there is an error instead forever showing Loading...<br/> 5. Bug fix for Enable Secure Erase showing an error on non-x86_64 models.<br/> 6. Bug fix for the Packages tab never loading on DSM 6 (broken since v1.0.36).<br/> 7. Bug fix for Check QuickConnect in DSM 6 always showing \"Error: Could not read QuickConnect state\".<br/> 8. Bug fix for DSM 6 showing \"WARNING: At risk of critical vulnerabilities...\" when the latest DSM 6.2.4 is already installed."
     },
     {
       "package": "Syno_Toolbox",
-      "version": "1.0.36",
+      "version": "1.0.41",
       "dname": "Syno Toolbox",
       "desc": "Package containing many 007revad scripts that are too small to have their own package, as well as new ones that were never released as a script",
       "maintainer": "007revad",
@@ -1502,7 +1500,43 @@
       "distributor_url": "https://github.com/007revad/Syno_Toolbox",
       "support_url": "https://github.com/007revad/Syno_Toolbox/issues",
       "report_url": "https://github.com/007revad/Syno_Toolbox/issues",
-      "link": "https://github.com/007revad/Syno_Toolbox/releases/download/v1.0.36/SynoToolbox-armv8-v1.0.36-DSM-6.x.spk",
+      "link": "https://github.com/007revad/Syno_Toolbox/releases/download/v1.0.41/SynoToolbox-armv7-v1.0.41-DSM-7.x.spk",
+      "arch": "alpine alpine4k armada370 armada375 armada38x armadaxp monaco comcerto2k",
+      "exclude_arch": null,
+      "exclude_model": null,
+      "firmware": "7.0-40337",
+      "os_max_ver": null,
+      "thumbnail": [
+        "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_72.png",
+        "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_256.png"
+      ],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_3.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_4.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_5.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_6.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_7.png"
+      ],
+      "beta": false,
+      "size": 972800,
+      "download_count": 5138,
+      "recent_download_count": 5138,
+      "changelog": "1. Changed so when the Syno Toolbox is partially hidden by another window clicking anywhere in any Syno Toolbox tab will bring it to the front.<br/> 2. Previously only worked for the Info and Tools tabs.<br/> 3. Updated the Failed Logins module so when DSM resets it's connection database recent failed logins aren't lost.<br/> 4. Updated the Packages tab to now show an error message if there is an error instead forever showing Loading...<br/> 5. Bug fix for Enable Secure Erase showing an error on non-x86_64 models.<br/> 6. Bug fix for the Packages tab never loading on DSM 6 (broken since v1.0.36).<br/> 7. Bug fix for Check QuickConnect in DSM 6 always showing \"Error: Could not read QuickConnect state\".<br/> 8. Bug fix for DSM 6 showing \"WARNING: At risk of critical vulnerabilities...\" when the latest DSM 6.2.4 is already installed."
+    },
+    {
+      "package": "Syno_Toolbox",
+      "version": "1.0.41",
+      "dname": "Syno Toolbox",
+      "desc": "Package containing many 007revad scripts that are too small to have their own package, as well as new ones that were never released as a script",
+      "maintainer": "007revad",
+      "maintainer_url": "https://github.com/007revad",
+      "distributor": "007revad",
+      "distributor_url": "https://github.com/007revad/Syno_Toolbox",
+      "support_url": "https://github.com/007revad/Syno_Toolbox/issues",
+      "report_url": "https://github.com/007revad/Syno_Toolbox/issues",
+      "link": "https://github.com/007revad/Syno_Toolbox/releases/download/v1.0.41/SynoToolbox-armv8-v1.0.41-DSM-6.x.spk",
       "arch": "armv8",
       "exclude_arch": null,
       "exclude_model": null,
@@ -1512,16 +1546,24 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_DSM6_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_DSM6_256.png"
       ],
-      "snapshot": [],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_3.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_4.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_5.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_6.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_7.png"
+      ],
       "beta": false,
-      "size": 1013760,
-      "download_count": 3613,
-      "recent_download_count": 3613,
-      "changelog": "1. Added Check Synology Security Advisory module to show when Synology publishes new, or updates existing, Security Advisories.<br/> 2. Includes clickable links to the new or updated security advisory pages.<br/> 3. Added QuickConnect module to show if QuickConnect is enabled and warn if DSM is access via QuickConnect is enabled.<br/> 4. Updated Packages tab's Packages at Risk table to show the type of exploit (PHP2Shell, Plex2Shell etc).<br/> 5. Check Access from Internet now also checks the https and http ports configured in DSM (443 and 80).<br/> 6. Made Check Access from Internet 50% faster.<br/> 7. Updated the Help and About tabs."
+      "size": 1024000,
+      "download_count": 5138,
+      "recent_download_count": 5138,
+      "changelog": "1. Changed so when the Syno Toolbox is partially hidden by another window clicking anywhere in any Syno Toolbox tab will bring it to the front.<br/> 2. Previously only worked for the Info and Tools tabs.<br/> 3. Updated the Failed Logins module so when DSM resets it's connection database recent failed logins aren't lost.<br/> 4. Updated the Packages tab to now show an error message if there is an error instead forever showing Loading...<br/> 5. Bug fix for Enable Secure Erase showing an error on non-x86_64 models.<br/> 6. Bug fix for the Packages tab never loading on DSM 6 (broken since v1.0.36).<br/> 7. Bug fix for Check QuickConnect in DSM 6 always showing \"Error: Could not read QuickConnect state\".<br/> 8. Bug fix for DSM 6 showing \"WARNING: At risk of critical vulnerabilities...\" when the latest DSM 6.2.4 is already installed."
     },
     {
       "package": "Syno_Toolbox",
-      "version": "1.0.36",
+      "version": "1.0.41",
       "dname": "Syno Toolbox",
       "desc": "Package containing many 007revad scripts that are too small to have their own package, as well as new ones that were never released as a script",
       "maintainer": "007revad",
@@ -1530,7 +1572,7 @@
       "distributor_url": "https://github.com/007revad/Syno_Toolbox",
       "support_url": "https://github.com/007revad/Syno_Toolbox/issues",
       "report_url": "https://github.com/007revad/Syno_Toolbox/issues",
-      "link": "https://github.com/007revad/Syno_Toolbox/releases/download/v1.0.36/SynoToolbox-armv8-v1.0.36-DSM-7.x.spk",
+      "link": "https://github.com/007revad/Syno_Toolbox/releases/download/v1.0.41/SynoToolbox-armv8-v1.0.41-DSM-7.x.spk",
       "arch": "armv8",
       "exclude_arch": null,
       "exclude_model": null,
@@ -1540,16 +1582,24 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_256.png"
       ],
-      "snapshot": [],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_3.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_4.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_5.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_6.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_7.png"
+      ],
       "beta": false,
-      "size": 1013760,
-      "download_count": 3613,
-      "recent_download_count": 3613,
-      "changelog": "1. Added Check Synology Security Advisory module to show when Synology publishes new, or updates existing, Security Advisories.<br/> 2. Includes clickable links to the new or updated security advisory pages.<br/> 3. Added QuickConnect module to show if QuickConnect is enabled and warn if DSM is access via QuickConnect is enabled.<br/> 4. Updated Packages tab's Packages at Risk table to show the type of exploit (PHP2Shell, Plex2Shell etc).<br/> 5. Check Access from Internet now also checks the https and http ports configured in DSM (443 and 80).<br/> 6. Made Check Access from Internet 50% faster.<br/> 7. Updated the Help and About tabs."
+      "size": 1024000,
+      "download_count": 5138,
+      "recent_download_count": 5138,
+      "changelog": "1. Changed so when the Syno Toolbox is partially hidden by another window clicking anywhere in any Syno Toolbox tab will bring it to the front.<br/> 2. Previously only worked for the Info and Tools tabs.<br/> 3. Updated the Failed Logins module so when DSM resets it's connection database recent failed logins aren't lost.<br/> 4. Updated the Packages tab to now show an error message if there is an error instead forever showing Loading...<br/> 5. Bug fix for Enable Secure Erase showing an error on non-x86_64 models.<br/> 6. Bug fix for the Packages tab never loading on DSM 6 (broken since v1.0.36).<br/> 7. Bug fix for Check QuickConnect in DSM 6 always showing \"Error: Could not read QuickConnect state\".<br/> 8. Bug fix for DSM 6 showing \"WARNING: At risk of critical vulnerabilities...\" when the latest DSM 6.2.4 is already installed."
     },
     {
       "package": "Syno_Toolbox",
-      "version": "1.0.36",
+      "version": "1.0.41",
       "dname": "Syno Toolbox",
       "desc": "Package containing many 007revad scripts that are too small to have their own package, as well as new ones that were never released as a script",
       "maintainer": "007revad",
@@ -1558,7 +1608,7 @@
       "distributor_url": "https://github.com/007revad/Syno_Toolbox",
       "support_url": "https://github.com/007revad/Syno_Toolbox/issues",
       "report_url": "https://github.com/007revad/Syno_Toolbox/issues",
-      "link": "https://github.com/007revad/Syno_Toolbox/releases/download/v1.0.36/SynoToolbox-i686-v1.0.36-DSM-6.x.spk",
+      "link": "https://github.com/007revad/Syno_Toolbox/releases/download/v1.0.41/SynoToolbox-i686-v1.0.41-DSM-6.x.spk",
       "arch": "evansport",
       "exclude_arch": null,
       "exclude_model": null,
@@ -1568,44 +1618,24 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_DSM6_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_DSM6_256.png"
       ],
-      "snapshot": [],
-      "beta": false,
-      "size": 1075200,
-      "download_count": 3613,
-      "recent_download_count": 3613,
-      "changelog": "1. Added Check Synology Security Advisory module to show when Synology publishes new, or updates existing, Security Advisories.<br/> 2. Includes clickable links to the new or updated security advisory pages.<br/> 3. Added QuickConnect module to show if QuickConnect is enabled and warn if DSM is access via QuickConnect is enabled.<br/> 4. Updated Packages tab's Packages at Risk table to show the type of exploit (PHP2Shell, Plex2Shell etc).<br/> 5. Check Access from Internet now also checks the https and http ports configured in DSM (443 and 80).<br/> 6. Made Check Access from Internet 50% faster.<br/> 7. Updated the Help and About tabs."
-    },
-    {
-      "package": "Syno_Toolbox",
-      "version": "1.0.36",
-      "dname": "Syno Toolbox",
-      "desc": "Package containing many 007revad scripts that are too small to have their own package, as well as new ones that were never released as a script",
-      "maintainer": "007revad",
-      "maintainer_url": "https://github.com/007revad",
-      "distributor": "007revad",
-      "distributor_url": "https://github.com/007revad/Syno_Toolbox",
-      "support_url": "https://github.com/007revad/Syno_Toolbox/issues",
-      "report_url": "https://github.com/007revad/Syno_Toolbox/issues",
-      "link": "https://github.com/007revad/Syno_Toolbox/releases/download/v1.0.36/SynoToolbox-i686-v1.0.36-DSM-7.x.spk",
-      "arch": "evansport",
-      "exclude_arch": null,
-      "exclude_model": null,
-      "firmware": "7.0-40337",
-      "os_max_ver": null,
-      "thumbnail": [
-        "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_72.png",
-        "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_256.png"
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_3.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_4.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_5.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_6.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_7.png"
       ],
-      "snapshot": [],
       "beta": false,
       "size": 1085440,
-      "download_count": 3613,
-      "recent_download_count": 3613,
-      "changelog": "1. Added Check Synology Security Advisory module to show when Synology publishes new, or updates existing, Security Advisories.<br/> 2. Includes clickable links to the new or updated security advisory pages.<br/> 3. Added QuickConnect module to show if QuickConnect is enabled and warn if DSM is access via QuickConnect is enabled.<br/> 4. Updated Packages tab's Packages at Risk table to show the type of exploit (PHP2Shell, Plex2Shell etc).<br/> 5. Check Access from Internet now also checks the https and http ports configured in DSM (443 and 80).<br/> 6. Made Check Access from Internet 50% faster.<br/> 7. Updated the Help and About tabs."
+      "download_count": 5138,
+      "recent_download_count": 5138,
+      "changelog": "1. Changed so when the Syno Toolbox is partially hidden by another window clicking anywhere in any Syno Toolbox tab will bring it to the front.<br/> 2. Previously only worked for the Info and Tools tabs.<br/> 3. Updated the Failed Logins module so when DSM resets it's connection database recent failed logins aren't lost.<br/> 4. Updated the Packages tab to now show an error message if there is an error instead forever showing Loading...<br/> 5. Bug fix for Enable Secure Erase showing an error on non-x86_64 models.<br/> 6. Bug fix for the Packages tab never loading on DSM 6 (broken since v1.0.36).<br/> 7. Bug fix for Check QuickConnect in DSM 6 always showing \"Error: Could not read QuickConnect state\".<br/> 8. Bug fix for DSM 6 showing \"WARNING: At risk of critical vulnerabilities...\" when the latest DSM 6.2.4 is already installed."
     },
     {
       "package": "Syno_Toolbox",
-      "version": "1.0.36",
+      "version": "1.0.41",
       "dname": "Syno Toolbox",
       "desc": "Package containing many 007revad scripts that are too small to have their own package, as well as new ones that were never released as a script",
       "maintainer": "007revad",
@@ -1614,7 +1644,43 @@
       "distributor_url": "https://github.com/007revad/Syno_Toolbox",
       "support_url": "https://github.com/007revad/Syno_Toolbox/issues",
       "report_url": "https://github.com/007revad/Syno_Toolbox/issues",
-      "link": "https://github.com/007revad/Syno_Toolbox/releases/download/v1.0.36/SynoToolbox-x86_64-v1.0.36-DSM-6.x.spk",
+      "link": "https://github.com/007revad/Syno_Toolbox/releases/download/v1.0.41/SynoToolbox-i686-v1.0.41-DSM-7.x.spk",
+      "arch": "evansport",
+      "exclude_arch": null,
+      "exclude_model": null,
+      "firmware": "7.0-40337",
+      "os_max_ver": null,
+      "thumbnail": [
+        "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_72.png",
+        "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_256.png"
+      ],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_3.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_4.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_5.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_6.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_7.png"
+      ],
+      "beta": false,
+      "size": 1095680,
+      "download_count": 5138,
+      "recent_download_count": 5138,
+      "changelog": "1. Changed so when the Syno Toolbox is partially hidden by another window clicking anywhere in any Syno Toolbox tab will bring it to the front.<br/> 2. Previously only worked for the Info and Tools tabs.<br/> 3. Updated the Failed Logins module so when DSM resets it's connection database recent failed logins aren't lost.<br/> 4. Updated the Packages tab to now show an error message if there is an error instead forever showing Loading...<br/> 5. Bug fix for Enable Secure Erase showing an error on non-x86_64 models.<br/> 6. Bug fix for the Packages tab never loading on DSM 6 (broken since v1.0.36).<br/> 7. Bug fix for Check QuickConnect in DSM 6 always showing \"Error: Could not read QuickConnect state\".<br/> 8. Bug fix for DSM 6 showing \"WARNING: At risk of critical vulnerabilities...\" when the latest DSM 6.2.4 is already installed."
+    },
+    {
+      "package": "Syno_Toolbox",
+      "version": "1.0.41",
+      "dname": "Syno Toolbox",
+      "desc": "Package containing many 007revad scripts that are too small to have their own package, as well as new ones that were never released as a script",
+      "maintainer": "007revad",
+      "maintainer_url": "https://github.com/007revad",
+      "distributor": "007revad",
+      "distributor_url": "https://github.com/007revad/Syno_Toolbox",
+      "support_url": "https://github.com/007revad/Syno_Toolbox/issues",
+      "report_url": "https://github.com/007revad/Syno_Toolbox/issues",
+      "link": "https://github.com/007revad/Syno_Toolbox/releases/download/v1.0.41/SynoToolbox-x86_64-v1.0.41-DSM-6.x.spk",
       "arch": "x86_64",
       "exclude_arch": null,
       "exclude_model": null,
@@ -1624,16 +1690,24 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_DSM6_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_DSM6_256.png"
       ],
-      "snapshot": [],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_3.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_4.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_5.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_6.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_DSM6_7.png"
+      ],
       "beta": false,
-      "size": 1064960,
-      "download_count": 3613,
-      "recent_download_count": 3613,
-      "changelog": "1. Added Check Synology Security Advisory module to show when Synology publishes new, or updates existing, Security Advisories.<br/> 2. Includes clickable links to the new or updated security advisory pages.<br/> 3. Added QuickConnect module to show if QuickConnect is enabled and warn if DSM is access via QuickConnect is enabled.<br/> 4. Updated Packages tab's Packages at Risk table to show the type of exploit (PHP2Shell, Plex2Shell etc).<br/> 5. Check Access from Internet now also checks the https and http ports configured in DSM (443 and 80).<br/> 6. Made Check Access from Internet 50% faster.<br/> 7. Updated the Help and About tabs."
+      "size": 1075200,
+      "download_count": 5138,
+      "recent_download_count": 5138,
+      "changelog": "1. Changed so when the Syno Toolbox is partially hidden by another window clicking anywhere in any Syno Toolbox tab will bring it to the front.<br/> 2. Previously only worked for the Info and Tools tabs.<br/> 3. Updated the Failed Logins module so when DSM resets it's connection database recent failed logins aren't lost.<br/> 4. Updated the Packages tab to now show an error message if there is an error instead forever showing Loading...<br/> 5. Bug fix for Enable Secure Erase showing an error on non-x86_64 models.<br/> 6. Bug fix for the Packages tab never loading on DSM 6 (broken since v1.0.36).<br/> 7. Bug fix for Check QuickConnect in DSM 6 always showing \"Error: Could not read QuickConnect state\".<br/> 8. Bug fix for DSM 6 showing \"WARNING: At risk of critical vulnerabilities...\" when the latest DSM 6.2.4 is already installed."
     },
     {
       "package": "Syno_Toolbox",
-      "version": "1.0.36",
+      "version": "1.0.41",
       "dname": "Syno Toolbox",
       "desc": "Package containing many 007revad scripts that are too small to have their own package, as well as new ones that were never released as a script",
       "maintainer": "007revad",
@@ -1642,7 +1716,7 @@
       "distributor_url": "https://github.com/007revad/Syno_Toolbox",
       "support_url": "https://github.com/007revad/Syno_Toolbox/issues",
       "report_url": "https://github.com/007revad/Syno_Toolbox/issues",
-      "link": "https://github.com/007revad/Syno_Toolbox/releases/download/v1.0.36/SynoToolbox-x86_64-v1.0.36-DSM-7.x.spk",
+      "link": "https://github.com/007revad/Syno_Toolbox/releases/download/v1.0.41/SynoToolbox-x86_64-v1.0.41-DSM-7.x.spk",
       "arch": "x86_64",
       "exclude_arch": null,
       "exclude_model": null,
@@ -1652,16 +1726,24 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/Syno_Toolbox_256.png"
       ],
-      "snapshot": [],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_3.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_4.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_5.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_6.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/Syno_Toolbox_7.png"
+      ],
       "beta": false,
-      "size": 1075200,
-      "download_count": 3613,
-      "recent_download_count": 3613,
-      "changelog": "1. Added Check Synology Security Advisory module to show when Synology publishes new, or updates existing, Security Advisories.<br/> 2. Includes clickable links to the new or updated security advisory pages.<br/> 3. Added QuickConnect module to show if QuickConnect is enabled and warn if DSM is access via QuickConnect is enabled.<br/> 4. Updated Packages tab's Packages at Risk table to show the type of exploit (PHP2Shell, Plex2Shell etc).<br/> 5. Check Access from Internet now also checks the https and http ports configured in DSM (443 and 80).<br/> 6. Made Check Access from Internet 50% faster.<br/> 7. Updated the Help and About tabs."
+      "size": 1085440,
+      "download_count": 5138,
+      "recent_download_count": 5138,
+      "changelog": "1. Changed so when the Syno Toolbox is partially hidden by another window clicking anywhere in any Syno Toolbox tab will bring it to the front.<br/> 2. Previously only worked for the Info and Tools tabs.<br/> 3. Updated the Failed Logins module so when DSM resets it's connection database recent failed logins aren't lost.<br/> 4. Updated the Packages tab to now show an error message if there is an error instead forever showing Loading...<br/> 5. Bug fix for Enable Secure Erase showing an error on non-x86_64 models.<br/> 6. Bug fix for the Packages tab never loading on DSM 6 (broken since v1.0.36).<br/> 7. Bug fix for Check QuickConnect in DSM 6 always showing \"Error: Could not read QuickConnect state\".<br/> 8. Bug fix for DSM 6 showing \"WARNING: At risk of critical vulnerabilities...\" when the latest DSM 6.2.4 is already installed."
     },
     {
       "package": "App_Mover",
-      "version": "1.0.3",
+      "version": "1.1.5",
       "dname": "App Mover",
       "desc": "Move, back up and restore Synology packages",
       "maintainer": "007revad",
@@ -1670,7 +1752,7 @@
       "distributor_url": "https://github.com/007revad/Syno_App_Mover",
       "support_url": "https://github.com/007revad/Syno_App_Mover/issues",
       "report_url": "https://github.com/007revad/Syno_App_Mover/issues",
-      "link": "https://github.com/007revad/Syno_App_Mover/releases/download/v1.0.3/App_Mover-noarch-v1.0.3-DSM-6.x.spk",
+      "link": "https://github.com/007revad/Syno_App_Mover/releases/download/v1.1.5/App_Mover-noarch-v1.1.5-DSM-6.x.spk",
       "arch": "noarch",
       "exclude_arch": null,
       "exclude_model": null,
@@ -1680,16 +1762,22 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/App_Mover_DSM6_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/App_Mover_DSM6_256.png"
       ],
-      "snapshot": [],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_DSM6_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_DSM6_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_DSM6_3.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_DSM6_4.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_DSM6_5.png"
+      ],
       "beta": false,
-      "size": 1228800,
-      "download_count": 1417,
-      "recent_download_count": 1417,
-      "changelog": "1. Changed to update /volumeN backup path in config file if the shared folder has been moved to a different volume.<br/> 2. Improved the messages when clicking on Backup or Restore when you haven't set the backup path.<br/> 3. Changed package's icon to be larger."
+      "size": 419840,
+      "download_count": 2118,
+      "recent_download_count": 2118,
+      "changelog": "1. Changed to update /volumeN backup path in config file if the shared folder has been moved to a different volume."
     },
     {
       "package": "App_Mover",
-      "version": "1.0.3",
+      "version": "1.1.5",
       "dname": "App Mover",
       "desc": "Move, back up and restore Synology packages",
       "maintainer": "007revad",
@@ -1698,7 +1786,7 @@
       "distributor_url": "https://github.com/007revad/Syno_App_Mover",
       "support_url": "https://github.com/007revad/Syno_App_Mover/issues",
       "report_url": "https://github.com/007revad/Syno_App_Mover/issues",
-      "link": "https://github.com/007revad/Syno_App_Mover/releases/download/v1.0.3/App_Mover-armv7-v1.0.3-DSM-7.x.spk",
+      "link": "https://github.com/007revad/Syno_App_Mover/releases/download/v1.1.5/App_Mover-armv7-v1.1.5-DSM-7.x.spk",
       "arch": "alpine alpine4k armada370 armada375 armada38x armadaxp monaco comcerto2k",
       "exclude_arch": null,
       "exclude_model": null,
@@ -1708,16 +1796,22 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/App_Mover_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/App_Mover_256.png"
       ],
-      "snapshot": [],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_3.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_4.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_5.png"
+      ],
       "beta": false,
-      "size": 1116160,
-      "download_count": 1417,
-      "recent_download_count": 1417,
-      "changelog": "1. Changed to update /volumeN backup path in config file if the shared folder has been moved to a different volume.<br/> 2. Improved the messages when clicking on Backup or Restore when you haven't set the backup path.<br/> 3. Changed package's icon to be larger."
+      "size": 358400,
+      "download_count": 2118,
+      "recent_download_count": 2118,
+      "changelog": "1. Changed to update /volumeN backup path in config file if the shared folder has been moved to a different volume."
     },
     {
       "package": "App_Mover",
-      "version": "1.0.3",
+      "version": "1.1.5",
       "dname": "App Mover",
       "desc": "Move, back up and restore Synology packages",
       "maintainer": "007revad",
@@ -1726,7 +1820,7 @@
       "distributor_url": "https://github.com/007revad/Syno_App_Mover",
       "support_url": "https://github.com/007revad/Syno_App_Mover/issues",
       "report_url": "https://github.com/007revad/Syno_App_Mover/issues",
-      "link": "https://github.com/007revad/Syno_App_Mover/releases/download/v1.0.3/App_Mover-armv8-v1.0.3-DSM-7.x.spk",
+      "link": "https://github.com/007revad/Syno_App_Mover/releases/download/v1.1.5/App_Mover-armv8-v1.1.5-DSM-7.x.spk",
       "arch": "armv8",
       "exclude_arch": null,
       "exclude_model": null,
@@ -1736,16 +1830,22 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/App_Mover_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/App_Mover_256.png"
       ],
-      "snapshot": [],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_3.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_4.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_5.png"
+      ],
       "beta": false,
-      "size": 1177600,
-      "download_count": 1417,
-      "recent_download_count": 1417,
-      "changelog": "1. Changed to update /volumeN backup path in config file if the shared folder has been moved to a different volume.<br/> 2. Improved the messages when clicking on Backup or Restore when you haven't set the backup path.<br/> 3. Changed package's icon to be larger."
+      "size": 389120,
+      "download_count": 2118,
+      "recent_download_count": 2118,
+      "changelog": "1. Changed to update /volumeN backup path in config file if the shared folder has been moved to a different volume."
     },
     {
       "package": "App_Mover",
-      "version": "1.0.3",
+      "version": "1.1.5",
       "dname": "App Mover",
       "desc": "Move, back up and restore Synology packages",
       "maintainer": "007revad",
@@ -1754,7 +1854,7 @@
       "distributor_url": "https://github.com/007revad/Syno_App_Mover",
       "support_url": "https://github.com/007revad/Syno_App_Mover/issues",
       "report_url": "https://github.com/007revad/Syno_App_Mover/issues",
-      "link": "https://github.com/007revad/Syno_App_Mover/releases/download/v1.0.3/App_Mover-i686-v1.0.3-DSM-7.x.spk",
+      "link": "https://github.com/007revad/Syno_App_Mover/releases/download/v1.1.5/App_Mover-i686-v1.1.5-DSM-7.x.spk",
       "arch": "evansport",
       "exclude_arch": null,
       "exclude_model": null,
@@ -1764,16 +1864,22 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/App_Mover_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/App_Mover_256.png"
       ],
-      "snapshot": [],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_3.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_4.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_5.png"
+      ],
       "beta": false,
-      "size": 1198080,
-      "download_count": 1417,
-      "recent_download_count": 1417,
-      "changelog": "1. Changed to update /volumeN backup path in config file if the shared folder has been moved to a different volume.<br/> 2. Improved the messages when clicking on Backup or Restore when you haven't set the backup path.<br/> 3. Changed package's icon to be larger."
+      "size": 430080,
+      "download_count": 2118,
+      "recent_download_count": 2118,
+      "changelog": "1. Changed to update /volumeN backup path in config file if the shared folder has been moved to a different volume."
     },
     {
       "package": "App_Mover",
-      "version": "1.0.3",
+      "version": "1.1.5",
       "dname": "App Mover",
       "desc": "Move, back up and restore Synology packages",
       "maintainer": "007revad",
@@ -1782,7 +1888,7 @@
       "distributor_url": "https://github.com/007revad/Syno_App_Mover",
       "support_url": "https://github.com/007revad/Syno_App_Mover/issues",
       "report_url": "https://github.com/007revad/Syno_App_Mover/issues",
-      "link": "https://github.com/007revad/Syno_App_Mover/releases/download/v1.0.3/App_Mover-x86_64-v1.0.3-DSM-7.x.spk",
+      "link": "https://github.com/007revad/Syno_App_Mover/releases/download/v1.1.5/App_Mover-x86_64-v1.1.5-DSM-7.x.spk",
       "arch": "x86_64",
       "exclude_arch": null,
       "exclude_model": null,
@@ -1792,12 +1898,18 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/App_Mover_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/App_Mover_256.png"
       ],
-      "snapshot": [],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_3.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_4.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/App_Mover_5.png"
+      ],
       "beta": false,
-      "size": 1228800,
-      "download_count": 1417,
-      "recent_download_count": 1417,
-      "changelog": "1. Changed to update /volumeN backup path in config file if the shared folder has been moved to a different volume.<br/> 2. Improved the messages when clicking on Backup or Restore when you haven't set the backup path.<br/> 3. Changed package's icon to be larger."
+      "size": 430080,
+      "download_count": 2118,
+      "recent_download_count": 2118,
+      "changelog": "1. Changed to update /volumeN backup path in config file if the shared folder has been moved to a different volume."
     },
     {
       "package": "medusa",
@@ -1825,8 +1937,8 @@
       ],
       "beta": false,
       "size": 112640,
-      "download_count": 52,
-      "recent_download_count": 52,
+      "download_count": 103,
+      "recent_download_count": 103,
       "changelog": "1. First release of 007revad's Medusa package. Upgrades over BenjV's Medusa package and keeps your existing config, database and cache.<br/> 2. Requires SynoCommunity Git and Python 3.14 packages.<br/> 3. Medusa is cloned from GitHub, so Medusa's \"Update Now\" keeps working.<br/> 4. Bug fix for \"Sorry, requires Python 3.10 and above\". The newest installed Python that meets Medusa's minimum version is now used (Python 3.9 is no longer supported).<br/> 5. Bug fix for Medusa's web UI \"Restart\" and \"Update Now\" hanging on \"Performing Restart\".<br/> 6. Medusa is now run by a small supervisor, which picks the Python version again each time Medusa restarts.<br/> 7. Medusa's \"Shutdown\" button now restarts Medusa instead of stopping it. Use Package Center to stop Medusa.<br/> 8. Package Center no longer shows a \"Send Term signal to package\" message when stopping Medusa.<br/> 9. The supervisor's log is saved in the package's var folder as supervisor.log.<br/> 10. Uninstalling the package asks the user if they want to delete Medusa's data (config, database, cache). Keeping it is the default, so the data is still there if you reinstall. Upgrading never deletes data."
     },
     {
@@ -1853,8 +1965,8 @@
       "snapshot": [],
       "beta": false,
       "size": 532480,
-      "download_count": 13137,
-      "recent_download_count": 13137,
+      "download_count": 13545,
+      "recent_download_count": 13545,
       "changelog": ""
     },
     {
@@ -1881,8 +1993,8 @@
       "snapshot": [],
       "beta": false,
       "size": 11438080,
-      "download_count": 1456,
-      "recent_download_count": 1456,
+      "download_count": 1512,
+      "recent_download_count": 1512,
       "dname_enu": "AutoPilot",
       "dname_ger": "AutoPilot",
       "desc_enu": "AutoPilot for external drives enables shell script instructions to be executed automatically after connecting an external data carrier. After execution, the external data medium can be automatically ejected again if desired.",
@@ -1914,8 +2026,8 @@
       "snapshot": [],
       "beta": false,
       "size": 10516480,
-      "download_count": 2467,
-      "recent_download_count": 2467,
+      "download_count": 2659,
+      "recent_download_count": 2659,
       "dname_enu": "LogAnalysis",
       "dname_ger": "LogAnalysis",
       "desc_enu": "The Linux system on which the DSM is based logs all events, problems and errors of the system and running services in so-called log files. This information is stored in various text files, which are usually located in the /var/log folder and in connected subfolders. The viewing of these text files is normally done in any editor, which is executed via the terminal. Within Synology DiskStation Manager (DSM), these files can now be conveniently viewed and searched using the GUI of LogAnalysis.",
@@ -1947,8 +2059,8 @@
       "snapshot": [],
       "beta": false,
       "size": 829440,
-      "download_count": 930,
-      "recent_download_count": 930,
+      "download_count": 977,
+      "recent_download_count": 977,
       "dname_enu": "Autorun",
       "dname_chs": "自动运行",
       "dname_ger": "Autorun",
@@ -2006,11 +2118,16 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/synOCR_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/synOCR_256.png"
       ],
-      "snapshot": [],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/synOCR_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/synOCR_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/synOCR_3.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/synOCR_4.png"
+      ],
       "beta": false,
       "size": 2691584,
-      "download_count": 7854,
-      "recent_download_count": 7854,
+      "download_count": 8464,
+      "recent_download_count": 8464,
       "dname_enu": "synOCR",
       "dname_ger": "synOCR",
       "desc_trk": "synOCR, Docker konteyneri OCRmyPDF için basit bir GUI'dir. Bununla PDF belgelerine kolayca OCR uygulayabilirsiniz. synOCR daha sonra belgelerdeki etiketleri ve tarihleri arayabilir, bunları ayrı bir desene göre yeniden adlandırabilir ve kategorilere göre alt klasörler halinde sıralayabilir. Sabit bağlantılar kullanıldığında, bir belgenin birkaç kategori klasörüne ayrılması gerekiyorsa, depolama alanı gereksinimi artmaz.",
@@ -2055,11 +2172,13 @@
         "https://007revad.github.io/spkrepo_test/thumbnails/AutoBan_72.png",
         "https://007revad.github.io/spkrepo_test/thumbnails/AutoBan_256.png"
       ],
-      "snapshot": [],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/AutoBan_1.png"
+      ],
       "beta": false,
       "size": 19087872,
-      "download_count": 319,
-      "recent_download_count": 319,
+      "download_count": 453,
+      "recent_download_count": 453,
       "dname_ger": "AutoBan",
       "desc_enu": "Automatically imports IP block lists into the DSM IP block list.",
       "desc_cht": "自動將 IP 封鎖清單匯入 DSM 的 IP 封鎖清單。",
@@ -2107,8 +2226,8 @@
       "snapshot": [],
       "beta": false,
       "size": 2928640,
-      "download_count": 864,
-      "recent_download_count": 864,
+      "download_count": 1010,
+      "recent_download_count": 1010,
       "desc_ger": "Ein sicheres Terminal für DSM-Administratoren direkt vom DSM-Desktop öffnen.",
       "changelog": ""
     },
@@ -2136,8 +2255,8 @@
       "snapshot": [],
       "beta": false,
       "size": 3430400,
-      "download_count": 207,
-      "recent_download_count": 207,
+      "download_count": 258,
+      "recent_download_count": 258,
       "changelog": ""
     },
     {
@@ -2164,8 +2283,8 @@
       "snapshot": [],
       "beta": false,
       "size": 880640,
-      "download_count": 29189,
-      "recent_download_count": 29189,
+      "download_count": 29552,
+      "recent_download_count": 29552,
       "changelog": "AirConnect-Synology packaging:<br/> 1. Added: Separate packages for Synology Routers.<br/> 2. Fixed: Updates work on Synology Routers again.<br/> <br/> Bundled AirConnect 1.12.4:<br/> - fix crosstool regression<br/> <br/> Full packaging changelog: https://github.com/eizedev/AirConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full AirConnect changelog: https://github.com/philippe44/AirConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2192,8 +2311,8 @@
       "snapshot": [],
       "beta": false,
       "size": 727040,
-      "download_count": 29189,
-      "recent_download_count": 29189,
+      "download_count": 29552,
+      "recent_download_count": 29552,
       "changelog": "AirConnect-Synology packaging:<br/> 1. Added: Separate packages for Synology Routers.<br/> 2. Fixed: Updates work on Synology Routers again.<br/> <br/> Bundled AirConnect 1.12.4:<br/> - fix crosstool regression<br/> <br/> Full packaging changelog: https://github.com/eizedev/AirConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full AirConnect changelog: https://github.com/philippe44/AirConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2220,8 +2339,8 @@
       "snapshot": [],
       "beta": false,
       "size": 788480,
-      "download_count": 29189,
-      "recent_download_count": 29189,
+      "download_count": 29552,
+      "recent_download_count": 29552,
       "changelog": "AirConnect-Synology packaging:<br/> 1. Added: Separate packages for Synology Routers.<br/> 2. Fixed: Updates work on Synology Routers again.<br/> <br/> Bundled AirConnect 1.12.4:<br/> - fix crosstool regression<br/> <br/> Full packaging changelog: https://github.com/eizedev/AirConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full AirConnect changelog: https://github.com/philippe44/AirConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2248,8 +2367,8 @@
       "snapshot": [],
       "beta": false,
       "size": 931840,
-      "download_count": 29189,
-      "recent_download_count": 29189,
+      "download_count": 29552,
+      "recent_download_count": 29552,
       "changelog": "AirConnect-Synology packaging:<br/> 1. Added: Separate packages for Synology Routers.<br/> 2. Fixed: Updates work on Synology Routers again.<br/> <br/> Bundled AirConnect 1.12.4:<br/> - fix crosstool regression<br/> <br/> Full packaging changelog: https://github.com/eizedev/AirConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full AirConnect changelog: https://github.com/philippe44/AirConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2276,8 +2395,8 @@
       "snapshot": [],
       "beta": false,
       "size": 921600,
-      "download_count": 29189,
-      "recent_download_count": 29189,
+      "download_count": 29552,
+      "recent_download_count": 29552,
       "changelog": "AirConnect-Synology packaging:<br/> 1. Added: Separate packages for Synology Routers.<br/> 2. Fixed: Updates work on Synology Routers again.<br/> <br/> Bundled AirConnect 1.12.4:<br/> - fix crosstool regression<br/> <br/> Full packaging changelog: https://github.com/eizedev/AirConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full AirConnect changelog: https://github.com/philippe44/AirConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2304,8 +2423,8 @@
       "snapshot": [],
       "beta": false,
       "size": 952320,
-      "download_count": 29189,
-      "recent_download_count": 29189,
+      "download_count": 29552,
+      "recent_download_count": 29552,
       "changelog": "AirConnect-Synology packaging:<br/> 1. Added: Separate packages for Synology Routers.<br/> 2. Fixed: Updates work on Synology Routers again.<br/> <br/> Bundled AirConnect 1.12.4:<br/> - fix crosstool regression<br/> <br/> Full packaging changelog: https://github.com/eizedev/AirConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full AirConnect changelog: https://github.com/philippe44/AirConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2332,8 +2451,8 @@
       "snapshot": [],
       "beta": false,
       "size": 880640,
-      "download_count": 29189,
-      "recent_download_count": 29189,
+      "download_count": 29552,
+      "recent_download_count": 29552,
       "changelog": "AirConnect-Synology packaging:<br/> 1. Added: Separate packages for Synology Routers.<br/> 2. Fixed: Updates work on Synology Routers again.<br/> <br/> Bundled AirConnect 1.12.4:<br/> - fix crosstool regression<br/> <br/> Full packaging changelog: https://github.com/eizedev/AirConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full AirConnect changelog: https://github.com/philippe44/AirConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2360,8 +2479,8 @@
       "snapshot": [],
       "beta": false,
       "size": 727040,
-      "download_count": 29189,
-      "recent_download_count": 29189,
+      "download_count": 29552,
+      "recent_download_count": 29552,
       "changelog": "AirConnect-Synology packaging:<br/> 1. Added: Separate packages for Synology Routers.<br/> 2. Fixed: Updates work on Synology Routers again.<br/> <br/> Bundled AirConnect 1.12.4:<br/> - fix crosstool regression<br/> <br/> Full packaging changelog: https://github.com/eizedev/AirConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full AirConnect changelog: https://github.com/philippe44/AirConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2388,8 +2507,8 @@
       "snapshot": [],
       "beta": false,
       "size": 3225600,
-      "download_count": 488,
-      "recent_download_count": 488,
+      "download_count": 673,
+      "recent_download_count": 673,
       "changelog": "SpotConnect-Synology packaging:<br/> 1. Added: Older DSM releases can now run the package.<br/> 2. Changed: SpotConnect updated from 0.20.8 to 0.20.11.<br/> 3. Changed: Sonos speakers no longer get a second Spotify Connect entry from spotupnp.<br/> 4. Fixed: 'What's New' for an automatically published update lists that update's changes.<br/> 5. Fixed: An update stops when it cannot carry your settings over, instead of continuing without them.<br/> 6. Fixed: Package Center shows SpotConnect as running whenever it runs, and Stop always works.<br/> 7. Fixed: Run after one of the two programs crashed no longer starts the other one twice.<br/> 8. Fixed: With both programs switched off in the config, the package is no longer shown as running.<br/> 9. Known issues: spotupnp can still crash after running for days.<br/> 10. Known issues: Sonos speakers with AirPlay 2 still appear as Sonos-<id>+ through spotraop, which names them after their host name and cannot recognise them as Sonos.<br/> <br/> Bundled SpotConnect 0.20.11:<br/> - cspot core fix on readBlock upon EINTR<br/> - spotraop: notifyAudio according to new I/F<br/> <br/> Full packaging changelog: https://github.com/eizedev/SpotConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full SpotConnect changelog: https://github.com/philippe44/SpotConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2416,8 +2535,8 @@
       "snapshot": [],
       "beta": false,
       "size": 2375680,
-      "download_count": 488,
-      "recent_download_count": 488,
+      "download_count": 673,
+      "recent_download_count": 673,
       "changelog": "SpotConnect-Synology packaging:<br/> 1. Added: Older DSM releases can now run the package.<br/> 2. Changed: SpotConnect updated from 0.20.8 to 0.20.11.<br/> 3. Changed: Sonos speakers no longer get a second Spotify Connect entry from spotupnp.<br/> 4. Fixed: 'What's New' for an automatically published update lists that update's changes.<br/> 5. Fixed: An update stops when it cannot carry your settings over, instead of continuing without them.<br/> 6. Fixed: Package Center shows SpotConnect as running whenever it runs, and Stop always works.<br/> 7. Fixed: Run after one of the two programs crashed no longer starts the other one twice.<br/> 8. Fixed: With both programs switched off in the config, the package is no longer shown as running.<br/> 9. Known issues: spotupnp can still crash after running for days.<br/> 10. Known issues: Sonos speakers with AirPlay 2 still appear as Sonos-<id>+ through spotraop, which names them after their host name and cannot recognise them as Sonos.<br/> <br/> Bundled SpotConnect 0.20.11:<br/> - cspot core fix on readBlock upon EINTR<br/> - spotraop: notifyAudio according to new I/F<br/> <br/> Full packaging changelog: https://github.com/eizedev/SpotConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full SpotConnect changelog: https://github.com/philippe44/SpotConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2444,8 +2563,8 @@
       "snapshot": [],
       "beta": false,
       "size": 2498560,
-      "download_count": 488,
-      "recent_download_count": 488,
+      "download_count": 673,
+      "recent_download_count": 673,
       "changelog": "SpotConnect-Synology packaging:<br/> 1. Added: Older DSM releases can now run the package.<br/> 2. Changed: SpotConnect updated from 0.20.8 to 0.20.11.<br/> 3. Changed: Sonos speakers no longer get a second Spotify Connect entry from spotupnp.<br/> 4. Fixed: 'What's New' for an automatically published update lists that update's changes.<br/> 5. Fixed: An update stops when it cannot carry your settings over, instead of continuing without them.<br/> 6. Fixed: Package Center shows SpotConnect as running whenever it runs, and Stop always works.<br/> 7. Fixed: Run after one of the two programs crashed no longer starts the other one twice.<br/> 8. Fixed: With both programs switched off in the config, the package is no longer shown as running.<br/> 9. Known issues: spotupnp can still crash after running for days.<br/> 10. Known issues: Sonos speakers with AirPlay 2 still appear as Sonos-<id>+ through spotraop, which names them after their host name and cannot recognise them as Sonos.<br/> <br/> Bundled SpotConnect 0.20.11:<br/> - cspot core fix on readBlock upon EINTR<br/> - spotraop: notifyAudio according to new I/F<br/> <br/> Full packaging changelog: https://github.com/eizedev/SpotConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full SpotConnect changelog: https://github.com/philippe44/SpotConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2472,8 +2591,8 @@
       "snapshot": [],
       "beta": false,
       "size": 2918400,
-      "download_count": 488,
-      "recent_download_count": 488,
+      "download_count": 673,
+      "recent_download_count": 673,
       "changelog": "SpotConnect-Synology packaging:<br/> 1. Added: Older DSM releases can now run the package.<br/> 2. Changed: SpotConnect updated from 0.20.8 to 0.20.11.<br/> 3. Changed: Sonos speakers no longer get a second Spotify Connect entry from spotupnp.<br/> 4. Fixed: 'What's New' for an automatically published update lists that update's changes.<br/> 5. Fixed: An update stops when it cannot carry your settings over, instead of continuing without them.<br/> 6. Fixed: Package Center shows SpotConnect as running whenever it runs, and Stop always works.<br/> 7. Fixed: Run after one of the two programs crashed no longer starts the other one twice.<br/> 8. Fixed: With both programs switched off in the config, the package is no longer shown as running.<br/> 9. Known issues: spotupnp can still crash after running for days.<br/> 10. Known issues: Sonos speakers with AirPlay 2 still appear as Sonos-<id>+ through spotraop, which names them after their host name and cannot recognise them as Sonos.<br/> <br/> Bundled SpotConnect 0.20.11:<br/> - cspot core fix on readBlock upon EINTR<br/> - spotraop: notifyAudio according to new I/F<br/> <br/> Full packaging changelog: https://github.com/eizedev/SpotConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full SpotConnect changelog: https://github.com/philippe44/SpotConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2500,8 +2619,8 @@
       "snapshot": [],
       "beta": false,
       "size": 3338240,
-      "download_count": 488,
-      "recent_download_count": 488,
+      "download_count": 673,
+      "recent_download_count": 673,
       "changelog": "SpotConnect-Synology packaging:<br/> 1. Added: Older DSM releases can now run the package.<br/> 2. Changed: SpotConnect updated from 0.20.8 to 0.20.11.<br/> 3. Changed: Sonos speakers no longer get a second Spotify Connect entry from spotupnp.<br/> 4. Fixed: 'What's New' for an automatically published update lists that update's changes.<br/> 5. Fixed: An update stops when it cannot carry your settings over, instead of continuing without them.<br/> 6. Fixed: Package Center shows SpotConnect as running whenever it runs, and Stop always works.<br/> 7. Fixed: Run after one of the two programs crashed no longer starts the other one twice.<br/> 8. Fixed: With both programs switched off in the config, the package is no longer shown as running.<br/> 9. Known issues: spotupnp can still crash after running for days.<br/> 10. Known issues: Sonos speakers with AirPlay 2 still appear as Sonos-<id>+ through spotraop, which names them after their host name and cannot recognise them as Sonos.<br/> <br/> Bundled SpotConnect 0.20.11:<br/> - cspot core fix on readBlock upon EINTR<br/> - spotraop: notifyAudio according to new I/F<br/> <br/> Full packaging changelog: https://github.com/eizedev/SpotConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full SpotConnect changelog: https://github.com/philippe44/SpotConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2528,13 +2647,13 @@
       "snapshot": [],
       "beta": false,
       "size": 3409920,
-      "download_count": 488,
-      "recent_download_count": 488,
+      "download_count": 673,
+      "recent_download_count": 673,
       "changelog": "SpotConnect-Synology packaging:<br/> 1. Added: Older DSM releases can now run the package.<br/> 2. Changed: SpotConnect updated from 0.20.8 to 0.20.11.<br/> 3. Changed: Sonos speakers no longer get a second Spotify Connect entry from spotupnp.<br/> 4. Fixed: 'What's New' for an automatically published update lists that update's changes.<br/> 5. Fixed: An update stops when it cannot carry your settings over, instead of continuing without them.<br/> 6. Fixed: Package Center shows SpotConnect as running whenever it runs, and Stop always works.<br/> 7. Fixed: Run after one of the two programs crashed no longer starts the other one twice.<br/> 8. Fixed: With both programs switched off in the config, the package is no longer shown as running.<br/> 9. Known issues: spotupnp can still crash after running for days.<br/> 10. Known issues: Sonos speakers with AirPlay 2 still appear as Sonos-<id>+ through spotraop, which names them after their host name and cannot recognise them as Sonos.<br/> <br/> Bundled SpotConnect 0.20.11:<br/> - cspot core fix on readBlock upon EINTR<br/> - spotraop: notifyAudio according to new I/F<br/> <br/> Full packaging changelog: https://github.com/eizedev/SpotConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full SpotConnect changelog: https://github.com/philippe44/SpotConnect/blob/HEAD/CHANGELOG"
     },
     {
       "package": "synofile",
-      "version": "0.9.4-0001",
+      "version": "0.9.5-0001",
       "dname": "SynoFile",
       "desc": "A fast, dark file manager for the shared folders, with tabs, a dual pane, eza's icons and colours, fuzzy filter and a detailed transfer dialog: speed chart, time left, pause, speed limit, conflicts file by file, btrfs reflinks and verification.",
       "maintainer": "rylos",
@@ -2543,7 +2662,7 @@
       "distributor_url": "",
       "support_url": "",
       "report_url": "",
-      "link": "https://github.com/rylos/synofile/releases/download/v0.9.4/synofile-0.9.4.spk",
+      "link": "https://github.com/rylos/synofile/releases/download/v0.9.5/synofile-0.9.5.spk",
       "arch": "x86_64",
       "exclude_arch": null,
       "exclude_model": null,
@@ -2555,9 +2674,9 @@
       ],
       "snapshot": [],
       "beta": false,
-      "size": 8038400,
-      "download_count": 512,
-      "recent_download_count": 512,
+      "size": 8058880,
+      "download_count": 697,
+      "recent_download_count": 697,
       "desc_ita": "Un file manager veloce e scuro per le cartelle condivise, con schede, doppio pannello, icone e colori di eza, filtro fuzzy e un dialogo di trasferimento dettagliato: grafico della velocità, tempo rimanente, pausa, limite di velocità, conflitti file per file, reflink btrfs e verifica.",
       "desc_ger": "Ein schneller, dunkler Dateimanager für die freigegebenen Ordner, mit Tabs, geteilter Ansicht, den Symbolen und Farben von eza, unscharfem Filter und einem ausführlichen Übertragungsdialog: Geschwindigkeitsdiagramm, verbleibende Zeit, Anhalten, Geschwindigkeitslimit, Konflikte Datei für Datei, btrfs-Reflinks und Prüfung.",
       "desc_fre": "Un gestionnaire de fichiers rapide et sombre pour les dossiers partagés, avec onglets, double volet, icônes et couleurs d'eza, filtre approximatif et une fenêtre de transfert détaillée : graphique de vitesse, temps restant, pause, limite de vitesse, conflits fichier par fichier, reflinks btrfs et vérification.",
@@ -2566,7 +2685,7 @@
       "desc_ptg": "Um gestor de ficheiros rápido e escuro para as pastas partilhadas, com separadores, painel duplo, os ícones e as cores do eza, filtro aproximado e uma janela de transferência detalhada: gráfico de velocidade, tempo restante, pausa, limite de velocidade, conflitos ficheiro a ficheiro, reflinks btrfs e verificação.",
       "desc_ptb": "Um gerenciador de arquivos rápido e escuro para as pastas compartilhadas, com abas, painel duplo, ícones e cores do eza, filtro fuzzy e uma janela de transferência detalhada: gráfico de velocidade, tempo restante, pausa, limite de velocidade, conflitos arquivo por arquivo, reflinks btrfs e verificação.",
       "desc_plk": "Szybki, ciemny menedżer plików dla folderów współdzielonych, z kartami, podwójnym panelem, ikonami i kolorami eza, filtrem przybliżonym i szczegółowym oknem transferu: wykres prędkości, pozostały czas, wstrzymywanie, limit prędkości, konflikty plik po pliku, reflinki btrfs i weryfikacja.",
-      "changelog": "1. Always full dates (Settings › List): day, month, year and time for every file (\"7 Apr 2026 10:00\"), instead of the time for the last six months and the year for older ones; the Modified column widens to fit.<br/> 2. The dates of the Modified column line up again: the spaces that align them were lost on the page, and month names now take one width in every language."
+      "changelog": "1. Safer with servers (SMB, SFTP):<br/> 2. A name a server lists can no longer lead a copy outside the destination folder.<br/> 3. Copying, moving or deleting a folder on a server no longer goes into the links inside it: a move could empty the folder a link led to, and a link to its own parent went round for ever.<br/> 4. Editing a connection to point at another server forgets the saved password instead of sending it there.<br/> 5. A broken answer from a server is an error, not a crash.<br/> 6. Transfers:<br/> 7. A temporary file of a running transfer is never removed by another one writing the same name.<br/> 8. An extraction goes on after an item that fails, and says so when a file stands where a folder should go.<br/> 9. Too many transfers waiting, or a Retry while temporary files are being cleaned up, answer \"try again shortly\".<br/> 10. Archives with very large user ids and progress on archives past 4 GiB are right.<br/> 11. Undo of a move never overwrites what appeared at the origin since: it asks.<br/> 12. The interface:<br/> 13. Answers for a folder already left are ignored (listing, opened folders, preview, comparison).<br/> 14. Two menus opened in a row no longer take the keyboard for good.<br/> 15. A setting changed just before a reload is kept.<br/> 16. Files named like \"constructor\" get their icon.<br/> 17. Text can be dropped into fields.<br/> 18. In batch rename, plain-text replace takes \"$\" as it is.<br/> 19. Long lines no longer freeze the editor.<br/> 20. The rubber band and the cut marks stay fast in big folders.<br/> 21. An archive file can be copied after it was opened.<br/> 22. Videos show \"Resolution\" instead of \"Dimensions\"."
     },
     {
       "package": "btrbk-nas",
@@ -2592,8 +2711,8 @@
       "snapshot": [],
       "beta": false,
       "size": 573440,
-      "download_count": 77,
-      "recent_download_count": 77,
+      "download_count": 113,
+      "recent_download_count": 113,
       "desc_ita": "Visualizza i backup btrbk che arrivano su questo NAS: aggiornamento di ogni subvolume, ricezioni incomplete e i file di ogni snapshot, pronti da scaricare.",
       "desc_ger": "Zeigt die btrbk-Sicherungen, die dieses NAS empfängt: Aktualität jedes Subvolumes, unvollständige Empfänge und die Dateien in jedem Schnappschuss, bereit zum Herunterladen.",
       "desc_fre": "Consultez les sauvegardes btrbk reçues par ce NAS : l'état à jour de chaque sous-volume, les réceptions incomplètes et les fichiers de n'importe quel instantané, prêts à être téléchargés.",
@@ -2628,9 +2747,220 @@
       "snapshot": [],
       "beta": false,
       "size": 34078720,
-      "download_count": 26,
-      "recent_download_count": 26,
+      "download_count": 76,
+      "recent_download_count": 76,
       "desc_fre": "Téléchargez des éléments Internet Archive dans des dossiers dédiés, avec une arborescence claire, des transferts reprenables et une destination configurable. Fenêtre intégrée à DSM.",
+      "changelog": ""
+    },
+    {
+      "package": "dsvideorevival",
+      "version": "0.6.9-0001",
+      "dname": "DS Video Revival",
+      "desc": "Kompatibler Server für die Original-DS-Video-Apps (iOS, Android, Android TV, Apple TV) nach dem Wegfall von Video Station. Wie früher erreichen die Apps die NAS über die normale DSM-Adresse (ohne Portangabe); DSM reicht ihre Aufrufe an dieses Paket weiter. Optional auch für Jellyfin-Apps (Infuse, Swiftfin, Jellyfin für Android TV). Eigenständige Neuentwicklung, enthält keine Synology-Software, kein offizielles Synology-Produkt.",
+      "maintainer": "DS Video Revival Project",
+      "maintainer_url": "https://github.com/Drax1984/DS-Video-Revival",
+      "distributor": "",
+      "distributor_url": "",
+      "support_url": "",
+      "report_url": "",
+      "link": "https://github.com/Drax1984/DS-Video-Revival/releases/download/v0.6.9/dsvideorevival-0.6.9-aarch64.spk",
+      "arch": "armv8",
+      "exclude_arch": null,
+      "exclude_model": null,
+      "firmware": "7.2-64561",
+      "os_max_ver": null,
+      "thumbnail": [
+        "https://007revad.github.io/spkrepo_test/thumbnails/dsvideorevival_72.png",
+        "https://007revad.github.io/spkrepo_test/thumbnails/dsvideorevival_256.png"
+      ],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_3.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_4.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_5.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_6.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_7.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_8.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_9.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_10.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_11.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_12.png"
+      ],
+      "beta": false,
+      "size": 4198400,
+      "download_count": 168,
+      "recent_download_count": 168,
+      "dname_ger": "DS Video Revival",
+      "desc_enu": "Compatible server for the original DS video apps after the removal of Video Station. As before, the apps connect to the regular DSM address; DSM forwards their requests to this package. Optionally also for Jellyfin apps (Infuse, Swiftfin, Jellyfin for Android TV). Independent implementation, contains no Synology software, not affiliated with Synology.",
+      "desc_ger": "Kompatibler Server für die Original-DS-Video-Apps nach dem Wegfall von Video Station. Die Apps verbinden sich wie früher mit der normalen DSM-Adresse. Optional auch für Jellyfin-Apps (Infuse, Swiftfin, Jellyfin für Android TV). Eigenständige Neuentwicklung, kein offizielles Synology-Produkt.",
+      "changelog": ""
+    },
+    {
+      "package": "dsvideorevival",
+      "version": "0.6.9-0001",
+      "dname": "DS Video Revival",
+      "desc": "Kompatibler Server für die Original-DS-Video-Apps (iOS, Android, Android TV, Apple TV) nach dem Wegfall von Video Station. Wie früher erreichen die Apps die NAS über die normale DSM-Adresse (ohne Portangabe); DSM reicht ihre Aufrufe an dieses Paket weiter. Optional auch für Jellyfin-Apps (Infuse, Swiftfin, Jellyfin für Android TV). Eigenständige Neuentwicklung, enthält keine Synology-Software, kein offizielles Synology-Produkt.",
+      "maintainer": "DS Video Revival Project",
+      "maintainer_url": "https://github.com/Drax1984/DS-Video-Revival",
+      "distributor": "",
+      "distributor_url": "",
+      "support_url": "",
+      "report_url": "",
+      "link": "https://github.com/Drax1984/DS-Video-Revival/releases/download/v0.6.9/dsvideorevival-0.6.9-armv7.spk",
+      "arch": "alpine alpine4k armada370 armada375 armada38x armadaxp monaco comcerto2k",
+      "exclude_arch": null,
+      "exclude_model": null,
+      "firmware": "7.2-64561",
+      "os_max_ver": null,
+      "thumbnail": [
+        "https://007revad.github.io/spkrepo_test/thumbnails/dsvideorevival_72.png",
+        "https://007revad.github.io/spkrepo_test/thumbnails/dsvideorevival_256.png"
+      ],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_3.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_4.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_5.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_6.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_7.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_8.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_9.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_10.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_11.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_12.png"
+      ],
+      "beta": false,
+      "size": 4352000,
+      "download_count": 168,
+      "recent_download_count": 168,
+      "dname_ger": "DS Video Revival",
+      "desc_enu": "Compatible server for the original DS video apps after the removal of Video Station. As before, the apps connect to the regular DSM address; DSM forwards their requests to this package. Optionally also for Jellyfin apps (Infuse, Swiftfin, Jellyfin for Android TV). Independent implementation, contains no Synology software, not affiliated with Synology.",
+      "desc_ger": "Kompatibler Server für die Original-DS-Video-Apps nach dem Wegfall von Video Station. Die Apps verbinden sich wie früher mit der normalen DSM-Adresse. Optional auch für Jellyfin-Apps (Infuse, Swiftfin, Jellyfin für Android TV). Eigenständige Neuentwicklung, kein offizielles Synology-Produkt.",
+      "changelog": ""
+    },
+    {
+      "package": "dsvideorevival",
+      "version": "0.6.9-0001",
+      "dname": "DS Video Revival",
+      "desc": "Kompatibler Server für die Original-DS-Video-Apps (iOS, Android, Android TV, Apple TV) nach dem Wegfall von Video Station. Wie früher erreichen die Apps die NAS über die normale DSM-Adresse (ohne Portangabe); DSM reicht ihre Aufrufe an dieses Paket weiter. Optional auch für Jellyfin-Apps (Infuse, Swiftfin, Jellyfin für Android TV). Eigenständige Neuentwicklung, enthält keine Synology-Software, kein offizielles Synology-Produkt.",
+      "maintainer": "DS Video Revival Project",
+      "maintainer_url": "https://github.com/Drax1984/DS-Video-Revival",
+      "distributor": "",
+      "distributor_url": "",
+      "support_url": "",
+      "report_url": "",
+      "link": "https://github.com/Drax1984/DS-Video-Revival/releases/download/v0.6.9/dsvideorevival-0.6.9-x86_64.spk",
+      "arch": "x86_64",
+      "exclude_arch": null,
+      "exclude_model": null,
+      "firmware": "7.2-64561",
+      "os_max_ver": null,
+      "thumbnail": [
+        "https://007revad.github.io/spkrepo_test/thumbnails/dsvideorevival_72.png",
+        "https://007revad.github.io/spkrepo_test/thumbnails/dsvideorevival_256.png"
+      ],
+      "snapshot": [
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_1.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_2.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_3.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_4.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_5.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_6.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_7.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_8.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_9.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_10.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_11.png",
+        "https://007revad.github.io/spkrepo_test/screenshots/dsvideorevival_12.png"
+      ],
+      "beta": false,
+      "size": 4556800,
+      "download_count": 168,
+      "recent_download_count": 168,
+      "dname_ger": "DS Video Revival",
+      "desc_enu": "Compatible server for the original DS video apps after the removal of Video Station. As before, the apps connect to the regular DSM address; DSM forwards their requests to this package. Optionally also for Jellyfin apps (Infuse, Swiftfin, Jellyfin for Android TV). Independent implementation, contains no Synology software, not affiliated with Synology.",
+      "desc_ger": "Kompatibler Server für die Original-DS-Video-Apps nach dem Wegfall von Video Station. Die Apps verbinden sich wie früher mit der normalen DSM-Adresse. Optional auch für Jellyfin-Apps (Infuse, Swiftfin, Jellyfin für Android TV). Eigenständige Neuentwicklung, kein offizielles Synology-Produkt.",
+      "changelog": ""
+    },
+    {
+      "package": "DarkMode",
+      "version": "1.0.3",
+      "dname": "Dark Mode for DSM",
+      "desc": "Dark theme for the DSM 7 desktop: login page, desktop, Control Panel, Package Center, File Station, Storage Manager, Resource Monitor and other built-in apps. Follows the dark mode of your operating system or can be set per user from the taskbar. The theme is generated on the NAS from DSM's own stylesheets, so it adapts to DSM and package updates by itself. Runs without root.",
+      "maintainer": "DSM Dark Mode Project",
+      "maintainer_url": "",
+      "distributor": "",
+      "distributor_url": "",
+      "support_url": "",
+      "report_url": "",
+      "link": "https://github.com/SoulInfernoDE/synology-dsm-dark-mode/releases/download/v1.0.3/DarkMode-1.0.3-noarch.spk",
+      "arch": "noarch",
+      "exclude_arch": null,
+      "exclude_model": null,
+      "firmware": "7.0-40000",
+      "os_max_ver": null,
+      "thumbnail": [
+        "https://007revad.github.io/spkrepo_test/thumbnails/DarkMode-beta_72.png",
+        "https://007revad.github.io/spkrepo_test/thumbnails/DarkMode-beta_256.png"
+      ],
+      "snapshot": [],
+      "beta": true,
+      "size": 112640,
+      "download_count": 59,
+      "recent_download_count": 59,
+      "desc_enu": "Dark theme for the DSM 7 desktop: login page, desktop, Control Panel, Package Center, File Station, Storage Manager, Resource Monitor and other built-in apps. Follows the dark mode of your operating system or can be set per user from the taskbar. The theme is generated on the NAS from DSM's own stylesheets, so it adapts to DSM and package updates by itself. Runs without root.",
+      "desc_ger": "Dunkles Design für den DSM-7-Desktop: Anmeldeseite, Desktop, Systemsteuerung, Paket-Zentrum, File Station, Speicher-Manager, Ressourcen-Monitor und weitere integrierte Apps. Folgt dem Dunkelmodus Ihres Betriebssystems oder lässt sich pro Benutzer über die Taskleiste einstellen. Das Design wird auf dem NAS aus den Stylesheets von DSM erzeugt und passt sich so DSM- und Paket-Updates selbst an. Läuft ohne Root.",
+      "changelog": ""
+    },
+    {
+      "package": "AdvancedACME",
+      "version": "0.1.14-0001",
+      "dname": "Advanced ACME",
+      "desc": "Automatic SSL certificates for DSM from IONOS SSL (ACME with External Account Binding), Let's Encrypt, ZeroSSL or any ACME server. Guided setup, DNS validation for 200+ DNS providers including IONOS, automatic renewal and installation into the DSM certificate manager. Built on acme.sh, runs without root and survives DSM updates.",
+      "maintainer": "Advanced ACME Project",
+      "maintainer_url": "",
+      "distributor": "",
+      "distributor_url": "",
+      "support_url": "",
+      "report_url": "",
+      "link": "https://github.com/SoulInfernoDE/synology-advanced-acme/releases/download/v0.1.14/AdvancedACME-0.1.14-0001-noarch.spk",
+      "arch": "noarch",
+      "exclude_arch": null,
+      "exclude_model": null,
+      "firmware": "7.0-40000",
+      "os_max_ver": null,
+      "thumbnail": [
+        "https://007revad.github.io/spkrepo_test/thumbnails/AdvancedACME-beta_72.png",
+        "https://007revad.github.io/spkrepo_test/thumbnails/AdvancedACME-beta_256.png"
+      ],
+      "snapshot": [],
+      "beta": true,
+      "size": 931840,
+      "download_count": 42,
+      "recent_download_count": 42,
+      "desc_chs": "从 IONOS SSL（带 External Account Binding 的 ACME）、Let's Encrypt、ZeroSSL 或任意 ACME 服务器为 DSM 自动获取 SSL 证书。引导式设置，支持包括 IONOS 在内的 200 多家 DNS 提供商进行 DNS 验证，自动续期并安装到 DSM 证书管理器。基于 acme.sh，无需 root 权限运行，DSM 更新后依然有效。",
+      "desc_cht": "從 IONOS SSL（使用 External Account Binding 的 ACME）、Let's Encrypt、ZeroSSL 或任何 ACME 伺服器為 DSM 自動取得 SSL 憑證。引導式設定，支援包括 IONOS 在內的 200 多家 DNS 供應商進行 DNS 驗證，自動更新並安裝到 DSM 憑證管理員。以 acme.sh 為基礎，無需 root 權限執行，DSM 更新後依然有效。",
+      "desc_csy": "Automatické certifikáty SSL pro DSM od IONOS SSL (ACME s External Account Binding), Let's Encrypt, ZeroSSL nebo libovolného serveru ACME. Nastavení s průvodcem, ověření přes DNS u více než 200 poskytovatelů DNS včetně IONOS, automatické obnovování a instalace do správy certifikátů DSM. Založeno na acme.sh, běží bez oprávnění root a přežije aktualizace DSM.",
+      "desc_dan": "Automatiske SSL-certifikater til DSM fra IONOS SSL (ACME med External Account Binding), Let's Encrypt, ZeroSSL eller enhver ACME-server. Guidet opsætning, DNS-validering for over 200 DNS-udbydere inklusive IONOS, automatisk fornyelse og installation i DSM's certifikatstyring. Bygger på acme.sh, kører uden root og overlever DSM-opdateringer.",
+      "desc_enu": "Automatic SSL certificates for DSM from IONOS SSL (ACME with External Account Binding), Let's Encrypt, ZeroSSL or any ACME server. Guided setup, DNS validation for 200+ DNS providers including IONOS, automatic renewal and installation into the DSM certificate manager. Built on acme.sh, runs without root and survives DSM updates.",
+      "desc_fre": "Certificats SSL automatiques pour DSM depuis IONOS SSL (ACME avec External Account Binding), Let's Encrypt, ZeroSSL ou tout serveur ACME. Configuration guidée, validation DNS pour plus de 200 fournisseurs DNS dont IONOS, renouvellement automatique et installation dans le gestionnaire de certificats de DSM. Basé sur acme.sh, fonctionne sans root et survit aux mises à jour de DSM.",
+      "desc_ger": "Automatische SSL-Zertifikate für DSM von IONOS SSL (ACME mit External Account Binding), Let's Encrypt, ZeroSSL oder jedem ACME-Server. Geführte Einrichtung, DNS-Bestätigung für über 200 DNS-Anbieter inklusive IONOS, automatische Erneuerung und Installation in die DSM-Zertifikatsverwaltung. Basiert auf acme.sh, läuft ohne Root und übersteht DSM-Updates.",
+      "desc_hun": "Automatikus SSL-tanúsítványok a DSM-hez az IONOS SSL-től (ACME External Account Bindinggal), a Let's Encrypttől, a ZeroSSL-től vagy bármely ACME-kiszolgálótól. Vezetett beállítás, DNS-ellenőrzés több mint 200 DNS-szolgáltatóval, köztük az IONOS-szal, automatikus megújítás és telepítés a DSM tanúsítványkezelőjébe. Az acme.sh-ra épül, root nélkül fut, és túléli a DSM-frissítéseket.",
+      "desc_ita": "Certificati SSL automatici per DSM da IONOS SSL (ACME con External Account Binding), Let's Encrypt, ZeroSSL o qualsiasi server ACME. Configurazione guidata, convalida DNS per oltre 200 fornitori DNS incluso IONOS, rinnovo automatico e installazione nella gestione certificati di DSM. Basato su acme.sh, funziona senza root e sopravvive agli aggiornamenti di DSM.",
+      "desc_jpn": "IONOS SSL (External Account Binding 付き ACME)、Let's Encrypt、ZeroSSL、または任意の ACME サーバーから DSM 用の SSL 証明書を自動取得します。ガイド付き設定、IONOS を含む 200 以上の DNS プロバイダーでの DNS 検証、自動更新、DSM 証明書マネージャーへのインストールに対応。acme.sh ベースで、root 権限なしで動作し、DSM の更新後も維持されます。",
+      "desc_krn": "IONOS SSL (External Account Binding을 사용하는 ACME), Let's Encrypt, ZeroSSL 또는 모든 ACME 서버에서 DSM용 SSL 인증서를 자동으로 받습니다. 안내형 설정, IONOS를 포함한 200개 이상의 DNS 공급자를 통한 DNS 검증, 자동 갱신 및 DSM 인증서 관리자에 설치를 지원합니다. acme.sh 기반이며 root 권한 없이 실행되고 DSM 업데이트 후에도 유지됩니다.",
+      "desc_nld": "Automatische SSL-certificaten voor DSM van IONOS SSL (ACME met External Account Binding), Let's Encrypt, ZeroSSL of elke ACME-server. Begeleide installatie, DNS-validatie voor meer dan 200 DNS-providers waaronder IONOS, automatische vernieuwing en installatie in het certificaatbeheer van DSM. Gebaseerd op acme.sh, draait zonder root en overleeft DSM-updates.",
+      "desc_nor": "Automatiske SSL-sertifikater for DSM fra IONOS SSL (ACME med External Account Binding), Let's Encrypt, ZeroSSL eller enhver ACME-server. Veiledet oppsett, DNS-validering for over 200 DNS-leverandører inkludert IONOS, automatisk fornyelse og installasjon i DSMs sertifikatbehandling. Bygger på acme.sh, kjører uten root og overlever DSM-oppdateringer.",
+      "desc_plk": "Automatyczne certyfikaty SSL dla DSM z IONOS SSL (ACME z External Account Binding), Let's Encrypt, ZeroSSL lub dowolnego serwera ACME. Konfiguracja z kreatorem, weryfikacja DNS dla ponad 200 dostawców DNS, w tym IONOS, automatyczne odnawianie i instalacja w menedżerze certyfikatów DSM. Oparty na acme.sh, działa bez uprawnień root i przetrwa aktualizacje DSM.",
+      "desc_ptb": "Certificados SSL automáticos para o DSM da IONOS SSL (ACME com External Account Binding), Let's Encrypt, ZeroSSL ou qualquer servidor ACME. Configuração guiada, validação DNS para mais de 200 provedores de DNS, incluindo a IONOS, renovação automática e instalação no gerenciador de certificados do DSM. Baseado no acme.sh, funciona sem root e sobrevive às atualizações do DSM.",
+      "desc_ptg": "Certificados SSL automáticos para o DSM da IONOS SSL (ACME com External Account Binding), Let's Encrypt, ZeroSSL ou qualquer servidor ACME. Configuração guiada, validação DNS para mais de 200 provedores de DNS, incluindo a IONOS, renovação automática e instalação no gerenciador de certificados do DSM. Baseado no acme.sh, funciona sem root e sobrevive às atualizações do DSM.",
+      "desc_rus": "Автоматические SSL-сертификаты для DSM от IONOS SSL (ACME с External Account Binding), Let's Encrypt, ZeroSSL или любого ACME-сервера. Пошаговая настройка, подтверждение через DNS для более чем 200 поставщиков DNS, включая IONOS, автоматическое продление и установка в менеджер сертификатов DSM. Основан на acme.sh, работает без root и сохраняется при обновлениях DSM.",
+      "desc_spn": "Certificados SSL automáticos para DSM de IONOS SSL (ACME con External Account Binding), Let's Encrypt, ZeroSSL o cualquier servidor ACME. Configuración guiada, validación DNS para más de 200 proveedores de DNS, incluido IONOS, renovación automática e instalación en el gestor de certificados de DSM. Basado en acme.sh, funciona sin root y sobrevive a las actualizaciones de DSM.",
+      "desc_sve": "Automatiska SSL-certifikat för DSM från IONOS SSL (ACME med External Account Binding), Let's Encrypt, ZeroSSL eller valfri ACME-server. Guidad installation, DNS-validering för över 200 DNS-leverantörer inklusive IONOS, automatisk förnyelse och installation i DSM:s certifikathantering. Bygger på acme.sh, körs utan root och klarar DSM-uppdateringar.",
+      "desc_tha": "ใบรับรอง SSL อัตโนมัติสำหรับ DSM จาก IONOS SSL (ACME พร้อม External Account Binding), Let's Encrypt, ZeroSSL หรือเซิร์ฟเวอร์ ACME ใดก็ได้ ตั้งค่าแบบมีตัวช่วย ยืนยันผ่าน DNS กับผู้ให้บริการ DNS กว่า 200 รายรวมถึง IONOS ต่ออายุอัตโนมัติและติดตั้งลงในตัวจัดการใบรับรองของ DSM พัฒนาบน acme.sh ทำงานโดยไม่ต้องใช้ root และยังคงทำงานหลังอัปเดต DSM",
+      "desc_trk": "IONOS SSL (External Account Binding ile ACME), Let's Encrypt, ZeroSSL veya herhangi bir ACME sunucusundan DSM için otomatik SSL sertifikaları. Rehberli kurulum, IONOS dahil 200'den fazla DNS sağlayıcısı için DNS doğrulaması, otomatik yenileme ve DSM sertifika yöneticisine yükleme. acme.sh tabanlıdır, root olmadan çalışır ve DSM güncellemelerinden etkilenmez.",
       "changelog": ""
     },
     {
@@ -2657,8 +2987,8 @@
       "snapshot": [],
       "beta": false,
       "size": 37877760,
-      "download_count": 327585,
-      "recent_download_count": 327585,
+      "download_count": 328972,
+      "recent_download_count": 328972,
       "changelog": ""
     },
     {
@@ -2685,8 +3015,8 @@
       "snapshot": [],
       "beta": false,
       "size": 41236480,
-      "download_count": 327585,
-      "recent_download_count": 327585,
+      "download_count": 328972,
+      "recent_download_count": 328972,
       "changelog": ""
     },
     {
@@ -2713,8 +3043,8 @@
       "snapshot": [],
       "beta": false,
       "size": 37877760,
-      "download_count": 327585,
-      "recent_download_count": 327585,
+      "download_count": 328972,
+      "recent_download_count": 328972,
       "changelog": ""
     },
     {
@@ -2741,8 +3071,8 @@
       "snapshot": [],
       "beta": false,
       "size": 42332160,
-      "download_count": 327585,
-      "recent_download_count": 327585,
+      "download_count": 328972,
+      "recent_download_count": 328972,
       "changelog": ""
     },
     {
@@ -2769,8 +3099,8 @@
       "snapshot": [],
       "beta": false,
       "size": 42332160,
-      "download_count": 327585,
-      "recent_download_count": 327585,
+      "download_count": 328972,
+      "recent_download_count": 328972,
       "changelog": ""
     },
     {
@@ -2797,8 +3127,8 @@
       "snapshot": [],
       "beta": false,
       "size": 41236480,
-      "download_count": 327585,
-      "recent_download_count": 327585,
+      "download_count": 328972,
+      "recent_download_count": 328972,
       "changelog": ""
     },
     {
@@ -2825,8 +3155,8 @@
       "snapshot": [],
       "beta": false,
       "size": 15800320,
-      "download_count": 65,
-      "recent_download_count": 65,
+      "download_count": 218,
+      "recent_download_count": 218,
       "changelog": ""
     },
     {
@@ -2853,8 +3183,8 @@
       "snapshot": [],
       "beta": false,
       "size": 14325760,
-      "download_count": 65,
-      "recent_download_count": 65,
+      "download_count": 218,
+      "recent_download_count": 218,
       "changelog": ""
     },
     {
