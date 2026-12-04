@@ -8,12 +8,16 @@ env:
 #   1. Called via repository_dispatch from each package repo (on new release)
 #   2. Manual run from Actions tab
 #   3. Weekly daily at 12:17 UTC (safety net catch-up) - 22:17 AEST, 23:17 AEDT
+#      Weekly daily at 13:47 UTC (safety net catch-up) - 23:47 AEST, 24:47 AEDT
+#      Weekly daily at 16:17 UTC (safety net catch-up) - 02:17 AEST, 03:17 AEDT
 on:
   repository_dispatch:
     types: [spk-release]
   workflow_dispatch:
   schedule:
     - cron: '17 12 * * *'
+    - cron: '47 13 * * *'
+    - cron: '17 16 * * *'
 
 concurrency:
   group: spkrepo-rebuild
