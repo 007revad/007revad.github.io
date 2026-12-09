@@ -1168,6 +1168,7 @@ entries+=( "$(make_entries "007revad" "Synology_iperf3_Speedtest"    "CHANGES.tx
 entries+=( "$(make_entries "007revad" "Syno_Toolbox"                 "CHANGES.txt")" )
 entries+=( "$(make_entries "007revad" "Syno_App_Mover"               "CHANGES.txt")" )
 entries+=( "$(make_entries "007revad" "Synology_Medusa"              "CHANGES.txt")" )
+entries+=( "$(make_entries "007revad" "Syno_reduce_eMMC_wear"        "CHANGES.txt")" )
 
 # Friends' repos
 entries+=( "$(make_entries "PeterSuh-Q3" "SynoSmartInfo"             "")" )
