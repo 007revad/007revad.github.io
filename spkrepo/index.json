@@ -29,8 +29,8 @@
       ],
       "beta": false,
       "size": 3758080,
-      "download_count": 6625,
-      "recent_download_count": 6625,
+      "download_count": 6630,
+      "recent_download_count": 6630,
       "changelog": "1. Set minimum window width and height."
     },
     {
@@ -62,8 +62,8 @@
       ],
       "beta": false,
       "size": 3768320,
-      "download_count": 6625,
-      "recent_download_count": 6625,
+      "download_count": 6630,
+      "recent_download_count": 6630,
       "changelog": "1. Set minimum window width and height."
     },
     {
@@ -93,8 +93,8 @@
       ],
       "beta": false,
       "size": 604160,
-      "download_count": 6031,
-      "recent_download_count": 6031,
+      "download_count": 6036,
+      "recent_download_count": 6036,
       "changelog": "1. Changed icon to have rounded corners.<br/> 2. Bug fix for DSM 6 package upgrade not reloading nginx."
     },
     {
@@ -124,8 +124,8 @@
       ],
       "beta": false,
       "size": 604160,
-      "download_count": 6031,
-      "recent_download_count": 6031,
+      "download_count": 6036,
+      "recent_download_count": 6036,
       "changelog": "1. Changed icon to have rounded corners.<br/> 2. Bug fix for DSM 6 package upgrade not reloading nginx."
     },
     {
@@ -155,8 +155,8 @@
       ],
       "beta": false,
       "size": 604160,
-      "download_count": 6031,
-      "recent_download_count": 6031,
+      "download_count": 6036,
+      "recent_download_count": 6036,
       "changelog": "1. Changed icon to have rounded corners.<br/> 2. Bug fix for DSM 6 package upgrade not reloading nginx."
     },
     {
@@ -185,8 +185,8 @@
       ],
       "beta": false,
       "size": 194560,
-      "download_count": 3483,
-      "recent_download_count": 3483,
+      "download_count": 3487,
+      "recent_download_count": 3487,
       "changelog": "1. Set minimum window width and height."
     },
     {
@@ -215,8 +215,8 @@
       ],
       "beta": false,
       "size": 204800,
-      "download_count": 3483,
-      "recent_download_count": 3483,
+      "download_count": 3487,
+      "recent_download_count": 3487,
       "changelog": "1. Set minimum window width and height."
     },
     {
@@ -245,8 +245,8 @@
       ],
       "beta": false,
       "size": 204800,
-      "download_count": 3483,
-      "recent_download_count": 3483,
+      "download_count": 3487,
+      "recent_download_count": 3487,
       "changelog": "1. Set minimum window width and height."
     },
     {
@@ -276,8 +276,8 @@
       ],
       "beta": false,
       "size": 1822720,
-      "download_count": 4646,
-      "recent_download_count": 4646,
+      "download_count": 4650,
+      "recent_download_count": 4650,
       "changelog": "1. Set minimum window width and height."
     },
     {
@@ -307,8 +307,8 @@
       ],
       "beta": false,
       "size": 1822720,
-      "download_count": 4646,
-      "recent_download_count": 4646,
+      "download_count": 4650,
+      "recent_download_count": 4650,
       "changelog": "1. Set minimum window width and height."
     },
     {
@@ -338,8 +338,8 @@
       ],
       "beta": false,
       "size": 1822720,
-      "download_count": 4646,
-      "recent_download_count": 4646,
+      "download_count": 4650,
+      "recent_download_count": 4650,
       "changelog": "1. Set minimum window width and height."
     },
     {
@@ -366,8 +366,8 @@
       "snapshot": [],
       "beta": false,
       "size": 184320,
-      "download_count": 1170,
-      "recent_download_count": 1170,
+      "download_count": 1172,
+      "recent_download_count": 1172,
       "changelog": "1. Changed icon so it's more visible on a dark background."
     },
     {
@@ -400,8 +400,8 @@
       ],
       "beta": false,
       "size": 2467840,
-      "download_count": 19490,
-      "recent_download_count": 19490,
+      "download_count": 19505,
+      "recent_download_count": 19505,
       "dname_chs": "Drive Info",
       "dname_cht": "Drive Info",
       "dname_csy": "Drive Info",
@@ -443,7 +443,7 @@
       "desc_sve": "Visar enhets-ID, DSM-disknummer, plats, modell, serienummer, hälsa och S.M.A.R.T.-värden för alla diskar i din Synology NAS.",
       "desc_tha": "แสดงรหัสอุปกรณ์, หมายเลขไดรฟ์ DSM, ตำแหน่ง, รุ่น, หมายเลขซีเรียล, สถานะความสมบูรณ์ และค่า S.M.A.R.T. สำหรับไดรฟ์ทั้งหมดใน Synology NAS ของคุณ",
       "desc_trk": "Synology NAS'ınızdaki tüm sürücüler için cihaz kimliğini, DSM sürücü numarasını, konumunu, modelini, seri numarasını, sağlık durumunu ve S.M.A.R.T. değerlerini gösterir.",
-      "changelog": "1. Added basic information for USB flash drives. SMART info is not available for USB flash drives."
+      "changelog": "1. Added basic information for USB flash drives.<br/> 2. SMART info is not available for USB flash drives."
     },
     {
       "package": "drive_info",
@@ -475,8 +475,8 @@
       ],
       "beta": false,
       "size": 2938880,
-      "download_count": 19490,
-      "recent_download_count": 19490,
+      "download_count": 19505,
+      "recent_download_count": 19505,
       "dname_chs": "Drive Info",
       "dname_cht": "Drive Info",
       "dname_csy": "Drive Info",
@@ -518,7 +518,7 @@
       "desc_sve": "Visar enhets-ID, DSM-disknummer, plats, modell, serienummer, hälsa och S.M.A.R.T.-värden för alla diskar i din Synology NAS.",
       "desc_tha": "แสดงรหัสอุปกรณ์, หมายเลขไดรฟ์ DSM, ตำแหน่ง, รุ่น, หมายเลขซีเรียล, สถานะความสมบูรณ์ และค่า S.M.A.R.T. สำหรับไดรฟ์ทั้งหมดใน Synology NAS ของคุณ",
       "desc_trk": "Synology NAS'ınızdaki tüm sürücüler için cihaz kimliğini, DSM sürücü numarasını, konumunu, modelini, seri numarasını, sağlık durumunu ve S.M.A.R.T. değerlerini gösterir.",
-      "changelog": "1. Added basic information for USB flash drives. SMART info is not available for USB flash drives."
+      "changelog": "1. Added basic information for USB flash drives.<br/> 2. SMART info is not available for USB flash drives."
     },
     {
       "package": "drive_info",
@@ -550,8 +550,8 @@
       ],
       "beta": false,
       "size": 1566720,
-      "download_count": 19490,
-      "recent_download_count": 19490,
+      "download_count": 19505,
+      "recent_download_count": 19505,
       "dname_chs": "Drive Info",
       "dname_cht": "Drive Info",
       "dname_csy": "Drive Info",
@@ -593,7 +593,7 @@
       "desc_sve": "Visar enhets-ID, DSM-disknummer, plats, modell, serienummer, hälsa och S.M.A.R.T.-värden för alla diskar i din Synology NAS.",
       "desc_tha": "แสดงรหัสอุปกรณ์, หมายเลขไดรฟ์ DSM, ตำแหน่ง, รุ่น, หมายเลขซีเรียล, สถานะความสมบูรณ์ และค่า S.M.A.R.T. สำหรับไดรฟ์ทั้งหมดใน Synology NAS ของคุณ",
       "desc_trk": "Synology NAS'ınızdaki tüm sürücüler için cihaz kimliğini, DSM sürücü numarasını, konumunu, modelini, seri numarasını, sağlık durumunu ve S.M.A.R.T. değerlerini gösterir.",
-      "changelog": "1. Added basic information for USB flash drives. SMART info is not available for USB flash drives."
+      "changelog": "1. Added basic information for USB flash drives.<br/> 2. SMART info is not available for USB flash drives."
     },
     {
       "package": "drive_info",
@@ -625,8 +625,8 @@
       ],
       "beta": false,
       "size": 1617920,
-      "download_count": 19490,
-      "recent_download_count": 19490,
+      "download_count": 19505,
+      "recent_download_count": 19505,
       "dname_chs": "Drive Info",
       "dname_cht": "Drive Info",
       "dname_csy": "Drive Info",
@@ -668,7 +668,7 @@
       "desc_sve": "Visar enhets-ID, DSM-disknummer, plats, modell, serienummer, hälsa och S.M.A.R.T.-värden för alla diskar i din Synology NAS.",
       "desc_tha": "แสดงรหัสอุปกรณ์, หมายเลขไดรฟ์ DSM, ตำแหน่ง, รุ่น, หมายเลขซีเรียล, สถานะความสมบูรณ์ และค่า S.M.A.R.T. สำหรับไดรฟ์ทั้งหมดใน Synology NAS ของคุณ",
       "desc_trk": "Synology NAS'ınızdaki tüm sürücüler için cihaz kimliğini, DSM sürücü numarasını, konumunu, modelini, seri numarasını, sağlık durumunu ve S.M.A.R.T. değerlerini gösterir.",
-      "changelog": "1. Added basic information for USB flash drives. SMART info is not available for USB flash drives."
+      "changelog": "1. Added basic information for USB flash drives.<br/> 2. SMART info is not available for USB flash drives."
     },
     {
       "package": "drive_info",
@@ -700,8 +700,8 @@
       ],
       "beta": false,
       "size": 1689600,
-      "download_count": 19490,
-      "recent_download_count": 19490,
+      "download_count": 19505,
+      "recent_download_count": 19505,
       "dname_chs": "Drive Info",
       "dname_cht": "Drive Info",
       "dname_csy": "Drive Info",
@@ -743,7 +743,7 @@
       "desc_sve": "Visar enhets-ID, DSM-disknummer, plats, modell, serienummer, hälsa och S.M.A.R.T.-värden för alla diskar i din Synology NAS.",
       "desc_tha": "แสดงรหัสอุปกรณ์, หมายเลขไดรฟ์ DSM, ตำแหน่ง, รุ่น, หมายเลขซีเรียล, สถานะความสมบูรณ์ และค่า S.M.A.R.T. สำหรับไดรฟ์ทั้งหมดใน Synology NAS ของคุณ",
       "desc_trk": "Synology NAS'ınızdaki tüm sürücüler için cihaz kimliğini, DSM sürücü numarasını, konumunu, modelini, seri numarasını, sağlık durumunu ve S.M.A.R.T. değerlerini gösterir.",
-      "changelog": "1. Added basic information for USB flash drives. SMART info is not available for USB flash drives."
+      "changelog": "1. Added basic information for USB flash drives.<br/> 2. SMART info is not available for USB flash drives."
     },
     {
       "package": "drive_info",
@@ -775,8 +775,8 @@
       ],
       "beta": false,
       "size": 1689600,
-      "download_count": 19490,
-      "recent_download_count": 19490,
+      "download_count": 19505,
+      "recent_download_count": 19505,
       "dname_chs": "Drive Info",
       "dname_cht": "Drive Info",
       "dname_csy": "Drive Info",
@@ -818,7 +818,7 @@
       "desc_sve": "Visar enhets-ID, DSM-disknummer, plats, modell, serienummer, hälsa och S.M.A.R.T.-värden för alla diskar i din Synology NAS.",
       "desc_tha": "แสดงรหัสอุปกรณ์, หมายเลขไดรฟ์ DSM, ตำแหน่ง, รุ่น, หมายเลขซีเรียล, สถานะความสมบูรณ์ และค่า S.M.A.R.T. สำหรับไดรฟ์ทั้งหมดใน Synology NAS ของคุณ",
       "desc_trk": "Synology NAS'ınızdaki tüm sürücüler için cihaz kimliğini, DSM sürücü numarasını, konumunu, modelini, seri numarasını, sağlık durumunu ve S.M.A.R.T. değerlerini gösterir.",
-      "changelog": "1. Added basic information for USB flash drives. SMART info is not available for USB flash drives."
+      "changelog": "1. Added basic information for USB flash drives.<br/> 2. SMART info is not available for USB flash drives."
     },
     {
       "package": "AQC_Unlock",
@@ -846,8 +846,8 @@
       ],
       "beta": false,
       "size": 440320,
-      "download_count": 1054,
-      "recent_download_count": 1054,
+      "download_count": 1055,
+      "recent_download_count": 1055,
       "changelog": "1. Added support for generic AQC107/AQC107S (1D6A:87B1) cards. Thanks @collins"
     },
     {
@@ -878,8 +878,8 @@
       ],
       "beta": false,
       "size": 481280,
-      "download_count": 4109,
-      "recent_download_count": 4109,
+      "download_count": 4122,
+      "recent_download_count": 4122,
       "changelog": "1. Changed to say \"Feeds saved. Close and reopen Package Center\" instead of \"Feeds saved\".<br/> 2. Added SynoCommunity SRM to correctly show the 79 available SRM packages instead of just 10 DSM 3 noarch packages.<br/> 3. Package Source Manager is now available for Synology Routers running SRM 1.2 or 1.3.<br/> 4. For SRM you need to manually install Drive Info first and tick the \"Also show the Community tab in Package Center\" checkbox during installation.<br/> 5. NOTE: SRM's Security Advisor will warn that the PkgManApp.js system file has been modified when the Community packages tab is enabled."
     },
     {
@@ -910,8 +910,8 @@
       ],
       "beta": false,
       "size": 1239040,
-      "download_count": 4109,
-      "recent_download_count": 4109,
+      "download_count": 4122,
+      "recent_download_count": 4122,
       "changelog": "1. Changed to say \"Feeds saved. Close and reopen Package Center\" instead of \"Feeds saved\".<br/> 2. Added SynoCommunity SRM to correctly show the 79 available SRM packages instead of just 10 DSM 3 noarch packages.<br/> 3. Package Source Manager is now available for Synology Routers running SRM 1.2 or 1.3.<br/> 4. For SRM you need to manually install Drive Info first and tick the \"Also show the Community tab in Package Center\" checkbox during installation.<br/> 5. NOTE: SRM's Security Advisor will warn that the PkgManApp.js system file has been modified when the Community packages tab is enabled."
     },
     {
@@ -942,8 +942,8 @@
       ],
       "beta": false,
       "size": 419840,
-      "download_count": 4109,
-      "recent_download_count": 4109,
+      "download_count": 4122,
+      "recent_download_count": 4122,
       "changelog": "1. Changed to say \"Feeds saved. Close and reopen Package Center\" instead of \"Feeds saved\".<br/> 2. Added SynoCommunity SRM to correctly show the 79 available SRM packages instead of just 10 DSM 3 noarch packages.<br/> 3. Package Source Manager is now available for Synology Routers running SRM 1.2 or 1.3.<br/> 4. For SRM you need to manually install Drive Info first and tick the \"Also show the Community tab in Package Center\" checkbox during installation.<br/> 5. NOTE: SRM's Security Advisor will warn that the PkgManApp.js system file has been modified when the Community packages tab is enabled."
     },
     {
@@ -974,8 +974,8 @@
       ],
       "beta": false,
       "size": 450560,
-      "download_count": 4109,
-      "recent_download_count": 4109,
+      "download_count": 4122,
+      "recent_download_count": 4122,
       "changelog": "1. Changed to say \"Feeds saved. Close and reopen Package Center\" instead of \"Feeds saved\".<br/> 2. Added SynoCommunity SRM to correctly show the 79 available SRM packages instead of just 10 DSM 3 noarch packages.<br/> 3. Package Source Manager is now available for Synology Routers running SRM 1.2 or 1.3.<br/> 4. For SRM you need to manually install Drive Info first and tick the \"Also show the Community tab in Package Center\" checkbox during installation.<br/> 5. NOTE: SRM's Security Advisor will warn that the PkgManApp.js system file has been modified when the Community packages tab is enabled."
     },
     {
@@ -1006,8 +1006,8 @@
       ],
       "beta": false,
       "size": 491520,
-      "download_count": 4109,
-      "recent_download_count": 4109,
+      "download_count": 4122,
+      "recent_download_count": 4122,
       "changelog": "1. Changed to say \"Feeds saved. Close and reopen Package Center\" instead of \"Feeds saved\".<br/> 2. Added SynoCommunity SRM to correctly show the 79 available SRM packages instead of just 10 DSM 3 noarch packages.<br/> 3. Package Source Manager is now available for Synology Routers running SRM 1.2 or 1.3.<br/> 4. For SRM you need to manually install Drive Info first and tick the \"Also show the Community tab in Package Center\" checkbox during installation.<br/> 5. NOTE: SRM's Security Advisor will warn that the PkgManApp.js system file has been modified when the Community packages tab is enabled."
     },
     {
@@ -1038,8 +1038,8 @@
       ],
       "beta": false,
       "size": 491520,
-      "download_count": 4109,
-      "recent_download_count": 4109,
+      "download_count": 4122,
+      "recent_download_count": 4122,
       "changelog": "1. Changed to say \"Feeds saved. Close and reopen Package Center\" instead of \"Feeds saved\".<br/> 2. Added SynoCommunity SRM to correctly show the 79 available SRM packages instead of just 10 DSM 3 noarch packages.<br/> 3. Package Source Manager is now available for Synology Routers running SRM 1.2 or 1.3.<br/> 4. For SRM you need to manually install Drive Info first and tick the \"Also show the Community tab in Package Center\" checkbox during installation.<br/> 5. NOTE: SRM's Security Advisor will warn that the PkgManApp.js system file has been modified when the Community packages tab is enabled."
     },
     {
@@ -1069,8 +1069,8 @@
       ],
       "beta": false,
       "size": 1136640,
-      "download_count": 2709,
-      "recent_download_count": 2709,
+      "download_count": 2714,
+      "recent_download_count": 2714,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1100,8 +1100,8 @@
       ],
       "beta": false,
       "size": 1024000,
-      "download_count": 2709,
-      "recent_download_count": 2709,
+      "download_count": 2714,
+      "recent_download_count": 2714,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1131,8 +1131,8 @@
       ],
       "beta": false,
       "size": 1085440,
-      "download_count": 2709,
-      "recent_download_count": 2709,
+      "download_count": 2714,
+      "recent_download_count": 2714,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1162,8 +1162,8 @@
       ],
       "beta": false,
       "size": 1105920,
-      "download_count": 2709,
-      "recent_download_count": 2709,
+      "download_count": 2714,
+      "recent_download_count": 2714,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1193,8 +1193,8 @@
       ],
       "beta": false,
       "size": 1146880,
-      "download_count": 2709,
-      "recent_download_count": 2709,
+      "download_count": 2714,
+      "recent_download_count": 2714,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1225,8 +1225,8 @@
       ],
       "beta": false,
       "size": 4915200,
-      "download_count": 2802,
-      "recent_download_count": 2802,
+      "download_count": 2810,
+      "recent_download_count": 2810,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1257,8 +1257,8 @@
       ],
       "beta": false,
       "size": 4915200,
-      "download_count": 2802,
-      "recent_download_count": 2802,
+      "download_count": 2810,
+      "recent_download_count": 2810,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1289,8 +1289,8 @@
       ],
       "beta": false,
       "size": 5519360,
-      "download_count": 2802,
-      "recent_download_count": 2802,
+      "download_count": 2810,
+      "recent_download_count": 2810,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1321,8 +1321,8 @@
       ],
       "beta": false,
       "size": 5529600,
-      "download_count": 2802,
-      "recent_download_count": 2802,
+      "download_count": 2810,
+      "recent_download_count": 2810,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1353,8 +1353,8 @@
       ],
       "beta": false,
       "size": 4689920,
-      "download_count": 2802,
-      "recent_download_count": 2802,
+      "download_count": 2810,
+      "recent_download_count": 2810,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1385,8 +1385,8 @@
       ],
       "beta": false,
       "size": 4700160,
-      "download_count": 2802,
-      "recent_download_count": 2802,
+      "download_count": 2810,
+      "recent_download_count": 2810,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1417,8 +1417,8 @@
       ],
       "beta": false,
       "size": 5376000,
-      "download_count": 2802,
-      "recent_download_count": 2802,
+      "download_count": 2810,
+      "recent_download_count": 2810,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1449,8 +1449,8 @@
       ],
       "beta": false,
       "size": 5376000,
-      "download_count": 2802,
-      "recent_download_count": 2802,
+      "download_count": 2810,
+      "recent_download_count": 2810,
       "changelog": "1. Bug fix for failing to install on alpine, alpine4k, armada370, armada375, armada38x, armadaxp, monaco, comcerto2k and evansport."
     },
     {
@@ -1485,8 +1485,8 @@
       ],
       "beta": false,
       "size": 972800,
-      "download_count": 6690,
-      "recent_download_count": 6690,
+      "download_count": 6699,
+      "recent_download_count": 6699,
       "changelog": "1. Updated OAuth Service check in \"Package at Risk\" table in Packages tab for DSM 6.<br/> 2. Bug fix for Packages tab showing \"Package check failed: parse error\" in DSM 6 when there are broken packages."
     },
     {
@@ -1521,8 +1521,8 @@
       ],
       "beta": false,
       "size": 972800,
-      "download_count": 6690,
-      "recent_download_count": 6690,
+      "download_count": 6699,
+      "recent_download_count": 6699,
       "changelog": "1. Updated OAuth Service check in \"Package at Risk\" table in Packages tab for DSM 6.<br/> 2. Bug fix for Packages tab showing \"Package check failed: parse error\" in DSM 6 when there are broken packages."
     },
     {
@@ -1557,8 +1557,8 @@
       ],
       "beta": false,
       "size": 1024000,
-      "download_count": 6690,
-      "recent_download_count": 6690,
+      "download_count": 6699,
+      "recent_download_count": 6699,
       "changelog": "1. Updated OAuth Service check in \"Package at Risk\" table in Packages tab for DSM 6.<br/> 2. Bug fix for Packages tab showing \"Package check failed: parse error\" in DSM 6 when there are broken packages."
     },
     {
@@ -1593,8 +1593,8 @@
       ],
       "beta": false,
       "size": 1034240,
-      "download_count": 6690,
-      "recent_download_count": 6690,
+      "download_count": 6699,
+      "recent_download_count": 6699,
       "changelog": "1. Updated OAuth Service check in \"Package at Risk\" table in Packages tab for DSM 6.<br/> 2. Bug fix for Packages tab showing \"Package check failed: parse error\" in DSM 6 when there are broken packages."
     },
     {
@@ -1629,8 +1629,8 @@
       ],
       "beta": false,
       "size": 1085440,
-      "download_count": 6690,
-      "recent_download_count": 6690,
+      "download_count": 6699,
+      "recent_download_count": 6699,
       "changelog": "1. Updated OAuth Service check in \"Package at Risk\" table in Packages tab for DSM 6.<br/> 2. Bug fix for Packages tab showing \"Package check failed: parse error\" in DSM 6 when there are broken packages."
     },
     {
@@ -1665,8 +1665,8 @@
       ],
       "beta": false,
       "size": 1095680,
-      "download_count": 6690,
-      "recent_download_count": 6690,
+      "download_count": 6699,
+      "recent_download_count": 6699,
       "changelog": "1. Updated OAuth Service check in \"Package at Risk\" table in Packages tab for DSM 6.<br/> 2. Bug fix for Packages tab showing \"Package check failed: parse error\" in DSM 6 when there are broken packages."
     },
     {
@@ -1701,8 +1701,8 @@
       ],
       "beta": false,
       "size": 1085440,
-      "download_count": 6690,
-      "recent_download_count": 6690,
+      "download_count": 6699,
+      "recent_download_count": 6699,
       "changelog": "1. Updated OAuth Service check in \"Package at Risk\" table in Packages tab for DSM 6.<br/> 2. Bug fix for Packages tab showing \"Package check failed: parse error\" in DSM 6 when there are broken packages."
     },
     {
@@ -1737,8 +1737,8 @@
       ],
       "beta": false,
       "size": 1085440,
-      "download_count": 6690,
-      "recent_download_count": 6690,
+      "download_count": 6699,
+      "recent_download_count": 6699,
       "changelog": "1. Updated OAuth Service check in \"Package at Risk\" table in Packages tab for DSM 6.<br/> 2. Bug fix for Packages tab showing \"Package check failed: parse error\" in DSM 6 when there are broken packages."
     },
     {
@@ -1771,8 +1771,8 @@
       ],
       "beta": false,
       "size": 419840,
-      "download_count": 2644,
-      "recent_download_count": 2644,
+      "download_count": 2651,
+      "recent_download_count": 2651,
       "changelog": "1. Changed to update /volumeN backup path in config file if the shared folder has been moved to a different volume."
     },
     {
@@ -1805,8 +1805,8 @@
       ],
       "beta": false,
       "size": 358400,
-      "download_count": 2644,
-      "recent_download_count": 2644,
+      "download_count": 2651,
+      "recent_download_count": 2651,
       "changelog": "1. Changed to update /volumeN backup path in config file if the shared folder has been moved to a different volume."
     },
     {
@@ -1839,8 +1839,8 @@
       ],
       "beta": false,
       "size": 389120,
-      "download_count": 2644,
-      "recent_download_count": 2644,
+      "download_count": 2651,
+      "recent_download_count": 2651,
       "changelog": "1. Changed to update /volumeN backup path in config file if the shared folder has been moved to a different volume."
     },
     {
@@ -1873,8 +1873,8 @@
       ],
       "beta": false,
       "size": 430080,
-      "download_count": 2644,
-      "recent_download_count": 2644,
+      "download_count": 2651,
+      "recent_download_count": 2651,
       "changelog": "1. Changed to update /volumeN backup path in config file if the shared folder has been moved to a different volume."
     },
     {
@@ -1907,8 +1907,8 @@
       ],
       "beta": false,
       "size": 430080,
-      "download_count": 2644,
-      "recent_download_count": 2644,
+      "download_count": 2651,
+      "recent_download_count": 2651,
       "changelog": "1. Changed to update /volumeN backup path in config file if the shared folder has been moved to a different volume."
     },
     {
@@ -1937,8 +1937,8 @@
       ],
       "beta": false,
       "size": 112640,
-      "download_count": 158,
-      "recent_download_count": 158,
+      "download_count": 159,
+      "recent_download_count": 159,
       "changelog": "1. First release of 007revad's Medusa package. Upgrades over BenjV's Medusa package and keeps your existing config, database and cache.<br/> 2. Requires SynoCommunity Git and Python 3.14 packages.<br/> 3. Medusa is cloned from GitHub, so Medusa's \"Update Now\" keeps working.<br/> 4. Bug fix for \"Sorry, requires Python 3.10 and above\". The newest installed Python that meets Medusa's minimum version is now used (Python 3.9 is no longer supported).<br/> 5. Bug fix for Medusa's web UI \"Restart\" and \"Update Now\" hanging on \"Performing Restart\".<br/> 6. Medusa is now run by a small supervisor, which picks the Python version again each time Medusa restarts.<br/> 7. Medusa's \"Shutdown\" button now restarts Medusa instead of stopping it. Use Package Center to stop Medusa.<br/> 8. Package Center no longer shows a \"Send Term signal to package\" message when stopping Medusa.<br/> 9. The supervisor's log is saved in the package's var folder as supervisor.log.<br/> 10. Uninstalling the package asks the user if they want to delete Medusa's data (config, database, cache). Keeping it is the default, so the data is still there if you reinstall. Upgrading never deletes data."
     },
     {
@@ -1968,8 +1968,8 @@
       ],
       "beta": false,
       "size": 225280,
-      "download_count": 19,
-      "recent_download_count": 19,
+      "download_count": 24,
+      "recent_download_count": 24,
       "changelog": "1. Added a note explaining what Life time 11 and Pre-EOL 1, 2 and 3 mean.<br/> 2. Added \"up N days, N GB written, N GB/day avg\" to log so you can see the reduction in average daily writes.<br/> 3. Bug fix for screenshots now showing in Package Center."
     },
     {
@@ -1996,8 +1996,8 @@
       "snapshot": [],
       "beta": false,
       "size": 532480,
-      "download_count": 13863,
-      "recent_download_count": 13863,
+      "download_count": 13866,
+      "recent_download_count": 13866,
       "changelog": ""
     },
     {
@@ -2024,8 +2024,8 @@
       "snapshot": [],
       "beta": false,
       "size": 11438080,
-      "download_count": 1563,
-      "recent_download_count": 1563,
+      "download_count": 1564,
+      "recent_download_count": 1564,
       "dname_enu": "AutoPilot",
       "dname_ger": "AutoPilot",
       "desc_enu": "AutoPilot for external drives enables shell script instructions to be executed automatically after connecting an external data carrier. After execution, the external data medium can be automatically ejected again if desired.",
@@ -2057,8 +2057,8 @@
       "snapshot": [],
       "beta": false,
       "size": 10516480,
-      "download_count": 2731,
-      "recent_download_count": 2731,
+      "download_count": 2732,
+      "recent_download_count": 2732,
       "dname_enu": "LogAnalysis",
       "dname_ger": "LogAnalysis",
       "desc_enu": "The Linux system on which the DSM is based logs all events, problems and errors of the system and running services in so-called log files. This information is stored in various text files, which are usually located in the /var/log folder and in connected subfolders. The viewing of these text files is normally done in any editor, which is executed via the terminal. Within Synology DiskStation Manager (DSM), these files can now be conveniently viewed and searched using the GUI of LogAnalysis.",
@@ -2090,8 +2090,8 @@
       "snapshot": [],
       "beta": false,
       "size": 829440,
-      "download_count": 1021,
-      "recent_download_count": 1021,
+      "download_count": 1022,
+      "recent_download_count": 1022,
       "dname_enu": "Autorun",
       "dname_chs": "自动运行",
       "dname_ger": "Autorun",
@@ -2157,8 +2157,8 @@
       ],
       "beta": false,
       "size": 2657792,
-      "download_count": 8829,
-      "recent_download_count": 8829,
+      "download_count": 8831,
+      "recent_download_count": 8831,
       "dname_enu": "synOCR DSM6",
       "dname_ger": "synOCR DSM6",
       "desc_hun": "A synOCR egy egyszerű GUI az OCRmyPDF Docker konténerhez. Segítségével könnyedén alkalmazhat OCR-t PDF dokumentumokra. A synOCR ezután képes címkéket és dátumokat keresni a dokumentumokban, egyedi minta szerint átnevezni és kategóriák szerint almappákba rendezni őket. A kemény hivatkozások használatával nem növekszik a tárhelyigény, ha egy dokumentumot több kategóriás mappába kell rendezni.",
@@ -2211,8 +2211,8 @@
       ],
       "beta": false,
       "size": 2691584,
-      "download_count": 8829,
-      "recent_download_count": 8829,
+      "download_count": 8831,
+      "recent_download_count": 8831,
       "dname_enu": "synOCR",
       "dname_ger": "synOCR",
       "desc_trk": "synOCR, Docker konteyneri OCRmyPDF için basit bir GUI'dir. Bununla PDF belgelerine kolayca OCR uygulayabilirsiniz. synOCR daha sonra belgelerdeki etiketleri ve tarihleri arayabilir, bunları ayrı bir desene göre yeniden adlandırabilir ve kategorilere göre alt klasörler halinde sıralayabilir. Sabit bağlantılar kullanıldığında, bir belgenin birkaç kategori klasörüne ayrılması gerekiyorsa, depolama alanı gereksinimi artmaz.",
@@ -2262,8 +2262,8 @@
       ],
       "beta": false,
       "size": 19089408,
-      "download_count": 785,
-      "recent_download_count": 785,
+      "download_count": 801,
+      "recent_download_count": 801,
       "dname_ger": "AutoBan",
       "desc_enu": "Automatically imports IP block lists into the DSM IP block list.",
       "desc_cht": "自動將 IP 封鎖清單匯入 DSM 的 IP 封鎖清單。",
@@ -2313,8 +2313,8 @@
       ],
       "beta": false,
       "size": 19089408,
-      "download_count": 785,
-      "recent_download_count": 785,
+      "download_count": 801,
+      "recent_download_count": 801,
       "dname_ger": "AutoBan",
       "desc_enu": "Automatically imports IP block lists into the DSM IP block list.",
       "desc_cht": "自動將 IP 封鎖清單匯入 DSM 的 IP 封鎖清單。",
@@ -2364,8 +2364,8 @@
       ],
       "beta": false,
       "size": 20243968,
-      "download_count": 785,
-      "recent_download_count": 785,
+      "download_count": 801,
+      "recent_download_count": 801,
       "dname_ger": "AutoBan",
       "desc_enu": "Automatically imports IP block lists into the DSM IP block list.",
       "desc_cht": "自動將 IP 封鎖清單匯入 DSM 的 IP 封鎖清單。",
@@ -2415,8 +2415,8 @@
       ],
       "beta": true,
       "size": 19251200,
-      "download_count": 785,
-      "recent_download_count": 785,
+      "download_count": 801,
+      "recent_download_count": 801,
       "dname_ger": "AutoBan",
       "desc_enu": "Automatically imports IP block lists into the DSM IP block list.",
       "desc_cht": "自動將 IP 封鎖清單匯入 DSM 的 IP 封鎖清單。",
@@ -2466,8 +2466,8 @@
       ],
       "beta": true,
       "size": 19251200,
-      "download_count": 785,
-      "recent_download_count": 785,
+      "download_count": 801,
+      "recent_download_count": 801,
       "dname_ger": "AutoBan",
       "desc_enu": "Automatically imports IP block lists into the DSM IP block list.",
       "desc_cht": "自動將 IP 封鎖清單匯入 DSM 的 IP 封鎖清單。",
@@ -2517,8 +2517,8 @@
       ],
       "beta": true,
       "size": 20387840,
-      "download_count": 785,
-      "recent_download_count": 785,
+      "download_count": 801,
+      "recent_download_count": 801,
       "dname_ger": "AutoBan",
       "desc_enu": "Automatically imports IP block lists into the DSM IP block list.",
       "desc_cht": "自動將 IP 封鎖清單匯入 DSM 的 IP 封鎖清單。",
@@ -2566,8 +2566,8 @@
       "snapshot": [],
       "beta": false,
       "size": 2928640,
-      "download_count": 1127,
-      "recent_download_count": 1127,
+      "download_count": 1128,
+      "recent_download_count": 1128,
       "desc_ger": "Ein sicheres Terminal für DSM-Administratoren direkt vom DSM-Desktop öffnen.",
       "changelog": ""
     },
@@ -2595,8 +2595,8 @@
       "snapshot": [],
       "beta": false,
       "size": 3430400,
-      "download_count": 300,
-      "recent_download_count": 300,
+      "download_count": 301,
+      "recent_download_count": 301,
       "changelog": ""
     },
     {
@@ -2623,8 +2623,8 @@
       "snapshot": [],
       "beta": false,
       "size": 880640,
-      "download_count": 29917,
-      "recent_download_count": 29917,
+      "download_count": 29925,
+      "recent_download_count": 29925,
       "changelog": "AirConnect-Synology packaging:<br/> 1. Added: Separate packages for Synology Routers.<br/> 2. Fixed: Updates work on Synology Routers again.<br/> <br/> Bundled AirConnect 1.12.4:<br/> - fix crosstool regression<br/> <br/> Full packaging changelog: https://github.com/eizedev/AirConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full AirConnect changelog: https://github.com/philippe44/AirConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2651,8 +2651,8 @@
       "snapshot": [],
       "beta": false,
       "size": 727040,
-      "download_count": 29917,
-      "recent_download_count": 29917,
+      "download_count": 29925,
+      "recent_download_count": 29925,
       "changelog": "AirConnect-Synology packaging:<br/> 1. Added: Separate packages for Synology Routers.<br/> 2. Fixed: Updates work on Synology Routers again.<br/> <br/> Bundled AirConnect 1.12.4:<br/> - fix crosstool regression<br/> <br/> Full packaging changelog: https://github.com/eizedev/AirConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full AirConnect changelog: https://github.com/philippe44/AirConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2679,8 +2679,8 @@
       "snapshot": [],
       "beta": false,
       "size": 788480,
-      "download_count": 29917,
-      "recent_download_count": 29917,
+      "download_count": 29925,
+      "recent_download_count": 29925,
       "changelog": "AirConnect-Synology packaging:<br/> 1. Added: Separate packages for Synology Routers.<br/> 2. Fixed: Updates work on Synology Routers again.<br/> <br/> Bundled AirConnect 1.12.4:<br/> - fix crosstool regression<br/> <br/> Full packaging changelog: https://github.com/eizedev/AirConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full AirConnect changelog: https://github.com/philippe44/AirConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2707,8 +2707,8 @@
       "snapshot": [],
       "beta": false,
       "size": 931840,
-      "download_count": 29917,
-      "recent_download_count": 29917,
+      "download_count": 29925,
+      "recent_download_count": 29925,
       "changelog": "AirConnect-Synology packaging:<br/> 1. Added: Separate packages for Synology Routers.<br/> 2. Fixed: Updates work on Synology Routers again.<br/> <br/> Bundled AirConnect 1.12.4:<br/> - fix crosstool regression<br/> <br/> Full packaging changelog: https://github.com/eizedev/AirConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full AirConnect changelog: https://github.com/philippe44/AirConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2735,8 +2735,8 @@
       "snapshot": [],
       "beta": false,
       "size": 921600,
-      "download_count": 29917,
-      "recent_download_count": 29917,
+      "download_count": 29925,
+      "recent_download_count": 29925,
       "changelog": "AirConnect-Synology packaging:<br/> 1. Added: Separate packages for Synology Routers.<br/> 2. Fixed: Updates work on Synology Routers again.<br/> <br/> Bundled AirConnect 1.12.4:<br/> - fix crosstool regression<br/> <br/> Full packaging changelog: https://github.com/eizedev/AirConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full AirConnect changelog: https://github.com/philippe44/AirConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2763,8 +2763,8 @@
       "snapshot": [],
       "beta": false,
       "size": 952320,
-      "download_count": 29917,
-      "recent_download_count": 29917,
+      "download_count": 29925,
+      "recent_download_count": 29925,
       "changelog": "AirConnect-Synology packaging:<br/> 1. Added: Separate packages for Synology Routers.<br/> 2. Fixed: Updates work on Synology Routers again.<br/> <br/> Bundled AirConnect 1.12.4:<br/> - fix crosstool regression<br/> <br/> Full packaging changelog: https://github.com/eizedev/AirConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full AirConnect changelog: https://github.com/philippe44/AirConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2791,8 +2791,8 @@
       "snapshot": [],
       "beta": false,
       "size": 880640,
-      "download_count": 29917,
-      "recent_download_count": 29917,
+      "download_count": 29925,
+      "recent_download_count": 29925,
       "changelog": "AirConnect-Synology packaging:<br/> 1. Added: Separate packages for Synology Routers.<br/> 2. Fixed: Updates work on Synology Routers again.<br/> <br/> Bundled AirConnect 1.12.4:<br/> - fix crosstool regression<br/> <br/> Full packaging changelog: https://github.com/eizedev/AirConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full AirConnect changelog: https://github.com/philippe44/AirConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2819,8 +2819,8 @@
       "snapshot": [],
       "beta": false,
       "size": 727040,
-      "download_count": 29917,
-      "recent_download_count": 29917,
+      "download_count": 29925,
+      "recent_download_count": 29925,
       "changelog": "AirConnect-Synology packaging:<br/> 1. Added: Separate packages for Synology Routers.<br/> 2. Fixed: Updates work on Synology Routers again.<br/> <br/> Bundled AirConnect 1.12.4:<br/> - fix crosstool regression<br/> <br/> Full packaging changelog: https://github.com/eizedev/AirConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full AirConnect changelog: https://github.com/philippe44/AirConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2847,8 +2847,8 @@
       "snapshot": [],
       "beta": false,
       "size": 3225600,
-      "download_count": 899,
-      "recent_download_count": 899,
+      "download_count": 905,
+      "recent_download_count": 905,
       "changelog": "SpotConnect-Synology packaging:<br/> 1. Added: Older DSM releases can now run the package.<br/> 2. Changed: SpotConnect updated from 0.20.8 to 0.20.11.<br/> 3. Changed: Sonos speakers no longer get a second Spotify Connect entry from spotupnp.<br/> 4. Fixed: 'What's New' for an automatically published update lists that update's changes.<br/> 5. Fixed: An update stops when it cannot carry your settings over, instead of continuing without them.<br/> 6. Fixed: Package Center shows SpotConnect as running whenever it runs, and Stop always works.<br/> 7. Fixed: Run after one of the two programs crashed no longer starts the other one twice.<br/> 8. Fixed: With both programs switched off in the config, the package is no longer shown as running.<br/> 9. Known issues: spotupnp can still crash after running for days.<br/> 10. Known issues: Sonos speakers with AirPlay 2 still appear as Sonos-<id>+ through spotraop, which names them after their host name and cannot recognise them as Sonos.<br/> <br/> Bundled SpotConnect 0.20.11:<br/> - cspot core fix on readBlock upon EINTR<br/> - spotraop: notifyAudio according to new I/F<br/> <br/> Full packaging changelog: https://github.com/eizedev/SpotConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full SpotConnect changelog: https://github.com/philippe44/SpotConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2875,8 +2875,8 @@
       "snapshot": [],
       "beta": false,
       "size": 2375680,
-      "download_count": 899,
-      "recent_download_count": 899,
+      "download_count": 905,
+      "recent_download_count": 905,
       "changelog": "SpotConnect-Synology packaging:<br/> 1. Added: Older DSM releases can now run the package.<br/> 2. Changed: SpotConnect updated from 0.20.8 to 0.20.11.<br/> 3. Changed: Sonos speakers no longer get a second Spotify Connect entry from spotupnp.<br/> 4. Fixed: 'What's New' for an automatically published update lists that update's changes.<br/> 5. Fixed: An update stops when it cannot carry your settings over, instead of continuing without them.<br/> 6. Fixed: Package Center shows SpotConnect as running whenever it runs, and Stop always works.<br/> 7. Fixed: Run after one of the two programs crashed no longer starts the other one twice.<br/> 8. Fixed: With both programs switched off in the config, the package is no longer shown as running.<br/> 9. Known issues: spotupnp can still crash after running for days.<br/> 10. Known issues: Sonos speakers with AirPlay 2 still appear as Sonos-<id>+ through spotraop, which names them after their host name and cannot recognise them as Sonos.<br/> <br/> Bundled SpotConnect 0.20.11:<br/> - cspot core fix on readBlock upon EINTR<br/> - spotraop: notifyAudio according to new I/F<br/> <br/> Full packaging changelog: https://github.com/eizedev/SpotConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full SpotConnect changelog: https://github.com/philippe44/SpotConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2903,8 +2903,8 @@
       "snapshot": [],
       "beta": false,
       "size": 2498560,
-      "download_count": 899,
-      "recent_download_count": 899,
+      "download_count": 905,
+      "recent_download_count": 905,
       "changelog": "SpotConnect-Synology packaging:<br/> 1. Added: Older DSM releases can now run the package.<br/> 2. Changed: SpotConnect updated from 0.20.8 to 0.20.11.<br/> 3. Changed: Sonos speakers no longer get a second Spotify Connect entry from spotupnp.<br/> 4. Fixed: 'What's New' for an automatically published update lists that update's changes.<br/> 5. Fixed: An update stops when it cannot carry your settings over, instead of continuing without them.<br/> 6. Fixed: Package Center shows SpotConnect as running whenever it runs, and Stop always works.<br/> 7. Fixed: Run after one of the two programs crashed no longer starts the other one twice.<br/> 8. Fixed: With both programs switched off in the config, the package is no longer shown as running.<br/> 9. Known issues: spotupnp can still crash after running for days.<br/> 10. Known issues: Sonos speakers with AirPlay 2 still appear as Sonos-<id>+ through spotraop, which names them after their host name and cannot recognise them as Sonos.<br/> <br/> Bundled SpotConnect 0.20.11:<br/> - cspot core fix on readBlock upon EINTR<br/> - spotraop: notifyAudio according to new I/F<br/> <br/> Full packaging changelog: https://github.com/eizedev/SpotConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full SpotConnect changelog: https://github.com/philippe44/SpotConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2931,8 +2931,8 @@
       "snapshot": [],
       "beta": false,
       "size": 2918400,
-      "download_count": 899,
-      "recent_download_count": 899,
+      "download_count": 905,
+      "recent_download_count": 905,
       "changelog": "SpotConnect-Synology packaging:<br/> 1. Added: Older DSM releases can now run the package.<br/> 2. Changed: SpotConnect updated from 0.20.8 to 0.20.11.<br/> 3. Changed: Sonos speakers no longer get a second Spotify Connect entry from spotupnp.<br/> 4. Fixed: 'What's New' for an automatically published update lists that update's changes.<br/> 5. Fixed: An update stops when it cannot carry your settings over, instead of continuing without them.<br/> 6. Fixed: Package Center shows SpotConnect as running whenever it runs, and Stop always works.<br/> 7. Fixed: Run after one of the two programs crashed no longer starts the other one twice.<br/> 8. Fixed: With both programs switched off in the config, the package is no longer shown as running.<br/> 9. Known issues: spotupnp can still crash after running for days.<br/> 10. Known issues: Sonos speakers with AirPlay 2 still appear as Sonos-<id>+ through spotraop, which names them after their host name and cannot recognise them as Sonos.<br/> <br/> Bundled SpotConnect 0.20.11:<br/> - cspot core fix on readBlock upon EINTR<br/> - spotraop: notifyAudio according to new I/F<br/> <br/> Full packaging changelog: https://github.com/eizedev/SpotConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full SpotConnect changelog: https://github.com/philippe44/SpotConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2959,8 +2959,8 @@
       "snapshot": [],
       "beta": false,
       "size": 3338240,
-      "download_count": 899,
-      "recent_download_count": 899,
+      "download_count": 905,
+      "recent_download_count": 905,
       "changelog": "SpotConnect-Synology packaging:<br/> 1. Added: Older DSM releases can now run the package.<br/> 2. Changed: SpotConnect updated from 0.20.8 to 0.20.11.<br/> 3. Changed: Sonos speakers no longer get a second Spotify Connect entry from spotupnp.<br/> 4. Fixed: 'What's New' for an automatically published update lists that update's changes.<br/> 5. Fixed: An update stops when it cannot carry your settings over, instead of continuing without them.<br/> 6. Fixed: Package Center shows SpotConnect as running whenever it runs, and Stop always works.<br/> 7. Fixed: Run after one of the two programs crashed no longer starts the other one twice.<br/> 8. Fixed: With both programs switched off in the config, the package is no longer shown as running.<br/> 9. Known issues: spotupnp can still crash after running for days.<br/> 10. Known issues: Sonos speakers with AirPlay 2 still appear as Sonos-<id>+ through spotraop, which names them after their host name and cannot recognise them as Sonos.<br/> <br/> Bundled SpotConnect 0.20.11:<br/> - cspot core fix on readBlock upon EINTR<br/> - spotraop: notifyAudio according to new I/F<br/> <br/> Full packaging changelog: https://github.com/eizedev/SpotConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full SpotConnect changelog: https://github.com/philippe44/SpotConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -2987,8 +2987,8 @@
       "snapshot": [],
       "beta": false,
       "size": 3409920,
-      "download_count": 899,
-      "recent_download_count": 899,
+      "download_count": 905,
+      "recent_download_count": 905,
       "changelog": "SpotConnect-Synology packaging:<br/> 1. Added: Older DSM releases can now run the package.<br/> 2. Changed: SpotConnect updated from 0.20.8 to 0.20.11.<br/> 3. Changed: Sonos speakers no longer get a second Spotify Connect entry from spotupnp.<br/> 4. Fixed: 'What's New' for an automatically published update lists that update's changes.<br/> 5. Fixed: An update stops when it cannot carry your settings over, instead of continuing without them.<br/> 6. Fixed: Package Center shows SpotConnect as running whenever it runs, and Stop always works.<br/> 7. Fixed: Run after one of the two programs crashed no longer starts the other one twice.<br/> 8. Fixed: With both programs switched off in the config, the package is no longer shown as running.<br/> 9. Known issues: spotupnp can still crash after running for days.<br/> 10. Known issues: Sonos speakers with AirPlay 2 still appear as Sonos-<id>+ through spotraop, which names them after their host name and cannot recognise them as Sonos.<br/> <br/> Bundled SpotConnect 0.20.11:<br/> - cspot core fix on readBlock upon EINTR<br/> - spotraop: notifyAudio according to new I/F<br/> <br/> Full packaging changelog: https://github.com/eizedev/SpotConnect-Synology/blob/HEAD/CHANGELOG.md<br/> Full SpotConnect changelog: https://github.com/philippe44/SpotConnect/blob/HEAD/CHANGELOG"
     },
     {
@@ -3015,8 +3015,8 @@
       "snapshot": [],
       "beta": false,
       "size": 8089600,
-      "download_count": 1095,
-      "recent_download_count": 1095,
+      "download_count": 1107,
+      "recent_download_count": 1107,
       "desc_ita": "Un file manager veloce e scuro per le cartelle condivise, con schede, doppio pannello, icone e colori di eza, filtro fuzzy e un dialogo di trasferimento dettagliato: grafico della velocità, tempo rimanente, pausa, limite di velocità, conflitti file per file, reflink btrfs e verifica.",
       "desc_ger": "Ein schneller, dunkler Dateimanager für die freigegebenen Ordner, mit Tabs, geteilter Ansicht, den Symbolen und Farben von eza, unscharfem Filter und einem ausführlichen Übertragungsdialog: Geschwindigkeitsdiagramm, verbleibende Zeit, Anhalten, Geschwindigkeitslimit, Konflikte Datei für Datei, btrfs-Reflinks und Prüfung.",
       "desc_fre": "Un gestionnaire de fichiers rapide et sombre pour les dossiers partagés, avec onglets, double volet, icônes et couleurs d'eza, filtre approximatif et une fenêtre de transfert détaillée : graphique de vitesse, temps restant, pause, limite de vitesse, conflits fichier par fichier, reflinks btrfs et vérification.",
@@ -3051,8 +3051,8 @@
       "snapshot": [],
       "beta": false,
       "size": 573440,
-      "download_count": 155,
-      "recent_download_count": 155,
+      "download_count": 156,
+      "recent_download_count": 156,
       "desc_ita": "Visualizza i backup btrbk che arrivano su questo NAS: aggiornamento di ogni subvolume, ricezioni incomplete e i file di ogni snapshot, pronti da scaricare.",
       "desc_ger": "Zeigt die btrbk-Sicherungen, die dieses NAS empfängt: Aktualität jedes Subvolumes, unvollständige Empfänge und die Dateien in jedem Schnappschuss, bereit zum Herunterladen.",
       "desc_fre": "Consultez les sauvegardes btrbk reçues par ce NAS : l'état à jour de chaque sous-volume, les réceptions incomplètes et les fichiers de n'importe quel instantané, prêts à être téléchargés.",
@@ -3087,8 +3087,8 @@
       "snapshot": [],
       "beta": false,
       "size": 34078720,
-      "download_count": 140,
-      "recent_download_count": 140,
+      "download_count": 141,
+      "recent_download_count": 141,
       "desc_fre": "Téléchargez des éléments Internet Archive dans des dossiers dédiés, avec une arborescence claire, des transferts reprenables et une destination configurable. Fenêtre intégrée à DSM.",
       "changelog": ""
     },
@@ -3136,8 +3136,8 @@
       ],
       "beta": false,
       "size": 4454400,
-      "download_count": 385,
-      "recent_download_count": 385,
+      "download_count": 388,
+      "recent_download_count": 388,
       "dname_ger": "DS Video Revival",
       "desc_enu": "Compatible server for the original DS video apps after the removal of Video Station. As before, the apps connect to the regular DSM address; DSM forwards their requests to this package. Optionally also for Jellyfin apps (Infuse, Swiftfin, Jellyfin for Android TV). Independent implementation, contains no Synology software, not affiliated with Synology.",
       "desc_ger": "Kompatibler Server für die Original-DS-Video-Apps nach dem Wegfall von Video Station. Die Apps verbinden sich wie früher mit der normalen DSM-Adresse. Optional auch für Jellyfin-Apps (Infuse, Swiftfin, Jellyfin für Android TV). Eigenständige Neuentwicklung, kein offizielles Synology-Produkt.",
@@ -3187,8 +3187,8 @@
       ],
       "beta": false,
       "size": 4608000,
-      "download_count": 385,
-      "recent_download_count": 385,
+      "download_count": 388,
+      "recent_download_count": 388,
       "dname_ger": "DS Video Revival",
       "desc_enu": "Compatible server for the original DS video apps after the removal of Video Station. As before, the apps connect to the regular DSM address; DSM forwards their requests to this package. Optionally also for Jellyfin apps (Infuse, Swiftfin, Jellyfin for Android TV). Independent implementation, contains no Synology software, not affiliated with Synology.",
       "desc_ger": "Kompatibler Server für die Original-DS-Video-Apps nach dem Wegfall von Video Station. Die Apps verbinden sich wie früher mit der normalen DSM-Adresse. Optional auch für Jellyfin-Apps (Infuse, Swiftfin, Jellyfin für Android TV). Eigenständige Neuentwicklung, kein offizielles Synology-Produkt.",
@@ -3238,8 +3238,8 @@
       ],
       "beta": false,
       "size": 4833280,
-      "download_count": 385,
-      "recent_download_count": 385,
+      "download_count": 388,
+      "recent_download_count": 388,
       "dname_ger": "DS Video Revival",
       "desc_enu": "Compatible server for the original DS video apps after the removal of Video Station. As before, the apps connect to the regular DSM address; DSM forwards their requests to this package. Optionally also for Jellyfin apps (Infuse, Swiftfin, Jellyfin for Android TV). Independent implementation, contains no Synology software, not affiliated with Synology.",
       "desc_ger": "Kompatibler Server für die Original-DS-Video-Apps nach dem Wegfall von Video Station. Die Apps verbinden sich wie früher mit der normalen DSM-Adresse. Optional auch für Jellyfin-Apps (Infuse, Swiftfin, Jellyfin für Android TV). Eigenständige Neuentwicklung, kein offizielles Synology-Produkt.",
@@ -3269,8 +3269,8 @@
       "snapshot": [],
       "beta": true,
       "size": 122880,
-      "download_count": 265,
-      "recent_download_count": 265,
+      "download_count": 268,
+      "recent_download_count": 268,
       "desc_enu": "Dark theme for the DSM 7 desktop: login page, desktop, Control Panel, Package Center, File Station, Storage Manager, Resource Monitor and other built-in apps. Follows the dark mode of your operating system or can be set per user from the taskbar. The theme is generated on the NAS from DSM's own stylesheets, so it adapts to DSM and package updates by itself. Runs without root.",
       "desc_ger": "Dunkles Design für den DSM-7-Desktop: Anmeldeseite, Desktop, Systemsteuerung, Paket-Zentrum, File Station, Speicher-Manager, Ressourcen-Monitor und weitere integrierte Apps. Folgt dem Dunkelmodus Ihres Betriebssystems oder lässt sich pro Benutzer über die Taskleiste einstellen. Das Design wird auf dem NAS aus den Stylesheets von DSM erzeugt und passt sich so DSM- und Paket-Updates selbst an. Läuft ohne Root.",
       "changelog": ""
@@ -3299,8 +3299,8 @@
       "snapshot": [],
       "beta": true,
       "size": 122880,
-      "download_count": 265,
-      "recent_download_count": 265,
+      "download_count": 268,
+      "recent_download_count": 268,
       "desc_enu": "Dark theme for the DSM 7 desktop: login page, desktop, Control Panel, Package Center, File Station, Storage Manager, Resource Monitor and other built-in apps. Follows the dark mode of your operating system or can be set per user from the taskbar. The theme is generated on the NAS from DSM's own stylesheets, so it adapts to DSM and package updates by itself. Runs without root.",
       "desc_ger": "Dunkles Design für den DSM-7-Desktop: Anmeldeseite, Desktop, Systemsteuerung, Paket-Zentrum, File Station, Speicher-Manager, Ressourcen-Monitor und weitere integrierte Apps. Folgt dem Dunkelmodus Ihres Betriebssystems oder lässt sich pro Benutzer über die Taskleiste einstellen. Das Design wird auf dem NAS aus den Stylesheets von DSM erzeugt und passt sich so DSM- und Paket-Updates selbst an. Läuft ohne Root.",
       "changelog": ""
@@ -3329,8 +3329,8 @@
       "snapshot": [],
       "beta": true,
       "size": 1034240,
-      "download_count": 217,
-      "recent_download_count": 217,
+      "download_count": 221,
+      "recent_download_count": 221,
       "desc_chs": "从 IONOS SSL（带 External Account Binding 的 ACME）、Let's Encrypt、ZeroSSL 或任意 ACME 服务器为 DSM 自动获取 SSL 证书。引导式设置，支持包括 IONOS 在内的 200 多家 DNS 提供商进行 DNS 验证，自动续期并安装到 DSM 证书管理器。基于 acme.sh，无需 root 权限运行，DSM 更新后依然有效。",
       "desc_cht": "從 IONOS SSL（使用 External Account Binding 的 ACME）、Let's Encrypt、ZeroSSL 或任何 ACME 伺服器為 DSM 自動取得 SSL 憑證。引導式設定，支援包括 IONOS 在內的 200 多家 DNS 供應商進行 DNS 驗證，自動更新並安裝到 DSM 憑證管理員。以 acme.sh 為基礎，無需 root 權限執行，DSM 更新後依然有效。",
       "desc_csy": "Automatické certifikáty SSL pro DSM od IONOS SSL (ACME s External Account Binding), Let's Encrypt, ZeroSSL nebo libovolného serveru ACME. Nastavení s průvodcem, ověření přes DNS u více než 200 poskytovatelů DNS včetně IONOS, automatické obnovování a instalace do správy certifikátů DSM. Založeno na acme.sh, běží bez oprávnění root a přežije aktualizace DSM.",
@@ -3378,8 +3378,8 @@
       "snapshot": [],
       "beta": true,
       "size": 1024000,
-      "download_count": 217,
-      "recent_download_count": 217,
+      "download_count": 221,
+      "recent_download_count": 221,
       "desc_chs": "从 IONOS SSL（带 External Account Binding 的 ACME）、Let's Encrypt、ZeroSSL 或任意 ACME 服务器为 DSM 自动获取 SSL 证书。引导式设置，支持包括 IONOS 在内的 200 多家 DNS 提供商进行 DNS 验证，自动续期并安装到 DSM 证书管理器。基于 acme.sh，无需 root 权限运行，DSM 更新后依然有效。",
       "desc_cht": "從 IONOS SSL（使用 External Account Binding 的 ACME）、Let's Encrypt、ZeroSSL 或任何 ACME 伺服器為 DSM 自動取得 SSL 憑證。引導式設定，支援包括 IONOS 在內的 200 多家 DNS 供應商進行 DNS 驗證，自動更新並安裝到 DSM 憑證管理員。以 acme.sh 為基礎，無需 root 權限執行，DSM 更新後依然有效。",
       "desc_csy": "Automatické certifikáty SSL pro DSM od IONOS SSL (ACME s External Account Binding), Let's Encrypt, ZeroSSL nebo libovolného serveru ACME. Nastavení s průvodcem, ověření přes DNS u více než 200 poskytovatelů DNS včetně IONOS, automatické obnovování a instalace do správy certifikátů DSM. Založeno na acme.sh, běží bez oprávnění root a přežije aktualizace DSM.",
@@ -3427,8 +3427,8 @@
       "snapshot": [],
       "beta": false,
       "size": 37877760,
-      "download_count": 330463,
-      "recent_download_count": 330463,
+      "download_count": 330496,
+      "recent_download_count": 330496,
       "changelog": ""
     },
     {
@@ -3455,8 +3455,8 @@
       "snapshot": [],
       "beta": false,
       "size": 41236480,
-      "download_count": 330463,
-      "recent_download_count": 330463,
+      "download_count": 330496,
+      "recent_download_count": 330496,
       "changelog": ""
     },
     {
@@ -3483,8 +3483,8 @@
       "snapshot": [],
       "beta": false,
       "size": 37877760,
-      "download_count": 330463,
-      "recent_download_count": 330463,
+      "download_count": 330496,
+      "recent_download_count": 330496,
       "changelog": ""
     },
     {
@@ -3511,8 +3511,8 @@
       "snapshot": [],
       "beta": false,
       "size": 42332160,
-      "download_count": 330463,
-      "recent_download_count": 330463,
+      "download_count": 330496,
+      "recent_download_count": 330496,
       "changelog": ""
     },
     {
@@ -3539,8 +3539,8 @@
       "snapshot": [],
       "beta": false,
       "size": 42332160,
-      "download_count": 330463,
-      "recent_download_count": 330463,
+      "download_count": 330496,
+      "recent_download_count": 330496,
       "changelog": ""
     },
     {
@@ -3567,8 +3567,8 @@
       "snapshot": [],
       "beta": false,
       "size": 41236480,
-      "download_count": 330463,
-      "recent_download_count": 330463,
+      "download_count": 330496,
+      "recent_download_count": 330496,
       "changelog": ""
     },
     {
@@ -3595,8 +3595,8 @@
       "snapshot": [],
       "beta": false,
       "size": 16281600,
-      "download_count": 455,
-      "recent_download_count": 455,
+      "download_count": 459,
+      "recent_download_count": 459,
       "changelog": ""
     },
     {
@@ -3623,8 +3623,8 @@
       "snapshot": [],
       "beta": false,
       "size": 14766080,
-      "download_count": 455,
-      "recent_download_count": 455,
+      "download_count": 459,
+      "recent_download_count": 459,
       "changelog": ""
     },
     {
