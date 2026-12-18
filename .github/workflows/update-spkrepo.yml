@@ -63,3 +63,12 @@ jobs:
           done
           echo "::error::Failed to push after 5 attempts"
           exit 1
+
+      # Runs after index.json is pushed, so a failure here shows the run as red
+      # but never blocks the index update. MIRROR_REPO must already exist (private,
+      # with at least one commit) and SYNC_TOKEN must have Contents: read/write on it.
+      - name: Mirror third-party .spk files to spk_mirrors
+        env:
+          GH_TOKEN: ${{ secrets.SYNC_TOKEN }}
+          MIRROR_REPO: 007revad/spk_mirrors
+        run: bash .github/scripts/mirror-spks.sh
