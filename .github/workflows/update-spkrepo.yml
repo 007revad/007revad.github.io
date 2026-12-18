@@ -14,6 +14,11 @@ on:
   repository_dispatch:
     types: [spk-release]
   workflow_dispatch:
+    inputs:
+      refresh_notes:
+        description: 'Also rewrite release notes and pre-release flag of existing spk_mirrors releases (one-off backfill)'
+        type: boolean
+        default: false
   schedule:
     - cron: '17 12 * * *'
     - cron: '47 13 * * *'
@@ -71,4 +76,5 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.SYNC_TOKEN }}
           MIRROR_REPO: 007revad/spk_mirrors
+          REFRESH_NOTES: ${{ inputs.refresh_notes }}
         run: bash .github/scripts/mirror-spks.sh
