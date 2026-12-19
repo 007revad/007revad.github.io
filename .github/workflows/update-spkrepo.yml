@@ -44,6 +44,7 @@ jobs:
         run: sudo apt-get install -y --no-install-recommends imagemagick fonts-dejavu-core
 
       - name: Fetch latest release info, regenerate index.json and update thumbnails
+        id: index
         env:
           GH_TOKEN: ${{ secrets.SYNC_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -78,3 +79,16 @@ jobs:
           MIRROR_REPO: 007revad/spk_mirrors
           REFRESH_NOTES: ${{ inputs.refresh_notes }}
         run: bash .github/scripts/mirror-spks.sh
+
+      # Last on purpose: when an upstream repo can't be read (deleted, renamed,
+      # private, API down) update-spkrepo.sh keeps that package's previous
+      # index.json entries and carries on, so the index update, the commit and
+      # the mirror all still run. This step then turns the run red, and the
+      # annotations / step summary name the repos.
+      - name: Fail the run if an upstream repo could not be read
+        if: ${{ !cancelled() && steps.index.outputs.upstream_failures != '' }}
+        env:
+          FAILED_COUNT: ${{ steps.index.outputs.upstream_failures }}
+        run: |
+          echo "::error::${FAILED_COUNT} upstream repo(s) could not be read. Their previous index.json entries were kept. See the annotations and summary of this run."
+          exit 1

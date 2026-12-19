@@ -6,6 +6,12 @@ set -euo pipefail
 mkdir -p "${REPO_DIR}/thumbnails"
 mkdir -p "${REPO_DIR}/screenshots"
 
+# Upstream repos that could not be read this run, one "owner/repo: reason" per
+# line. make_entries runs inside $(...), so it can't set a variable for the main
+# shell; it appends to this file and the end of the script reports it.
+FAILED_FILE=$(mktemp)
+trap 'rm -f "${FAILED_FILE}"' EXIT
+
 # ImageMagick has no default font here, so -annotate needs one named explicitly
 BETA_FONT=$(dpkg -L fonts-dejavu-core 2>/dev/null | grep -i 'DejaVuSans-Bold\.ttf$' | head -1 || true)
 if [[ -z "${BETA_FONT}" || ! -f "${BETA_FONT}" ]]; then
@@ -445,6 +451,75 @@ maybe_update_screenshots() {
 }
 
 #--------------------------------------------------------------------
+# Helper: called when a repo gives make_entries nothing to publish (GitHub
+# API error, repo deleted/renamed/made private, no releases, no .spk files).
+#
+# Without this the package silently vanishes from index.json, and so from
+# Package Center. If index.json already has entries for the repo they are
+# printed again, exactly as make_entries would print them, so the package
+# stays listed. Entries are matched on the start of "link":
+#   https://github.com/<user>/<repo>/                  (releases)
+#   https://raw.githubusercontent.com/<user>/<repo>/   (noreleases repos)
+#
+#   hard  upstream could not be read: ::error:: annotation, and the repo is
+#         added to FAILED_FILE so the workflow ends red once everything else
+#         (index update, commit, mirror) has run.
+#   soft  upstream answered but has nothing to publish (a new repo, a release
+#         whose assets are still uploading): ::warning:: only.
+#
+# Logs go to stderr, kept entries to stdout.
+#
+# Usage: keep_previous_entries <user> <repo> <hard|soft> <reason>
+#--------------------------------------------------------------------
+keep_previous_entries() {
+    local user="$1" repo="$2" severity="$3" reason="$4"
+    local prev="" n=0 outcome
+
+    if [[ -f "${REPO_DIR}/index.json" ]]; then
+        prev=$(jq -c \
+            --arg a "https://github.com/${user}/${repo}/" \
+            --arg b "https://raw.githubusercontent.com/${user}/${repo}/" '
+            .packages[]
+            | select((.link // "" | ascii_downcase) as $l
+                | ($l | startswith($a | ascii_downcase))
+                  or ($l | startswith($b | ascii_downcase)))
+        ' "${REPO_DIR}/index.json" 2>/dev/null || true)
+    fi
+
+    if [[ -n "$prev" ]]; then
+        n=$(grep -c . <<< "$prev" || true)
+        outcome="Keeping its ${n} existing index.json entries."
+    else
+        outcome="Nothing in index.json to keep."
+    fi
+
+    if [[ "$severity" == "hard" ]]; then
+        echo "::error::${user}/${repo}: ${reason}. ${outcome}" >&2
+        printf '%s: %s\n' "${user}/${repo}" "${reason}" >> "${FAILED_FILE}"
+    else
+        echo "::warning::${user}/${repo}: ${reason}. ${outcome}" >&2
+    fi
+
+    if [[ -n "$prev" ]]; then
+        printf '%s\n' "$prev"
+    fi
+}
+
+#--------------------------------------------------------------------
+# Helper: one-line reason for a failed GitHub API request, from the HTTP
+# status curl reported (000 = no response at all).
+#
+# Usage: api_failure_reason <http_code> <what was requested>
+#--------------------------------------------------------------------
+api_failure_reason() {
+    case "$1" in
+        200)     echo "unexpected response from the GitHub API for the $2" ;;
+        000|"")  echo "no response from the GitHub API for the $2 (network error or timeout)" ;;
+        *)       echo "GitHub API returned HTTP $1 for the $2 (deleted, renamed, made private, or API down?)" ;;
+    esac
+}
+
+#--------------------------------------------------------------------
 # Helper: fetch latest release SPKs for a repo and emit one
 # index.json entry per unique SPK.
 #
@@ -476,6 +551,11 @@ maybe_update_screenshots() {
 # SPK_FORCE_REFRESH=1 to rebuild everything. If the page yields no links,
 # the entries already in index.json for that page are carried forward.
 #
+# If the repo can't be read (HTTP error, deleted/renamed/private repo, API
+# outage) or has nothing to publish, make_entries does not let the package
+# drop out of index.json: see keep_previous_entries. Unreadable repos also
+# make the workflow finish red; the index update itself is never held back.
+#
 # Usage: make_entries <user> <repo> [changelog_spec] [noreleases|pkgsite] [branch] [page_url] [file_prefix]
 #--------------------------------------------------------------------
 make_entries() {
@@ -491,11 +571,21 @@ make_entries() {
     if [[ -z "$noreleases" ]]; then
         # Fetch recent releases and pick the latest full release and
         # latest pre-release separately (they may be the same release).
-        local recent_releases
-        recent_releases=$(curl -fsSL \
+        local recent_releases rel_resp rel_code
+        # -f matters: without it curl 8.x prints the body of every retried 5xx
+        # attempt before the final one, which would corrupt the JSON.
+        rel_resp=$(curl -fsSL --max-time 60 --retry 3 --retry-delay 5 \
             -H "Authorization: Bearer ${GH_TOKEN}" \
             -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/${user}/${repo}/releases?per_page=20")
+            -w "\n%{http_code}" \
+            "https://api.github.com/repos/${user}/${repo}/releases?per_page=20" || true)
+        rel_code="${rel_resp##*$'\n'}"
+        recent_releases="${rel_resp%$'\n'*}"
+        if [[ "$rel_code" != "200" ]] || ! jq -e 'type == "array"' <<< "$recent_releases" >/dev/null 2>&1; then
+            keep_previous_entries "${user}" "${repo}" hard \
+                "$(api_failure_reason "${rel_code}" "releases list")"
+            return
+        fi
 
         local latest_release latest_prerelease
         latest_release=$(   jq '[.[] | select(.prerelease == false)] | .[0] // empty' <<< "$recent_releases")
@@ -527,7 +617,7 @@ make_entries() {
         jq -r '.[] | "\(.tag_name) prerelease=\(.prerelease)"' <<< "$releases_to_process" >&2
 
         if [[ $(jq 'length' <<< "$releases_to_process") -eq 0 ]]; then
-            echo "WARNING: No releases found for ${user}/${repo}" >&2
+            keep_previous_entries "${user}" "${repo}" soft "no releases found"
             return
         fi
 
@@ -552,7 +642,7 @@ make_entries() {
             .[].browser_download_url' <<< "$releases_to_process")
 
         if [[ ${#all_spk_urls[@]} -eq 0 ]]; then
-            echo "WARNING: No .spk assets found in ${user}/${repo} ${tag}" >&2
+            keep_previous_entries "${user}" "${repo}" soft "release ${tag} has no .spk assets"
             return
         fi
     elif [[ "$noreleases" == "pkgsite" ]]; then
@@ -581,22 +671,32 @@ make_entries() {
         local download_count=0
         local releases_to_process="[]"
 
+        local tree_resp tree_code tree_json
+        tree_resp=$(curl -fsSL --max-time 60 --retry 3 --retry-delay 5 \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "Accept: application/vnd.github+json" \
+            -w "\n%{http_code}" \
+            "https://api.github.com/repos/${user}/${repo}/git/trees/${branch}?recursive=1" || true)
+        tree_code="${tree_resp##*$'\n'}"
+        tree_json="${tree_resp%$'\n'*}"
+        if [[ "$tree_code" != "200" ]] || ! jq -e 'has("tree")' <<< "$tree_json" >/dev/null 2>&1; then
+            keep_previous_entries "${user}" "${repo}" hard \
+                "$(api_failure_reason "${tree_code}" "${branch} file tree")"
+            return
+        fi
+
         local all_spk_urls=()
         while IFS= read -r spk_url; do
             all_spk_urls+=( "$spk_url" )
-        done < <(curl -fsSL \
-            -H "Authorization: Bearer ${GH_TOKEN}" \
-            -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/${user}/${repo}/git/trees/${branch}?recursive=1" \
-            | jq -r '
+        done < <(jq -r '
               [.tree[] | select(.type == "blob" and (.path | test("\\.spk$"; "i")))] |
               sort_by(if (.path | test("noarch"; "i")) then 0 else 1 end) |
-              .[].path' \
+              .[].path' <<< "$tree_json" \
             | grep -v '\[' \
             | sed 's| |%20|g; s|^|https://raw.githubusercontent.com/'"${user}"'/'"${repo}"'/'"${branch}"'/|')
 
         if [[ ${#all_spk_urls[@]} -eq 0 ]]; then
-            echo "WARNING: No .spk files found in ${user}/${repo} file tree" >&2
+            keep_previous_entries "${user}" "${repo}" soft "no .spk files found in the ${branch} file tree"
             return
         fi
     fi
@@ -1220,3 +1320,27 @@ printf '%s\n' "${entries[@]}" | jq -s '{"packages": .}' > ${REPO_DIR}/index.json
 
 echo "Generated ${REPO_DIR}/index.json:"
 cat ${REPO_DIR}/index.json
+
+#--------------------------------------------------------------------
+# Report upstream repos that could not be read (see keep_previous_entries).
+# The script still exits 0 here so the index update, commit and mirror steps
+# run; the workflow's last step fails the run when upstream_failures is set.
+#--------------------------------------------------------------------
+if [[ -s "${FAILED_FILE}" ]]; then
+    n_failed=$(grep -c . "${FAILED_FILE}" || true)
+    echo "" >&2
+    echo "::error::${n_failed} upstream repo(s) could not be read; their previous index.json entries were kept:" >&2
+    sed 's/^/    /' "${FAILED_FILE}" >&2
+    if [[ -n "${GITHUB_STEP_SUMMARY:-}" ]]; then
+        {
+            echo "### Upstream repos that could not be read"
+            echo
+            sed 's/^/- /' "${FAILED_FILE}"
+            echo
+            echo "Their previous index.json entries were kept, so the packages are still listed."
+        } >> "${GITHUB_STEP_SUMMARY}"
+    fi
+    if [[ -n "${GITHUB_OUTPUT:-}" ]]; then
+        echo "upstream_failures=${n_failed}" >> "${GITHUB_OUTPUT}"
+    fi
+fi
