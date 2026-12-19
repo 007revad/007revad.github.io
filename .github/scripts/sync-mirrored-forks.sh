@@ -20,8 +20,10 @@
 # Your fork's own branches (main, your setuid work, ...) are never touched.
 #
 # Run is RED (exit 1) if an upstream can't be cloned (deleted/renamed/private),
-# or a push is rejected (upstream rewrote history or moved a tag).
-# Repos you have not forked yet only produce a ::warning::.
+# or a push is rejected (upstream rewrote a branch, or the token lacks the
+# Workflows permission for a tag whose commits change .github/workflows).
+# Only a ::warning:: (run stays green) for: repos you have not forked yet, and
+# tags that already exist in the fork with a different commit (never overwritten).
 #
 # Env:
 #   GH_TOKEN       token with Contents read/write on the forks (used by gh + git)
@@ -111,6 +113,7 @@ trap 'rm -rf "$tmp_root"' EXIT
 synced=0
 failed=0
 unforked=()
+clashes=()
 
 for p in "${pairs[@]}"; do
     IFS='|' read -r owner repo extra <<< "$p"
@@ -163,12 +166,28 @@ for p in "${pairs[@]}"; do
     refspecs+=( "refs/tags/*:refs/tags/*" )
 
     # 4. Push into the fork (no '+': fast-forward only, existing tags never overwritten)
-    if timeout "$GIT_TIMEOUT" git -c "$AUTH_CFG" -C "$dir" push \
-            "${FORK_BASE}/${FORK_OWNER}/${fork_name}.git" "${refspecs[@]}" </dev/null; then
+    push_out="${tmp_root}/push.out"
+    timeout "$GIT_TIMEOUT" git -c "$AUTH_CFG" -C "$dir" push \
+        "${FORK_BASE}/${FORK_OWNER}/${fork_name}.git" "${refspecs[@]}" </dev/null 2>&1 | tee "$push_out"
+    rc=${PIPESTATUS[0]}
+
+    # A tag that already exists in the fork with a different commit is never
+    # overwritten. That is normally the fork's own tag (or an old copy), so on
+    # its own it is only a warning. Any other rejection is a failure.
+    n_rejected=$(grep -cE '^ ! \[(remote )?rejected\]' "$push_out" || true)
+    n_clash=$(grep -cE '^ ! \[rejected\].*\(already exists\)' "$push_out" || true)
+    clash_tags=$(grep -E '^ ! \[rejected\].*\(already exists\)' "$push_out" | awk '{print $3}' | tr '\n' ' ')
+
+    if [[ "$rc" -eq 0 ]]; then
         echo "INFO: ${up} mirrored (${branches[*]:-no branches}, tags)"
         synced=$(( synced + 1 ))
+    elif [[ "$n_clash" -gt 0 && "$n_rejected" -eq "$n_clash" ]]; then
+        echo "::warning::${FORK_OWNER}/${fork_name}: tags already in the fork with a different commit, not overwritten: ${clash_tags}"
+        echo "INFO: ${up} mirrored (${branches[*]:-no branches}, tags) except those tags"
+        clashes+=( "${fork_name}" )
+        synced=$(( synced + 1 ))
     else
-        echo "::error::Push to ${FORK_OWNER}/${fork_name} failed or was partly rejected - did ${up} rewrite history or move a tag?"
+        echo "::error::Push to ${FORK_OWNER}/${fork_name} failed or was partly rejected - see the git output above ('workflow' scope = token needs the Workflows permission; non-fast-forward = ${up} rewrote history)"
         failed=$(( failed + 1 ))
     fi
 done
@@ -176,5 +195,5 @@ done
 if [[ "${#unforked[@]}" -gt 0 ]]; then
     echo "::warning::Not mirrored, no usable fork yet (${#unforked[@]}): ${unforked[*]}"
 fi
-echo "Fork sync summary: ${synced} mirrored, ${failed} failed, ${#unforked[@]} without a fork."
+echo "Fork sync summary: ${synced} mirrored (${#clashes[@]} with tag clashes), ${failed} failed, ${#unforked[@]} without a fork."
 exit $(( failed > 0 ? 1 : 0 ))

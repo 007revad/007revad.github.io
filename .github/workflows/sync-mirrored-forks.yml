@@ -29,9 +29,9 @@ jobs:
         with:
           persist-credentials: false
 
-      # SYNC_TOKEN needs Contents: read/write on every fork it pushes to
+      # FORKS_TOKEN needs Contents: read/write on every fork it pushes to
       # (and Workflows: read/write if an upstream tag points at commits that change .github/workflows).
       - name: Mirror upstream branches and tags into the forks
         env:
-          GH_TOKEN: ${{ secrets.SYNC_TOKEN }}
+          GH_TOKEN: ${{ secrets.FORKS_TOKEN }}
         run: bash .github/scripts/sync-mirrored-forks.sh
