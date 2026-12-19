@@ -1,0 +1,37 @@
+name: Sync mirrored forks (upstream branches and tags)
+
+# Mirrors every third-party repo listed in update-spkrepo.sh into your fork of it,
+# so the source survives if the upstream repo or account is deleted.
+# Upstream branches go to  upstream/<branch>  in the fork; tags are copied as they are.
+# Your forks' own branches are never touched.
+#
+# Triggers:
+#   1. Manual run from the Actions tab
+#   2. Daily at 14:27 UTC - 01:27 AEDT, 00:27 AEST
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 14 * * *'
+
+concurrency:
+  group: sync-mirrored-forks
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout 007revad.github.io
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      # SYNC_TOKEN needs Contents: read/write on every fork it pushes to
+      # (and Workflows: read/write if an upstream tag points at commits that change .github/workflows).
+      - name: Mirror upstream branches and tags into the forks
+        env:
+          GH_TOKEN: ${{ secrets.SYNC_TOKEN }}
+        run: bash .github/scripts/sync-mirrored-forks.sh
