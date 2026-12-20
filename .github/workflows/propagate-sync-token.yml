@@ -1,0 +1,54 @@
+name: Copy SYNC_TOKEN to the package repos
+
+# When SYNC_TOKEN is due to expire:
+#   1. Regenerate the token: https://github.com/settings/personal-access-tokens
+#   2. Paste the new value into the SYNC_TOKEN secret of THIS repo
+#      (Settings -> Secrets and variables -> Actions)
+#   3. Actions -> "Copy SYNC_TOKEN to the package repos" -> Run workflow
+#      (or leave it: the daily run does the same)
+#
+# It sets SYNC_TOKEN on every non-fork, non-archived repo of yours that already
+# has a SYNC_TOKEN secret. A repo that doesn't have one is never given one,
+# except through the extra_repos input below.
+#
+# The token needs "Secrets: Read and write" (and access to those repos), because
+# GITHUB_TOKEN is not allowed to write secrets. To keep that permission off the
+# token the package repos hold, give it to FORKS_TOKEN instead and change
+# GH_TOKEN below to secrets.FORKS_TOKEN (SECRET_VALUE stays SYNC_TOKEN).
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only list the repos that would be updated, change nothing'
+        type: boolean
+        default: false
+      extra_repos:
+        description: 'Also set it on these repos even if they have no SYNC_TOKEN yet (space separated, e.g. NewPackage)'
+        type: string
+        default: ''
+  schedule:
+    - cron: '37 15 * * *'   # 02:37 AEDT, away from the spkrepo and fork-sync runs
+
+concurrency:
+  group: propagate-sync-token
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  propagate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Copy SYNC_TOKEN to the other repos
+        env:
+          GH_TOKEN: ${{ secrets.SYNC_TOKEN }}
+          SECRET_VALUE: ${{ secrets.SYNC_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          EXTRA_REPOS: ${{ inputs.extra_repos }}
+        run: bash .github/scripts/propagate-sync-token.sh
