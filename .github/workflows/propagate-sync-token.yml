@@ -7,9 +7,9 @@ name: Copy SYNC_TOKEN to the package repos
 #   3. Actions -> "Copy SYNC_TOKEN to the package repos" -> Run workflow
 #      (or leave it: the daily run does the same)
 #
-# It sets SYNC_TOKEN on every non-fork, non-archived repo of yours that already
-# has a SYNC_TOKEN secret. A repo that doesn't have one is never given one,
-# except through the extra_repos input below.
+# It sets SYNC_TOKEN on the 007revad repos listed in update-spkrepo.sh (the
+# package repos, so there is no second list to maintain) and on nothing else,
+# except for repos typed into the extra_repos input below.
 #
 # The token needs "Secrets: Read and write" (and access to those repos), because
 # GITHUB_TOKEN is not allowed to write secrets. To keep that permission off the
@@ -19,11 +19,11 @@ on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: 'Only list the repos that would be updated, change nothing'
+        description: 'Change nothing: check every repo can be reached and say whether it already has SYNC_TOKEN'
         type: boolean
         default: false
       extra_repos:
-        description: 'Also set it on these repos even if they have no SYNC_TOKEN yet (space separated, e.g. NewPackage)'
+        description: 'Also set it on these repos, which are not in update-spkrepo.sh (space separated)'
         type: string
         default: ''
   schedule:

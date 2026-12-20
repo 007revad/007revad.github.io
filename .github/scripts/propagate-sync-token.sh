@@ -1,31 +1,36 @@
 #!/bin/bash
 #
-# Copies this repo's SYNC_TOKEN secret to every other repo you own that already
-# has a secret with that name, so after renewing the token it only has to be
-# pasted in one place (007revad.github.io).
+# Copies this repo's SYNC_TOKEN secret to your package repos, so after renewing
+# the token it only has to be pasted in one place (007revad.github.io).
 #
-# Repos considered: yours, not forks, not archived, excluding SOURCE_REPO.
-# Of those, only repos that already have a secret called SECRET_NAME are
-# updated, so it can never add the token to a repo that didn't have it.
+# The repos are the ones owned by OWNER in the make_entries lines of
+# LIST_SCRIPT (update-spkrepo.sh), so there is no second list to maintain:
+#   entries+=( "$(make_entries "007revad" "Syno_Toolbox" ...)" )
+# Commented-out lines and other people's repos are skipped. Nothing else is
+# touched: your other repos never get the secret.
+#
 # A repo that fails does not stop the others; the run is red if any failed.
 #
 # Env (required):
 #   GH_TOKEN      token used for the API calls. Fine-grained PAT with
-#                 "Secrets: Read and write" on the target repos.
+#                 "Secrets: Read and write" on the package repos.
 #   SECRET_VALUE  the token value to copy (the SYNC_TOKEN secret of this repo)
 # Env (optional):
 #   OWNER         default 007revad
 #   SECRET_NAME   default SYNC_TOKEN
+#   LIST_SCRIPT   default .github/scripts/update-spkrepo.sh
 #   SOURCE_REPO   never touched; default $GITHUB_REPOSITORY
-#   DRY_RUN       "true" = only list what would be updated
-#   EXTRA_REPOS   space separated repos (name or owner/name) to set even though
-#                 they don't have the secret yet (a new package repo)
+#   DRY_RUN       "true" = write nothing; check that each repo can be reached
+#                 and say whether it already has the secret
+#   EXTRA_REPOS   space separated repos (name or owner/name) to set as well,
+#                 e.g. a repo that isn't in update-spkrepo.sh
 #   SKIP_REPOS    space separated repos (name or owner/name) to leave alone
 
 set -uo pipefail   # no -e: one repo failing must not stop the rest
 
 OWNER="${OWNER:-007revad}"
 SECRET_NAME="${SECRET_NAME:-SYNC_TOKEN}"
+LIST_SCRIPT="${LIST_SCRIPT:-.github/scripts/update-spkrepo.sh}"
 SOURCE_REPO="${SOURCE_REPO:-${GITHUB_REPOSITORY:-${OWNER}/${OWNER}.github.io}}"
 DRY_RUN="${DRY_RUN:-false}"
 EXTRA_REPOS="${EXTRA_REPOS:-}"
@@ -40,6 +45,7 @@ full_name() { [[ "$1" == */* ]] && echo "$1" || echo "${OWNER}/$1"; }
 if [[ "$SECRET_VALUE" =~ [[:space:]] || ${#SECRET_VALUE} -lt 30 ]]; then
     fail "${SECRET_NAME} on ${SOURCE_REPO} doesn't look like a token (whitespace in it, or too short) - not copying it anywhere"
 fi
+[[ -f "$LIST_SCRIPT" ]] || fail "${LIST_SCRIPT} not found"
 
 # Never spread a value that doesn't work: it must be a live token for OWNER.
 login=$(GH_TOKEN="$SECRET_VALUE" gh api user --jq .login 2>/dev/null) || login=""
@@ -50,48 +56,54 @@ fi
 tmp=$(mktemp)
 trap 'rm -f "$tmp" "$tmp.err"' EXIT
 
-gh api --paginate "user/repos?affiliation=owner&per_page=100" \
-    --jq '.[] | select(.fork == false and .archived == false) | .full_name' \
-    > "$tmp" 2> "$tmp.err" \
-    || fail "Could not list ${OWNER}'s repos: $(head -c 300 "$tmp.err")"
-
+#---- Package repos: OWNER's make_entries lines in LIST_SCRIPT --------
 declare -A skip=()
 skip["${SOURCE_REPO,,}"]=1
 for r in $SKIP_REPOS; do skip["$(full_name "$r" | tr '[:upper:]' '[:lower:]')"]=1; done
 
+declare -A seen=()
 targets=()
-failed=()
-without_secret=0
-while IFS= read -r r; do
-    [[ -z "$r" || -n "${skip[${r,,}]+x}" ]] && continue
-    if ! names=$(gh secret list --repo "$r" --json name --jq '.[].name' 2> "$tmp.err" < /dev/null); then
-        echo "::error::${r}: could not check for ${SECRET_NAME}: $(head -c 200 "$tmp.err")"
-        failed+=( "$r" )
-        continue
-    fi
-    if grep -qx "$SECRET_NAME" <<< "$names"; then
-        targets+=( "$r" )
-    else
-        without_secret=$(( without_secret + 1 ))
-    fi
-done < <(sort -u "$tmp")
+add_target() {
+    local r="$1"
+    [[ -z "$r" || -n "${skip[${r,,}]+x}" || -n "${seen[${r,,}]+x}" ]] && return
+    seen["${r,,}"]=1
+    targets+=( "$r" )
+}
 
-for r in $EXTRA_REPOS; do
-    r=$(full_name "$r")
-    [[ -n "${skip[${r,,}]+x}" ]] && continue
-    already=0
-    for t in "${targets[@]}"; do [[ "${t,,}" == "${r,,}" ]] && already=1; done
-    [[ "$already" -eq 0 ]] && targets+=( "$r" )
-done
+n_lines=0
+while IFS= read -r line; do
+    n_lines=$(( n_lines + 1 ))
+    rest="${line#*make_entries }"
+    mapfile -t a < <(grep -o '"[^"]*"' <<< "$rest" | sed 's/^"//; s/"$//')
+    owner="${a[0]:-}"
+    repo="${a[1]:-}"
+    [[ -z "$owner" || -z "$repo" ]] && continue
+    [[ "${owner,,}" == "${OWNER,,}" ]] || continue
+    add_target "${owner}/${repo}"
+done < <(grep -E '^[[:space:]]*entries\+=\([[:space:]]*"\$\(make_entries ' "$LIST_SCRIPT")
 
-if [[ ${#targets[@]} -eq 0 ]]; then
-    fail "No repo of ${OWNER} has a ${SECRET_NAME} secret (besides ${SOURCE_REPO}) - nothing to update. Is the token allowed to list secrets (Secrets: Read)?"
-fi
+[[ "$n_lines" -gt 0 ]] || fail "No make_entries lines found in ${LIST_SCRIPT} - has its layout changed?"
 
+for r in $EXTRA_REPOS; do add_target "$(full_name "$r")"; done
+
+[[ ${#targets[@]} -gt 0 ]] || fail "No repos of ${OWNER} found in ${LIST_SCRIPT} - nothing to update"
+
+#---- Set (or, in a dry run, check) the secret on each repo ------------
 updated=()
+failed=()
 for r in "${targets[@]}"; do
     if [[ "$DRY_RUN" == "true" ]]; then
-        echo "DRY RUN: would set ${SECRET_NAME} on ${r}"
+        if names=$(gh secret list --repo "$r" --json name --jq '.[].name' 2> "$tmp.err" < /dev/null); then
+            if grep -qx "$SECRET_NAME" <<< "$names"; then
+                echo "DRY RUN: ${r} - has ${SECRET_NAME}, would update it"
+            else
+                echo "DRY RUN: ${r} - has no ${SECRET_NAME}, would create it"
+            fi
+            updated+=( "$r" )
+        else
+            echo "::error::${r}: cannot read its secrets: $(head -c 200 "$tmp.err")"
+            failed+=( "$r" )
+        fi
         continue
     fi
     if out=$(printf '%s' "$SECRET_VALUE" | timeout 60 gh secret set "$SECRET_NAME" --repo "$r" 2>&1); then
@@ -104,9 +116,9 @@ for r in "${targets[@]}"; do
 done
 
 if [[ "$DRY_RUN" == "true" ]]; then
-    summary="Dry run: ${#targets[@]} repos would get ${SECRET_NAME}; ${without_secret} other repos don't have it and are left alone; ${#failed[@]} could not be checked."
+    summary="Dry run: ${#updated[@]} of ${#targets[@]} repos reachable, ${#failed[@]} not. Nothing was changed."
 else
-    summary="${SECRET_NAME} set on ${#updated[@]} repos; ${without_secret} other repos don't have it and were left alone; ${#failed[@]} failed."
+    summary="${SECRET_NAME} set on ${#updated[@]} of ${#targets[@]} repos, ${#failed[@]} failed."
 fi
 echo "$summary"
 
@@ -114,10 +126,8 @@ if [[ -n "${GITHUB_STEP_SUMMARY:-}" ]]; then
     {
         echo "### ${summary}"
         echo
-        if [[ "$DRY_RUN" == "true" ]]; then
-            printf -- '- would update %s\n' "${targets[@]}"
-        elif [[ ${#updated[@]} -gt 0 ]]; then
-            printf -- '- updated %s\n' "${updated[@]}"
+        if [[ ${#updated[@]} -gt 0 ]]; then
+            printf -- '- ok %s\n' "${updated[@]}"
         fi
         if [[ ${#failed[@]} -gt 0 ]]; then
             printf -- '- **FAILED** %s\n' "${failed[@]}"
@@ -126,6 +136,6 @@ if [[ -n "${GITHUB_STEP_SUMMARY:-}" ]]; then
 fi
 
 if [[ ${#failed[@]} -gt 0 ]]; then
-    echo "::error::${#failed[@]} repo(s) failed: ${failed[*]}"
+    echo "::error::${#failed[@]} repo(s) failed: ${failed[*]}. A 403 means the token lacks 'Secrets: Read and write' (or access to that repo)."
     exit 1
 fi
