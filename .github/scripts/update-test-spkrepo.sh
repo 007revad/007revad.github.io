@@ -1169,6 +1169,7 @@ entries+=( "$(make_entries "007revad" "Syno_Toolbox"                 "CHANGES.tx
 entries+=( "$(make_entries "007revad" "Syno_App_Mover"               "CHANGES.txt")" )
 entries+=( "$(make_entries "007revad" "Synology_Medusa"              "CHANGES.txt")" )
 entries+=( "$(make_entries "007revad" "Syno_reduce_eMMC_wear"        "CHANGES.txt")" )
+entries+=( "$(make_entries "007revad" "Syno_Tailscale_Updater"       "CHANGES.txt")" )
 
 # Friends' repos
 entries+=( "$(make_entries "PeterSuh-Q3" "SynoSmartInfo"             "")" )
@@ -1211,7 +1212,7 @@ entries+=( "$(make_entries "phamduybk" "rabitpos" "" "noreleases" "synology-spk"
 
 # Vendor package pages: the spk files stay on the vendor's server and index.json
 # only links to them. Tailscale's own spks (DSM 6 and DSM 7) from pkgs.tailscale.com.
-entries+=( "$(make_entries "tailscale" "tailscale" "" "pkgsite" "HEAD" "https://pkgs.tailscale.com/stable/" "tailscale")" )
+#entries+=( "$(make_entries "tailscale" "tailscale" "" "pkgsite" "HEAD" "https://pkgs.tailscale.com/stable/" "tailscale")" )
 
 #--------------------------------------------------------------------
 # Combine into final index.json
