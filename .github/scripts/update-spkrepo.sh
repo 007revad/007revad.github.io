@@ -1270,7 +1270,7 @@ entries+=( "$(make_entries "007revad" "Syno_App_Mover"               "CHANGES.tx
 entries+=( "$(make_entries "007revad" "Synology_Medusa"              "CHANGES.txt")" )
 entries+=( "$(make_entries "007revad" "Syno_reduce_eMMC_wear"        "CHANGES.txt")" )
 entries+=( "$(make_entries "007revad" "Syno_Tailscale_Updater"       "CHANGES.txt")" )
-entries+=( "$(make_entries "007revad" "DSM_email_styler"             "CHANGES.txt")" )
+#entries+=( "$(make_entries "007revad" "DSM_email_styler"             "CHANGES.txt")" )
 
 # Friends' repos
 entries+=( "$(make_entries "PeterSuh-Q3" "SynoSmartInfo"             "")" )
